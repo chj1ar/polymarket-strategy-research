@@ -1,0 +1,1245 @@
+{
+  "specification": "First USGS earthquake of M7.0+ each UTC Monday-to-Sunday week, at least 24h before Monday UTC. Describe M6.5+ events within 300km after the trigger until end of week. Current preferred magnitudes are used retrospectively.",
+  "catalog": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2015-01-01&endtime=2026-11-30&minmagnitude=6.0&orderby=time-asc",
+  "older_period": {
+    "weeks": 612,
+    "triggers": 121,
+    "with_later_nearby_6p5": 15,
+    "details": [
+      {
+        "week": "2015-02-09",
+        "origin_time_utc": "2015-02-13T18:59:12.230000+00:00",
+        "magnitude": 7.1,
+        "event_id": "usb000tp5q",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2015-02-23",
+        "origin_time_utc": "2015-02-27T13:45:05.370000+00:00",
+        "magnitude": 7,
+        "event_id": "usc000ttkd",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2015-04-20",
+        "origin_time_utc": "2015-04-25T06:11:25.950000+00:00",
+        "magnitude": 7.8,
+        "event_id": "us20002926",
+        "later_nearby_6p5_event_ids": [
+          "us2000292y",
+          "us200029bt"
+        ],
+        "later_nearby_6p5_distances_km": [
+          8.9,
+          136.2
+        ]
+      },
+      {
+        "week": "2015-05-04",
+        "origin_time_utc": "2015-05-05T01:44:06.380000+00:00",
+        "magnitude": 7.5,
+        "event_id": "us20002bnf",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2015-05-11",
+        "origin_time_utc": "2015-05-12T07:05:19.730000+00:00",
+        "magnitude": 7.3,
+        "event_id": "us20002ejl",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2015-05-25",
+        "origin_time_utc": "2015-05-30T11:23:02.110000+00:00",
+        "magnitude": 7.8,
+        "event_id": "us20002ki3",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2015-06-15",
+        "origin_time_utc": "2015-06-17T12:51:32.790000+00:00",
+        "magnitude": 7,
+        "event_id": "us20002qn7",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2015-07-13",
+        "origin_time_utc": "2015-07-18T02:27:33.820000+00:00",
+        "magnitude": 7,
+        "event_id": "us20002yaw",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2015-07-27",
+        "origin_time_utc": "2015-07-27T21:41:21.710000+00:00",
+        "magnitude": 7,
+        "event_id": "us200030kn",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2015-09-14",
+        "origin_time_utc": "2015-09-16T22:54:32.860000+00:00",
+        "magnitude": 8.3,
+        "event_id": "us20003k7a",
+        "later_nearby_6p5_event_ids": [
+          "us20003k7w",
+          "us20003kfj",
+          "us20003kfv"
+        ],
+        "later_nearby_6p5_distances_km": [
+          23.5,
+          16.6,
+          13.7
+        ]
+      },
+      {
+        "week": "2015-10-19",
+        "origin_time_utc": "2015-10-20T21:52:02.560000+00:00",
+        "magnitude": 7.1,
+        "event_id": "us10003q0q",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2015-10-26",
+        "origin_time_utc": "2015-10-26T09:09:42.560000+00:00",
+        "magnitude": 7.5,
+        "event_id": "us10003re5",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2015-11-23",
+        "origin_time_utc": "2015-11-24T22:45:38.880000+00:00",
+        "magnitude": 7.6,
+        "event_id": "us100040ww",
+        "later_nearby_6p5_event_ids": [
+          "us100040x6",
+          "us100041f1"
+        ],
+        "later_nearby_6p5_distances_km": [
+          53.7,
+          154.5
+        ]
+      },
+      {
+        "week": "2015-11-30",
+        "origin_time_utc": "2015-12-04T22:25:00.110000+00:00",
+        "magnitude": 7.1,
+        "event_id": "us100043z2",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2015-12-07",
+        "origin_time_utc": "2015-12-07T07:50:05.950000+00:00",
+        "magnitude": 7.2,
+        "event_id": "us100044k6",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2016-01-25",
+        "origin_time_utc": "2016-01-30T03:25:12.220000+00:00",
+        "magnitude": 7.2,
+        "event_id": "us20004vvx",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2016-02-29",
+        "origin_time_utc": "2016-03-02T12:49:48.110000+00:00",
+        "magnitude": 7.8,
+        "event_id": "us10004u1y",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2016-04-11",
+        "origin_time_utc": "2016-04-15T16:25:06.220000+00:00",
+        "magnitude": 7,
+        "event_id": "us20005iis",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2016-04-25",
+        "origin_time_utc": "2016-04-28T19:33:24.070000+00:00",
+        "magnitude": 7,
+        "event_id": "us10005c88",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2016-05-23",
+        "origin_time_utc": "2016-05-28T09:46:59.780000+00:00",
+        "magnitude": 7.2,
+        "event_id": "us20005ysu",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2016-07-25",
+        "origin_time_utc": "2016-07-29T21:18:24.740000+00:00",
+        "magnitude": 7.7,
+        "event_id": "us100068jg",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2016-08-08",
+        "origin_time_utc": "2016-08-12T01:26:36.280000+00:00",
+        "magnitude": 7.2,
+        "event_id": "us10006d5h",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2016-08-15",
+        "origin_time_utc": "2016-08-19T07:32:22.710000+00:00",
+        "magnitude": 7.4,
+        "event_id": "us10006exl",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2016-08-29",
+        "origin_time_utc": "2016-08-29T04:29:57.860000+00:00",
+        "magnitude": 7.1,
+        "event_id": "us20006uy6",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2016-12-05",
+        "origin_time_utc": "2016-12-08T17:38:46.280000+00:00",
+        "magnitude": 7.8,
+        "event_id": "us20007z80",
+        "later_nearby_6p5_event_ids": [
+          "us20007zbn",
+          "us20007zlq"
+        ],
+        "later_nearby_6p5_distances_km": [
+          17.9,
+          22.7
+        ]
+      },
+      {
+        "week": "2016-12-12",
+        "origin_time_utc": "2016-12-17T10:51:10.500000+00:00",
+        "magnitude": 7.9,
+        "event_id": "us200081v8",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2017-01-09",
+        "origin_time_utc": "2017-01-10T06:13:48.140000+00:00",
+        "magnitude": 7.3,
+        "event_id": "us10007s9c",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2017-07-17",
+        "origin_time_utc": "2017-07-17T23:34:13.740000+00:00",
+        "magnitude": 7.7,
+        "event_id": "us20009x42",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2017-09-04",
+        "origin_time_utc": "2017-09-08T04:49:19.180000+00:00",
+        "magnitude": 8.2,
+        "event_id": "us2000ahv0",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2017-09-18",
+        "origin_time_utc": "2017-09-19T18:14:38.090000+00:00",
+        "magnitude": 7.1,
+        "event_id": "us2000ar20",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2018-01-08",
+        "origin_time_utc": "2018-01-10T02:51:33.290000+00:00",
+        "magnitude": 7.5,
+        "event_id": "us1000c2zy",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2018-01-22",
+        "origin_time_utc": "2018-01-23T09:31:40.890000+00:00",
+        "magnitude": 7.9,
+        "event_id": "us2000cmy3",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2018-02-12",
+        "origin_time_utc": "2018-02-16T23:39:39.280000+00:00",
+        "magnitude": 7.2,
+        "event_id": "us2000d3km",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2018-08-20",
+        "origin_time_utc": "2018-08-21T21:31:47.600000+00:00",
+        "magnitude": 7.3,
+        "event_id": "us1000gez7",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2018-08-27",
+        "origin_time_utc": "2018-08-29T03:51:56.100000+00:00",
+        "magnitude": 7.1,
+        "event_id": "us1000gjaz",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2018-09-03",
+        "origin_time_utc": "2018-09-06T15:49:18.710000+00:00",
+        "magnitude": 7.9,
+        "event_id": "us2000h9e2",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2018-09-24",
+        "origin_time_utc": "2018-09-28T10:02:45.250000+00:00",
+        "magnitude": 7.5,
+        "event_id": "us1000h3p4",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2018-10-08",
+        "origin_time_utc": "2018-10-10T20:48:20.100000+00:00",
+        "magnitude": 7,
+        "event_id": "us1000haa3",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2018-11-26",
+        "origin_time_utc": "2018-11-30T17:29:29.330000+00:00",
+        "magnitude": 7.1,
+        "event_id": "ak018fcnsk91",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2018-12-03",
+        "origin_time_utc": "2018-12-05T04:18:08.420000+00:00",
+        "magnitude": 7.5,
+        "event_id": "us1000i2gt",
+        "later_nearby_6p5_event_ids": [
+          "us1000i2k0"
+        ],
+        "later_nearby_6p5_distances_km": [
+          34.0
+        ]
+      },
+      {
+        "week": "2018-12-10",
+        "origin_time_utc": "2018-12-11T02:26:29.420000+00:00",
+        "magnitude": 7.1,
+        "event_id": "us2000isc8",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2018-12-17",
+        "origin_time_utc": "2018-12-20T17:01:55.150000+00:00",
+        "magnitude": 7.3,
+        "event_id": "us2000ivfw",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2018-12-24",
+        "origin_time_utc": "2018-12-29T03:39:09.740000+00:00",
+        "magnitude": 7,
+        "event_id": "us2000iyta",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2019-02-18",
+        "origin_time_utc": "2019-02-22T10:17:23.770000+00:00",
+        "magnitude": 7.5,
+        "event_id": "us2000jlfv",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2019-02-25",
+        "origin_time_utc": "2019-03-01T08:50:42.591000+00:00",
+        "magnitude": 7,
+        "event_id": "us1000j96d",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2019-05-06",
+        "origin_time_utc": "2019-05-06T21:19:37.983000+00:00",
+        "magnitude": 7.1,
+        "event_id": "us70003hqb",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2019-05-13",
+        "origin_time_utc": "2019-05-14T12:58:25.939000+00:00",
+        "magnitude": 7.6,
+        "event_id": "us70003kyy",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2019-06-10",
+        "origin_time_utc": "2019-06-15T22:55:04.130000+00:00",
+        "magnitude": 7.3,
+        "event_id": "us6000417i",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2019-06-24",
+        "origin_time_utc": "2019-06-24T02:53:39.830000+00:00",
+        "magnitude": 7.3,
+        "event_id": "us600044zz",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2019-07-01",
+        "origin_time_utc": "2019-07-06T03:19:53.040000+00:00",
+        "magnitude": 7.1,
+        "event_id": "ci38457511",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2019-11-11",
+        "origin_time_utc": "2019-11-14T16:17:40.578000+00:00",
+        "magnitude": 7.1,
+        "event_id": "us60006bjl",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2020-01-27",
+        "origin_time_utc": "2020-01-28T19:10:24.918000+00:00",
+        "magnitude": 7.7,
+        "event_id": "us60007idc",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2020-02-10",
+        "origin_time_utc": "2020-02-13T10:33:44.406000+00:00",
+        "magnitude": 7,
+        "event_id": "us70007pa9",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2020-03-23",
+        "origin_time_utc": "2020-03-25T02:49:21.160000+00:00",
+        "magnitude": 7.5,
+        "event_id": "us70008fi4",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2020-06-15",
+        "origin_time_utc": "2020-06-18T12:49:53.844000+00:00",
+        "magnitude": 7.4,
+        "event_id": "us6000ae4n",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2020-06-22",
+        "origin_time_utc": "2020-06-23T15:29:04.350000+00:00",
+        "magnitude": 7.4,
+        "event_id": "us6000ah9t",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2020-07-13",
+        "origin_time_utc": "2020-07-17T02:50:22.178000+00:00",
+        "magnitude": 7,
+        "event_id": "us7000aq3e",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2020-07-20",
+        "origin_time_utc": "2020-07-22T06:12:44.810000+00:00",
+        "magnitude": 7.8,
+        "event_id": "us7000asvb",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2020-10-19",
+        "origin_time_utc": "2020-10-19T20:54:38.950000+00:00",
+        "magnitude": 7.6,
+        "event_id": "us6000c9hg",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2020-10-26",
+        "origin_time_utc": "2020-10-30T11:51:27.348000+00:00",
+        "magnitude": 7,
+        "event_id": "us7000c7y0",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2021-01-18",
+        "origin_time_utc": "2021-01-21T12:23:04.255000+00:00",
+        "magnitude": 7,
+        "event_id": "us7000d20e",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2021-02-08",
+        "origin_time_utc": "2021-02-10T13:19:55.530000+00:00",
+        "magnitude": 7.7,
+        "event_id": "us6000dg77",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2021-03-01",
+        "origin_time_utc": "2021-03-04T13:27:34.647000+00:00",
+        "magnitude": 7.3,
+        "event_id": "us7000dffl",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2021-03-15",
+        "origin_time_utc": "2021-03-20T09:09:43.966000+00:00",
+        "magnitude": 7,
+        "event_id": "us7000dl6y",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2021-05-17",
+        "origin_time_utc": "2021-05-21T18:04:13.565000+00:00",
+        "magnitude": 7.3,
+        "event_id": "us7000e54r",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2021-07-26",
+        "origin_time_utc": "2021-07-29T06:15:49.188000+00:00",
+        "magnitude": 8.2,
+        "event_id": "ak0219neiszm",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2021-08-09",
+        "origin_time_utc": "2021-08-11T17:46:13.143000+00:00",
+        "magnitude": 7.1,
+        "event_id": "us6000f48v",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2021-09-06",
+        "origin_time_utc": "2021-09-08T01:47:47.437000+00:00",
+        "magnitude": 7,
+        "event_id": "us7000f93v",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2021-09-27",
+        "origin_time_utc": "2021-10-02T06:29:17.897000+00:00",
+        "magnitude": 7.3,
+        "event_id": "us6000fr0b",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2021-12-13",
+        "origin_time_utc": "2021-12-14T03:20:23.809000+00:00",
+        "magnitude": 7.3,
+        "event_id": "us6000gc2a",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2021-12-27",
+        "origin_time_utc": "2021-12-29T18:25:51.962000+00:00",
+        "magnitude": 7.3,
+        "event_id": "us7000g7lx",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2022-03-14",
+        "origin_time_utc": "2022-03-16T14:36:30.997000+00:00",
+        "magnitude": 7.3,
+        "event_id": "us6000h519",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2022-03-28",
+        "origin_time_utc": "2022-03-31T05:44:01.146000+00:00",
+        "magnitude": 7,
+        "event_id": "us7000gymk",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2022-05-23",
+        "origin_time_utc": "2022-05-26T12:02:21.110000+00:00",
+        "magnitude": 7.2,
+        "event_id": "us7000hcmn",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2022-07-25",
+        "origin_time_utc": "2022-07-27T00:43:26.871000+00:00",
+        "magnitude": 7,
+        "event_id": "us6000i5rd",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2022-09-05",
+        "origin_time_utc": "2022-09-10T23:47:00.233000+00:00",
+        "magnitude": 7.6,
+        "event_id": "us6000iitd",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2022-09-12",
+        "origin_time_utc": "2022-09-14T11:04:06.558000+00:00",
+        "magnitude": 7,
+        "event_id": "us7000i7ya",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2022-09-19",
+        "origin_time_utc": "2022-09-19T18:05:08.217000+00:00",
+        "magnitude": 7.6,
+        "event_id": "us7000i9bw",
+        "later_nearby_6p5_event_ids": [
+          "us7000ia36"
+        ],
+        "later_nearby_6p5_distances_km": [
+          21.3
+        ]
+      },
+      {
+        "week": "2022-11-07",
+        "origin_time_utc": "2022-11-09T09:51:04.068000+00:00",
+        "magnitude": 7,
+        "event_id": "us7000ingi",
+        "later_nearby_6p5_event_ids": [
+          "us7000inht"
+        ],
+        "later_nearby_6p5_distances_km": [
+          57.5
+        ]
+      },
+      {
+        "week": "2022-11-21",
+        "origin_time_utc": "2022-11-22T02:03:06.891000+00:00",
+        "magnitude": 7,
+        "event_id": "us7000irfb",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2023-01-09",
+        "origin_time_utc": "2023-01-09T17:47:35.037000+00:00",
+        "magnitude": 7.6,
+        "event_id": "us7000j36j",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2023-01-16",
+        "origin_time_utc": "2023-01-18T06:06:11.454000+00:00",
+        "magnitude": 7,
+        "event_id": "us7000j553",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2023-02-06",
+        "origin_time_utc": "2023-02-06T01:17:34.342000+00:00",
+        "magnitude": 7.8,
+        "event_id": "us6000jllz",
+        "later_nearby_6p5_event_ids": [
+          "us6000jlm1",
+          "us6000jlqa"
+        ],
+        "later_nearby_6p5_distances_km": [
+          11.5,
+          88.7
+        ]
+      },
+      {
+        "week": "2023-03-13",
+        "origin_time_utc": "2023-03-16T00:56:00.149000+00:00",
+        "magnitude": 7,
+        "event_id": "us7000jkbd",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2023-04-10",
+        "origin_time_utc": "2023-04-14T09:55:45.220000+00:00",
+        "magnitude": 7,
+        "event_id": "us6000k49j",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2023-04-24",
+        "origin_time_utc": "2023-04-24T00:41:55.894000+00:00",
+        "magnitude": 7.1,
+        "event_id": "us6000k6mg",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2023-05-08",
+        "origin_time_utc": "2023-05-10T16:02:00.334000+00:00",
+        "magnitude": 7.6,
+        "event_id": "us6000kawn",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2023-05-15",
+        "origin_time_utc": "2023-05-19T02:57:03.172000+00:00",
+        "magnitude": 7.7,
+        "event_id": "us6000kd0n",
+        "later_nearby_6p5_event_ids": [
+          "us6000kdce",
+          "us6000kdcu"
+        ],
+        "later_nearby_6p5_distances_km": [
+          26.1,
+          33.9
+        ]
+      },
+      {
+        "week": "2023-06-12",
+        "origin_time_utc": "2023-06-15T18:06:28.572000+00:00",
+        "magnitude": 7.2,
+        "event_id": "us7000k8qh",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2023-08-28",
+        "origin_time_utc": "2023-08-28T19:55:30.875000+00:00",
+        "magnitude": 7.1,
+        "event_id": "us7000krjx",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2023-11-06",
+        "origin_time_utc": "2023-11-08T04:53:49.631000+00:00",
+        "magnitude": 7.1,
+        "event_id": "us7000l9h4",
+        "later_nearby_6p5_event_ids": [
+          "us7000l9ku"
+        ],
+        "later_nearby_6p5_distances_km": [
+          48.1
+        ]
+      },
+      {
+        "week": "2023-11-27",
+        "origin_time_utc": "2023-12-02T14:37:04.454000+00:00",
+        "magnitude": 7.6,
+        "event_id": "us7000lff4",
+        "later_nearby_6p5_event_ids": [
+          "us7000lftp",
+          "us7000lfxx"
+        ],
+        "later_nearby_6p5_distances_km": [
+          36.5,
+          53.9
+        ]
+      },
+      {
+        "week": "2023-12-04",
+        "origin_time_utc": "2023-12-07T12:56:30.184000+00:00",
+        "magnitude": 7.1,
+        "event_id": "us7000lgwp",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2024-01-01",
+        "origin_time_utc": "2024-01-01T07:10:09.476000+00:00",
+        "magnitude": 7.5,
+        "event_id": "us6000m0xl",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2024-01-22",
+        "origin_time_utc": "2024-01-22T18:09:04.340000+00:00",
+        "magnitude": 7,
+        "event_id": "us7000lsze",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2024-04-01",
+        "origin_time_utc": "2024-04-02T23:58:12.173000+00:00",
+        "magnitude": 7.4,
+        "event_id": "us7000m9g4",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2024-06-24",
+        "origin_time_utc": "2024-06-28T05:36:36.902000+00:00",
+        "magnitude": 7.2,
+        "event_id": "us6000n8tq",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2024-07-08",
+        "origin_time_utc": "2024-07-11T02:13:18.585000+00:00",
+        "magnitude": 7.1,
+        "event_id": "us7000myfa",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2024-07-15",
+        "origin_time_utc": "2024-07-19T01:50:48.571000+00:00",
+        "magnitude": 7.4,
+        "event_id": "us7000n05d",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2024-08-05",
+        "origin_time_utc": "2024-08-08T07:42:55.206000+00:00",
+        "magnitude": 7.1,
+        "event_id": "us6000nith",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2024-08-12",
+        "origin_time_utc": "2024-08-17T19:10:26.820000+00:00",
+        "magnitude": 7,
+        "event_id": "us7000n7n8",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2024-12-02",
+        "origin_time_utc": "2024-12-05T18:44:21.110000+00:00",
+        "magnitude": 7,
+        "event_id": "nc75095651",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2024-12-16",
+        "origin_time_utc": "2024-12-17T01:47:25.741000+00:00",
+        "magnitude": 7.3,
+        "event_id": "us7000nzf3",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2025-01-06",
+        "origin_time_utc": "2025-01-07T01:05:16.734000+00:00",
+        "magnitude": 7.1,
+        "event_id": "us6000pi9w",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2025-02-03",
+        "origin_time_utc": "2025-02-08T23:23:14.697000+00:00",
+        "magnitude": 7.6,
+        "event_id": "us7000pcdl",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2025-03-24",
+        "origin_time_utc": "2025-03-28T06:20:52.715000+00:00",
+        "magnitude": 7.7,
+        "event_id": "us7000pn9s",
+        "later_nearby_6p5_event_ids": [
+          "us7000pn9z"
+        ],
+        "later_nearby_6p5_distances_km": [
+          35.0
+        ]
+      },
+      {
+        "week": "2025-04-28",
+        "origin_time_utc": "2025-05-02T12:58:26.014000+00:00",
+        "magnitude": 7.4,
+        "event_id": "us7000pwkn",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2025-07-14",
+        "origin_time_utc": "2025-07-16T20:37:41.667000+00:00",
+        "magnitude": 7.3,
+        "event_id": "us7000qd1y",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2025-07-28",
+        "origin_time_utc": "2025-07-28T22:10:35.109000+00:00",
+        "magnitude": 7,
+        "event_id": "us6000qvsf",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2025-08-18",
+        "origin_time_utc": "2025-08-22T02:16:18.246000+00:00",
+        "magnitude": 7.5,
+        "event_id": "us6000r2xq",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2025-09-08",
+        "origin_time_utc": "2025-09-13T02:37:56.761000+00:00",
+        "magnitude": 7.4,
+        "event_id": "us7000qvw5",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2025-09-15",
+        "origin_time_utc": "2025-09-18T18:58:14.939000+00:00",
+        "magnitude": 7.8,
+        "event_id": "us7000qx2g",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2025-10-06",
+        "origin_time_utc": "2025-10-10T01:43:59.585000+00:00",
+        "magnitude": 7.4,
+        "event_id": "us6000rfwz",
+        "later_nearby_6p5_event_ids": [
+          "us6000rg2r"
+        ],
+        "later_nearby_6p5_distances_km": [
+          9.0
+        ]
+      },
+      {
+        "week": "2025-12-01",
+        "origin_time_utc": "2025-12-06T20:41:49.288000+00:00",
+        "magnitude": 7,
+        "event_id": "us6000rsy1",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2025-12-08",
+        "origin_time_utc": "2025-12-08T14:15:09.896000+00:00",
+        "magnitude": 7.6,
+        "event_id": "us6000rtdt",
+        "later_nearby_6p5_event_ids": [
+          "us6000rtie",
+          "us6000ruc4"
+        ],
+        "later_nearby_6p5_distances_km": [
+          81.2,
+          54.2
+        ]
+      },
+      {
+        "week": "2026-03-23",
+        "origin_time_utc": "2026-03-24T04:37:51.627000+00:00",
+        "magnitude": 7.5,
+        "event_id": "us7000s789",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2026-03-30",
+        "origin_time_utc": "2026-03-30T08:44:13.780000+00:00",
+        "magnitude": 7.3,
+        "event_id": "us7000s8q0",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2026-04-20",
+        "origin_time_utc": "2026-04-20T07:52:58.908000+00:00",
+        "magnitude": 7.4,
+        "event_id": "us6000sri7",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2026-06-22",
+        "origin_time_utc": "2026-06-24T22:04:31.806000+00:00",
+        "magnitude": 7.2,
+        "event_id": "us6000t7zc",
+        "later_nearby_6p5_event_ids": [
+          "us6000t7zp"
+        ],
+        "later_nearby_6p5_distances_km": [
+          148.2
+        ]
+      },
+      {
+        "week": "2026-07-13",
+        "origin_time_utc": "2026-07-17T14:48:39.881000+00:00",
+        "magnitude": 7.3,
+        "event_id": "us7000t1bu",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      },
+      {
+        "week": "2026-08-10",
+        "origin_time_utc": "2026-08-10T12:34:28.828000+00:00",
+        "magnitude": 7.4,
+        "event_id": "us6000tjl2",
+        "later_nearby_6p5_event_ids": [],
+        "later_nearby_6p5_distances_km": []
+      }
+    ]
+  },
+  "recent_period": {
+    "closed_contracts": 8,
+    "contract_details": [
+      {
+        "slug": "how-many-6pt5-or-above-earthquakes-worldwide-september-28-october-4",
+        "window_timezone": "ET",
+        "start_utc": "2026-09-28T04:00:00+00:00",
+        "end_utc": "2026-10-05T04:00:00+00:00",
+        "settled_count": 0,
+        "triggers": []
+      },
+      {
+        "slug": "how-many-6pt5-or-above-earthquakes-worldwide-october-5-october-11",
+        "window_timezone": "ET",
+        "start_utc": "2026-10-05T04:00:00+00:00",
+        "end_utc": "2026-10-12T04:00:00+00:00",
+        "settled_count": 2,
+        "triggers": [
+          {
+            "week": "2026-10-05",
+            "origin_time_utc": "2026-10-09T17:56:05.537000+00:00",
+            "magnitude": 7.7,
+            "event_id": "us6000u18k",
+            "later_nearby_6p5_event_ids": [
+              "us6000u19w"
+            ],
+            "later_nearby_6p5_distances_km": [
+              77.0
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "how-many-6pt5-or-above-earthquakes-worldwide-october-12-october-18",
+        "window_timezone": "ET",
+        "start_utc": "2026-10-12T04:00:00+00:00",
+        "end_utc": "2026-10-19T04:00:00+00:00",
+        "settled_count": 3,
+        "triggers": []
+      },
+      {
+        "slug": "how-many-6pt5-or-above-earthquakes-worldwide-october-19-october-25",
+        "window_timezone": "ET",
+        "start_utc": "2026-10-19T04:00:00+00:00",
+        "end_utc": "2026-10-26T04:00:00+00:00",
+        "settled_count": 3,
+        "triggers": [
+          {
+            "week": "2026-10-19",
+            "origin_time_utc": "2026-10-22T14:33:40.279000+00:00",
+            "magnitude": 7,
+            "event_id": "us6000u43g",
+            "later_nearby_6p5_event_ids": [],
+            "later_nearby_6p5_distances_km": []
+          }
+        ]
+      },
+      {
+        "slug": "how-many-6pt5-or-above-earthquakes-worldwide-october-26-november-1",
+        "window_timezone": "ET",
+        "start_utc": "2026-10-26T04:00:00+00:00",
+        "end_utc": "2026-11-02T05:00:00+00:00",
+        "settled_count": 0,
+        "triggers": []
+      },
+      {
+        "slug": "how-many-6pt5-or-above-earthquakes-worldwide-november-2-november-8",
+        "window_timezone": "ET",
+        "start_utc": "2026-11-02T05:00:00+00:00",
+        "end_utc": "2026-11-09T05:00:00+00:00",
+        "settled_count": 0,
+        "triggers": []
+      },
+      {
+        "slug": "how-many-6pt5-or-above-earthquakes-worldwide-november-9-november-15",
+        "window_timezone": "ET",
+        "start_utc": "2026-11-09T05:00:00+00:00",
+        "end_utc": "2026-11-16T05:00:00+00:00",
+        "settled_count": 0,
+        "triggers": []
+      },
+      {
+        "slug": "how-many-6pt5-or-above-earthquakes-worldwide-november-16-november-22",
+        "window_timezone": "ET",
+        "start_utc": "2026-11-16T05:00:00+00:00",
+        "end_utc": "2026-11-23T05:00:00+00:00",
+        "settled_count": 4,
+        "triggers": []
+      }
+    ],
+    "triggers": 2,
+    "with_later_nearby_6p5": 1
+  },
+  "quote_probe": {
+    "method": "Latest archived best bid and ask 20 minutes after first retained US origin product showing M7+. Archived quotes were checked for existence only. Displayed depth, expected value and fills were not evaluated. USGS product creation is a timestamp proxy for feed availability.",
+    "samples": [
+      {
+        "event_id": "us6000u18k",
+        "market_slug": "how-many-6pt5-or-above-earthquakes-worldwide-october-5-october-11",
+        "first_us_origin_product": "2026-10-09T18:11:12.040000+00:00",
+        "first_us_origin_product_magnitude": 7.6,
+        "probe_timestamp_utc": "2026-10-09T18:31:12.040000+00:00",
+        "quoted_buckets": {
+          "0": {
+            "yes_bid": 0.01,
+            "yes_ask": 0.03,
+            "quote_timestamp_utc": "2026-10-09T18:31:09.522000+00:00"
+          },
+          "1": {
+            "yes_bid": 0.59,
+            "yes_ask": 0.63,
+            "quote_timestamp_utc": "2026-10-09T18:30:57.711000+00:00"
+          },
+          "more than 5": {
+            "yes_bid": 0.001,
+            "yes_ask": 0.012,
+            "quote_timestamp_utc": "2026-10-09T18:30:48.762000+00:00"
+          },
+          "4": {
+            "yes_bid": 0.001,
+            "yes_ask": 0.021,
+            "quote_timestamp_utc": "2026-10-09T18:30:33.973000+00:00"
+          },
+          "5": {
+            "yes_bid": 0.001,
+            "yes_ask": 0.012,
+            "quote_timestamp_utc": "2026-10-09T18:30:32.923000+00:00"
+          },
+          "2": {
+            "yes_bid": 0.26,
+            "yes_ask": 0.3,
+            "quote_timestamp_utc": "2026-10-09T18:31:11.180000+00:00"
+          },
+          "3": {
+            "yes_bid": 0.009,
+            "yes_ask": 0.089,
+            "quote_timestamp_utc": "2026-10-09T18:31:02.150000+00:00"
+          }
+        },
+        "updates_with_bid_ask_by_probe": 14469
+      },
+      {
+        "event_id": "us6000u43g",
+        "market_slug": "how-many-6pt5-or-above-earthquakes-worldwide-october-19-october-25",
+        "first_us_origin_product": "2026-10-22T14:52:51.040000+00:00",
+        "first_us_origin_product_magnitude": 7.0,
+        "probe_timestamp_utc": "2026-10-22T15:12:51.040000+00:00",
+        "quoted_buckets": {
+          "4": {
+            "yes_bid": 0.003,
+            "yes_ask": 0.148,
+            "quote_timestamp_utc": "2026-10-22T15:12:50.973000+00:00"
+          },
+          "1": {
+            "yes_bid": 0.61,
+            "yes_ask": 0.64,
+            "quote_timestamp_utc": "2026-10-22T15:12:45.202000+00:00"
+          },
+          "0": {
+            "yes_bid": 0.0,
+            "yes_ask": 0.001,
+            "quote_timestamp_utc": "2026-10-22T15:12:33.424000+00:00"
+          },
+          "2": {
+            "yes_bid": 0.26,
+            "yes_ask": 0.29,
+            "quote_timestamp_utc": "2026-10-22T15:12:26.486000+00:00"
+          },
+          "5": {
+            "yes_bid": 0.001,
+            "yes_ask": 0.009,
+            "quote_timestamp_utc": "2026-10-22T15:12:46.544000+00:00"
+          },
+          "3": {
+            "yes_bid": 0.027,
+            "yes_ask": 0.256,
+            "quote_timestamp_utc": "2026-10-22T15:12:50.790000+00:00"
+          },
+          "more than 5": {
+            "yes_bid": 0.001,
+            "yes_ask": 0.114,
+            "quote_timestamp_utc": "2026-10-22T15:12:50.358000+00:00"
+          }
+        },
+        "updates_with_bid_ask_by_probe": 3506
+      }
+    ]
+  }
+}

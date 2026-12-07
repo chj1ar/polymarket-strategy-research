@@ -1,0 +1,147 @@
+{
+  "holdout": {
+    "open": {
+      "games": 1229,
+      "added_signal_logloss_delta": 0.0013068023521602833,
+      "delta_by_month": {
+        "2025-10": -0.00040662547089258987,
+        "2025-11": 0.006638951676424069,
+        "2025-12": -0.00232856663661762,
+        "2026-01": 0.004983079830649844,
+        "2026-02": 0.000505044505479931,
+        "2026-03": -0.0012214890596108773,
+        "2026-04": -0.0032489617821615086
+      },
+      "sportsbook_flat_stake_diagnostic": {
+        "score_model": {
+          "n": 972,
+          "return_per_unit_staked": -0.09603904428322978
+        },
+        "market_plus_scores": {
+          "n": 523,
+          "return_per_unit_staked": -0.01946993892153645
+        }
+      }
+    },
+    "close": {
+      "games": 1229,
+      "added_signal_logloss_delta": 0.0010223006930657657,
+      "delta_by_month": {
+        "2025-10": 0.004325744989097916,
+        "2025-11": 0.004923374505578799,
+        "2025-12": -0.004333704691929984,
+        "2026-01": 0.002412783033524213,
+        "2026-02": 0.0007584530994152383,
+        "2026-03": -0.000255504203894842,
+        "2026-04": 0.0006581077983785068
+      },
+      "sportsbook_flat_stake_diagnostic": {
+        "score_model": {
+          "n": 984,
+          "return_per_unit_staked": -0.12633167618203472
+        },
+        "market_plus_scores": {
+          "n": 506,
+          "return_per_unit_staked": -0.010203411630484008
+        }
+      }
+    }
+  },
+  "settled_paper_trades": {
+    "score_only": [
+      {
+        "game": "nba-mia-cle-2026-11-29",
+        "team": "Cavaliers",
+        "wins": false,
+        "pnl": -5.125
+      },
+      {
+        "game": "nba-lal-mem-2026-11-29",
+        "team": "Grizzlies",
+        "wins": false,
+        "pnl": -3.61375
+      },
+      {
+        "game": "nba-bos-sas-2026-11-29",
+        "team": "Celtics",
+        "wins": false,
+        "pnl": -3.8165499999999994
+      },
+      {
+        "game": "nba-phx-uta-2026-11-29",
+        "team": "Suns",
+        "wins": false,
+        "pnl": -6.6137500000000005
+      },
+      {
+        "game": "nba-nop-por-2026-11-29",
+        "team": "Trail Blazers",
+        "wins": true,
+        "pnl": 2.01705
+      },
+      {
+        "game": "nba-orl-det-2026-11-29",
+        "team": "Pistons",
+        "wins": false,
+        "pnl": -6.5152
+      },
+      {
+        "game": "nba-atl-nyk-2026-11-29",
+        "team": "Hawks",
+        "wins": true,
+        "pnl": 6.487799999999999
+      }
+    ],
+    "opening_benchmark_plus_scores": [
+      {
+        "game": "nba-mia-cle-2026-11-29",
+        "team": "Cavaliers",
+        "wins": false,
+        "pnl": -5.125
+      },
+      {
+        "game": "nba-phx-uta-2026-11-29",
+        "team": "Suns",
+        "wins": false,
+        "pnl": -6.6137500000000005
+      },
+      {
+        "game": "nba-orl-det-2026-11-29",
+        "team": "Pistons",
+        "wins": false,
+        "pnl": -6.5152
+      }
+    ],
+    "sportsbooks": [],
+    "calibrated_sportsbooks": []
+  },
+  "settled_summary": {
+    "sportsbooks": {
+      "n": 0,
+      "pnl": 0,
+      "wins": 0
+    },
+    "score_only": {
+      "n": 7,
+      "pnl": -17.179399999999998,
+      "wins": 2
+    },
+    "opening_benchmark_plus_scores": {
+      "n": 3,
+      "pnl": -18.25395,
+      "wins": 0
+    },
+    "calibrated_sportsbooks": {
+      "n": 0,
+      "pnl": 0,
+      "wins": 0
+    }
+  },
+  "slate_games": 10,
+  "display_screen_max_net_cents": {
+    "us": -2.3347793582911445,
+    "international": -1.9955435785695939
+  },
+  "cross_venue_directions": 50,
+  "lowest_cross_venue_cost_before_fees_cents": 101
+}

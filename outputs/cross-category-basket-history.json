@@ -1,0 +1,593 @@
+{
+  "method": "CPI uses top-of-book size at paired archived decision times and the historical fee assumption from the CPI study. The US partial-fill calculation assumes one leg misses and the remaining legs settle.",
+  "international_cpi": [
+    {
+      "release": "2026-03-11",
+      "side": "yes",
+      "shares": 5,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-03-11",
+      "side": "no",
+      "shares": 5,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-03-11",
+      "side": "yes",
+      "shares": 10,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-03-11",
+      "side": "no",
+      "shares": 10,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-03-11",
+      "side": "yes",
+      "shares": 25,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-03-11",
+      "side": "no",
+      "shares": 25,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-03-11",
+      "side": "yes",
+      "shares": 50,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-03-11",
+      "side": "no",
+      "shares": 50,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-03-11",
+      "side": "yes",
+      "shares": 100,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-03-11",
+      "side": "no",
+      "shares": 100,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-04-10",
+      "side": "yes",
+      "shares": 5,
+      "status": "missing_book"
+    },
+    {
+      "release": "2026-04-10",
+      "side": "no",
+      "shares": 5,
+      "status": "missing_book"
+    },
+    {
+      "release": "2026-04-10",
+      "side": "yes",
+      "shares": 10,
+      "status": "missing_book"
+    },
+    {
+      "release": "2026-04-10",
+      "side": "no",
+      "shares": 10,
+      "status": "missing_book"
+    },
+    {
+      "release": "2026-04-10",
+      "side": "yes",
+      "shares": 25,
+      "status": "missing_book"
+    },
+    {
+      "release": "2026-04-10",
+      "side": "no",
+      "shares": 25,
+      "status": "missing_book"
+    },
+    {
+      "release": "2026-04-10",
+      "side": "yes",
+      "shares": 50,
+      "status": "missing_book"
+    },
+    {
+      "release": "2026-04-10",
+      "side": "no",
+      "shares": 50,
+      "status": "missing_book"
+    },
+    {
+      "release": "2026-04-10",
+      "side": "yes",
+      "shares": 100,
+      "status": "missing_book"
+    },
+    {
+      "release": "2026-04-10",
+      "side": "no",
+      "shares": 100,
+      "status": "missing_book"
+    },
+    {
+      "release": "2026-05-12",
+      "side": "yes",
+      "shares": 5,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-05-12",
+      "side": "no",
+      "shares": 5,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-05-12",
+      "side": "yes",
+      "shares": 10,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-05-12",
+      "side": "no",
+      "shares": 10,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-05-12",
+      "side": "yes",
+      "shares": 25,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-05-12",
+      "side": "no",
+      "shares": 25,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-05-12",
+      "side": "yes",
+      "shares": 50,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-05-12",
+      "side": "no",
+      "shares": 50,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-05-12",
+      "side": "yes",
+      "shares": 100,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-05-12",
+      "side": "no",
+      "shares": 100,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-06-10",
+      "side": "yes",
+      "shares": 5,
+      "status": "priced",
+      "pnl": -1.14999
+    },
+    {
+      "release": "2026-06-10",
+      "side": "no",
+      "shares": 5,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-06-10",
+      "side": "yes",
+      "shares": 10,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-06-10",
+      "side": "no",
+      "shares": 10,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-06-10",
+      "side": "yes",
+      "shares": 25,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-06-10",
+      "side": "no",
+      "shares": 25,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-06-10",
+      "side": "yes",
+      "shares": 50,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-06-10",
+      "side": "no",
+      "shares": 50,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-06-10",
+      "side": "yes",
+      "shares": 100,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-06-10",
+      "side": "no",
+      "shares": 100,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-07-14",
+      "side": "yes",
+      "shares": 5,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-07-14",
+      "side": "no",
+      "shares": 5,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-07-14",
+      "side": "yes",
+      "shares": 10,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-07-14",
+      "side": "no",
+      "shares": 10,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-07-14",
+      "side": "yes",
+      "shares": 25,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-07-14",
+      "side": "no",
+      "shares": 25,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-07-14",
+      "side": "yes",
+      "shares": 50,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-07-14",
+      "side": "no",
+      "shares": 50,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-07-14",
+      "side": "yes",
+      "shares": 100,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-07-14",
+      "side": "no",
+      "shares": 100,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-08-12",
+      "side": "yes",
+      "shares": 5,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-08-12",
+      "side": "no",
+      "shares": 5,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-08-12",
+      "side": "yes",
+      "shares": 10,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-08-12",
+      "side": "no",
+      "shares": 10,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-08-12",
+      "side": "yes",
+      "shares": 25,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-08-12",
+      "side": "no",
+      "shares": 25,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-08-12",
+      "side": "yes",
+      "shares": 50,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-08-12",
+      "side": "no",
+      "shares": 50,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-08-12",
+      "side": "yes",
+      "shares": 100,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-08-12",
+      "side": "no",
+      "shares": 100,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-09-11",
+      "side": "yes",
+      "shares": 5,
+      "status": "priced",
+      "pnl": -1.15487
+    },
+    {
+      "release": "2026-09-11",
+      "side": "no",
+      "shares": 5,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-09-11",
+      "side": "yes",
+      "shares": 10,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-09-11",
+      "side": "no",
+      "shares": 10,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-09-11",
+      "side": "yes",
+      "shares": 25,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-09-11",
+      "side": "no",
+      "shares": 25,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-09-11",
+      "side": "yes",
+      "shares": 50,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-09-11",
+      "side": "no",
+      "shares": 50,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-09-11",
+      "side": "yes",
+      "shares": 100,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-09-11",
+      "side": "no",
+      "shares": 100,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-10-14",
+      "side": "yes",
+      "shares": 5,
+      "status": "priced",
+      "pnl": -0.97342
+    },
+    {
+      "release": "2026-10-14",
+      "side": "no",
+      "shares": 5,
+      "status": "priced",
+      "pnl": -0.37304
+    },
+    {
+      "release": "2026-10-14",
+      "side": "yes",
+      "shares": 10,
+      "status": "priced",
+      "pnl": -1.94683
+    },
+    {
+      "release": "2026-10-14",
+      "side": "no",
+      "shares": 10,
+      "status": "priced",
+      "pnl": -0.74608
+    },
+    {
+      "release": "2026-10-14",
+      "side": "yes",
+      "shares": 25,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-10-14",
+      "side": "no",
+      "shares": 25,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-10-14",
+      "side": "yes",
+      "shares": 50,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-10-14",
+      "side": "no",
+      "shares": 50,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-10-14",
+      "side": "yes",
+      "shares": 100,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-10-14",
+      "side": "no",
+      "shares": 100,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-11-10",
+      "side": "yes",
+      "shares": 5,
+      "status": "priced",
+      "pnl": -4.78053
+    },
+    {
+      "release": "2026-11-10",
+      "side": "no",
+      "shares": 5,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-11-10",
+      "side": "yes",
+      "shares": 10,
+      "status": "priced",
+      "pnl": -9.56107
+    },
+    {
+      "release": "2026-11-10",
+      "side": "no",
+      "shares": 10,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-11-10",
+      "side": "yes",
+      "shares": 25,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-11-10",
+      "side": "no",
+      "shares": 25,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-11-10",
+      "side": "yes",
+      "shares": 50,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-11-10",
+      "side": "no",
+      "shares": 50,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-11-10",
+      "side": "yes",
+      "shares": 100,
+      "status": "insufficient_displayed_depth"
+    },
+    {
+      "release": "2026-11-10",
+      "side": "no",
+      "shares": 100,
+      "status": "insufficient_displayed_depth"
+    }
+  ],
+  "us_near_miss": {
+    "event": "temp-miahigh-2026-07-14",
+    "shares": 10,
+    "full_pnl": 0.24,
+    "entry_capital": 49.76,
+    "later_ask_by_leg": [
+      {
+        "slug": "tc-temp-miahigh-2026-07-14-gte90lt91f",
+        "no_ask": 0.96,
+        "quote_time": 1784031112.0
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-07-14-gte92lt93f",
+        "no_ask": 0.5700000000000001,
+        "quote_time": 1784031112.0
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-07-14-gte94lt95f",
+        "no_ask": 0.49,
+        "quote_time": 1784031112.0
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-07-14-gte96lt97f",
+        "no_ask": 0.97,
+        "quote_time": 1784031112.0
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-07-14-gte98f",
+        "no_ask": 0.99,
+        "quote_time": 1784031112.0
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-07-14-lt90f",
+        "no_ask": 0.99,
+        "quote_time": 1784031112.0
+      }
+    ],
+    "worst_one_missing_held_pnl": -4.71,
+    "full_pnl_at_later_asks": -0.06
+  }
+}

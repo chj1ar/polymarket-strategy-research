@@ -1,0 +1,191 @@
+{
+  "method": "Exact optimum across all sequential orderings at each saved initial quote. Stop at first full-order miss and hold the remaining partial portfolio. Uses ordinary Fed settlement states and fixed starting entry costs, and ignores quote changes, unwind and fill probability.",
+  "results": [
+    {
+      "at": "2026-12-03T21:57:14.111089+00:00",
+      "best_stop_on_first_miss_hold_loss": 610.64695,
+      "full_fill_floor_pnl": 6.87505,
+      "steps": [
+        {
+          "leg": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 372.331
+        },
+        {
+          "leg": "will-the-fed-hikepausecut-in-the-next-three-decisions-decjanmar-2027",
+          "side": "no",
+          "worst_hold_loss_after_fill": 367.36787
+        },
+        {
+          "leg": "will-the-fed-hikepausepause-in-the-next-three-decisions-decjanmar-2027",
+          "side": "no",
+          "worst_hold_loss_after_fill": 291.15295
+        },
+        {
+          "leg": "will-the-fed-hikehikehike-in-the-next-three-decisions-decjanmar-2027",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 573.16895
+        },
+        {
+          "leg": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 589.43878
+        },
+        {
+          "leg": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 598.52797
+        },
+        {
+          "leg": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 608.62697
+        },
+        {
+          "leg": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 609.63696
+        },
+        {
+          "leg": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 610.64695
+        },
+        {
+          "leg": "will-the-fed-increase-interest-rates-by-50-bps-after-the-march-2027-meeting",
+          "side": "no",
+          "worst_hold_loss_after_fill": 600.74595
+        },
+        {
+          "leg": "will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
+          "side": "no",
+          "worst_hold_loss_after_fill": 0.0
+        }
+      ]
+    },
+    {
+      "at": "2026-12-03T21:57:21.265919+00:00",
+      "best_stop_on_first_miss_hold_loss": 612.76846,
+      "full_fill_floor_pnl": 4.75354,
+      "steps": [
+        {
+          "leg": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 372.331
+        },
+        {
+          "leg": "will-the-fed-hikepausecut-in-the-next-three-decisions-decjanmar-2027",
+          "side": "no",
+          "worst_hold_loss_after_fill": 367.36787
+        },
+        {
+          "leg": "will-the-fed-hikepausepause-in-the-next-three-decisions-decjanmar-2027",
+          "side": "no",
+          "worst_hold_loss_after_fill": 293.27446
+        },
+        {
+          "leg": "will-the-fed-hikehikehike-in-the-next-three-decisions-decjanmar-2027",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 575.29046
+        },
+        {
+          "leg": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 591.56029
+        },
+        {
+          "leg": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 600.64948
+        },
+        {
+          "leg": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 610.74848
+        },
+        {
+          "leg": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 611.75847
+        },
+        {
+          "leg": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 612.76846
+        },
+        {
+          "leg": "will-the-fed-increase-interest-rates-by-50-bps-after-the-march-2027-meeting",
+          "side": "no",
+          "worst_hold_loss_after_fill": 602.86746
+        },
+        {
+          "leg": "will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
+          "side": "no",
+          "worst_hold_loss_after_fill": 0.0
+        }
+      ]
+    },
+    {
+      "at": "2026-12-03T21:57:28.608202+00:00",
+      "best_stop_on_first_miss_hold_loss": 610.64695,
+      "full_fill_floor_pnl": 6.87505,
+      "steps": [
+        {
+          "leg": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 372.331
+        },
+        {
+          "leg": "will-the-fed-hikepausecut-in-the-next-three-decisions-decjanmar-2027",
+          "side": "no",
+          "worst_hold_loss_after_fill": 367.36787
+        },
+        {
+          "leg": "will-the-fed-hikepausepause-in-the-next-three-decisions-decjanmar-2027",
+          "side": "no",
+          "worst_hold_loss_after_fill": 291.15295
+        },
+        {
+          "leg": "will-the-fed-hikehikehike-in-the-next-three-decisions-decjanmar-2027",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 573.16895
+        },
+        {
+          "leg": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 589.43878
+        },
+        {
+          "leg": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 598.52797
+        },
+        {
+          "leg": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 608.62697
+        },
+        {
+          "leg": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 609.63696
+        },
+        {
+          "leg": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
+          "side": "yes",
+          "worst_hold_loss_after_fill": 610.64695
+        },
+        {
+          "leg": "will-the-fed-increase-interest-rates-by-50-bps-after-the-march-2027-meeting",
+          "side": "no",
+          "worst_hold_loss_after_fill": 600.74595
+        },
+        {
+          "leg": "will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
+          "side": "no",
+          "worst_hold_loss_after_fill": 0.0
+        }
+      ]
+    }
+  ]
+}

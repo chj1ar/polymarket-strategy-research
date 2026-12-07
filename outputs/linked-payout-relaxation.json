@@ -1,0 +1,2317 @@
+{
+  "method": "Linear-program lower bound for a $1 minimum payout. Allows arbitrary fractional shares, unlimited supply at the best ask, no minimum order, and portfolios in a single event. Continuous fee approximation. An apparent gain is only a candidate and needs a depth/size check.",
+  "result": {
+    "bitcoin-4": [
+      {
+        "frame": 0,
+        "feasible": true,
+        "best_possible_cost": 1.00102995,
+        "events": 1,
+        "weights": [
+          {
+            "event": "bitcoin-above-on-december-4-2026",
+            "market": "bitcoin-above-66k-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "bitcoin-above-on-december-4-2026",
+            "market": "bitcoin-above-66k-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 1,
+        "feasible": true,
+        "best_possible_cost": 1.00102995,
+        "events": 1,
+        "weights": [
+          {
+            "event": "bitcoin-above-on-december-4-2026",
+            "market": "bitcoin-above-66k-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "bitcoin-above-on-december-4-2026",
+            "market": "bitcoin-above-66k-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 2,
+        "feasible": true,
+        "best_possible_cost": 1.00102995,
+        "events": 1,
+        "weights": [
+          {
+            "event": "bitcoin-above-on-december-4-2026",
+            "market": "bitcoin-above-66k-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "bitcoin-above-on-december-4-2026",
+            "market": "bitcoin-above-66k-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 3,
+        "feasible": true,
+        "best_possible_cost": 1.00102995,
+        "events": 1,
+        "weights": [
+          {
+            "event": "bitcoin-above-on-december-4-2026",
+            "market": "bitcoin-above-66k-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "bitcoin-above-on-december-4-2026",
+            "market": "bitcoin-above-66k-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 4,
+        "feasible": true,
+        "best_possible_cost": 1.00102995,
+        "events": 1,
+        "weights": [
+          {
+            "event": "bitcoin-above-on-december-4-2026",
+            "market": "bitcoin-above-66k-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "bitcoin-above-on-december-4-2026",
+            "market": "bitcoin-above-66k-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      }
+    ],
+    "bitcoin-5": [
+      {
+        "frame": 0,
+        "feasible": true,
+        "best_possible_cost": 1.00104987,
+        "events": 2,
+        "weights": [
+          {
+            "event": "bitcoin-above-on-december-5-2026",
+            "market": "bitcoin-above-68k-on-december-5-2026",
+            "side": "no",
+            "shares": 1.0
+          },
+          {
+            "event": "bitcoin-price-on-december-5-2026",
+            "market": "will-the-price-of-bitcoin-be-greater-than-68000-on-december-5-2026",
+            "side": "yes",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 1,
+        "feasible": true,
+        "best_possible_cost": 1.00104987,
+        "events": 2,
+        "weights": [
+          {
+            "event": "bitcoin-above-on-december-5-2026",
+            "market": "bitcoin-above-68k-on-december-5-2026",
+            "side": "no",
+            "shares": 1.0
+          },
+          {
+            "event": "bitcoin-price-on-december-5-2026",
+            "market": "will-the-price-of-bitcoin-be-greater-than-68000-on-december-5-2026",
+            "side": "yes",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 2,
+        "feasible": true,
+        "best_possible_cost": 1.00104987,
+        "events": 2,
+        "weights": [
+          {
+            "event": "bitcoin-above-on-december-5-2026",
+            "market": "bitcoin-above-68k-on-december-5-2026",
+            "side": "no",
+            "shares": 1.0
+          },
+          {
+            "event": "bitcoin-price-on-december-5-2026",
+            "market": "will-the-price-of-bitcoin-be-greater-than-68000-on-december-5-2026",
+            "side": "yes",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 3,
+        "feasible": true,
+        "best_possible_cost": 1.00104987,
+        "events": 2,
+        "weights": [
+          {
+            "event": "bitcoin-above-on-december-5-2026",
+            "market": "bitcoin-above-68k-on-december-5-2026",
+            "side": "no",
+            "shares": 1.0
+          },
+          {
+            "event": "bitcoin-price-on-december-5-2026",
+            "market": "will-the-price-of-bitcoin-be-greater-than-68000-on-december-5-2026",
+            "side": "yes",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 4,
+        "feasible": true,
+        "best_possible_cost": 1.00104987,
+        "events": 2,
+        "weights": [
+          {
+            "event": "bitcoin-above-on-december-5-2026",
+            "market": "bitcoin-above-68k-on-december-5-2026",
+            "side": "no",
+            "shares": 1.0
+          },
+          {
+            "event": "bitcoin-price-on-december-5-2026",
+            "market": "will-the-price-of-bitcoin-be-greater-than-68000-on-december-5-2026",
+            "side": "yes",
+            "shares": 1.0
+          }
+        ]
+      }
+    ],
+    "bitcoin-6": [
+      {
+        "frame": 0,
+        "feasible": true,
+        "best_possible_cost": 1.00106975,
+        "events": 1,
+        "weights": [
+          {
+            "event": "bitcoin-price-on-december-6-2026",
+            "market": "will-the-price-of-bitcoin-be-between-68000-70000-on-december-6-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "bitcoin-price-on-december-6-2026",
+            "market": "will-the-price-of-bitcoin-be-between-68000-70000-on-december-6-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 1,
+        "feasible": true,
+        "best_possible_cost": 1.00106975,
+        "events": 1,
+        "weights": [
+          {
+            "event": "bitcoin-price-on-december-6-2026",
+            "market": "will-the-price-of-bitcoin-be-between-68000-70000-on-december-6-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "bitcoin-price-on-december-6-2026",
+            "market": "will-the-price-of-bitcoin-be-between-68000-70000-on-december-6-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 2,
+        "feasible": true,
+        "best_possible_cost": 1.00106975,
+        "events": 1,
+        "weights": [
+          {
+            "event": "bitcoin-price-on-december-6-2026",
+            "market": "will-the-price-of-bitcoin-be-between-68000-70000-on-december-6-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "bitcoin-price-on-december-6-2026",
+            "market": "will-the-price-of-bitcoin-be-between-68000-70000-on-december-6-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 3,
+        "feasible": true,
+        "best_possible_cost": 1.00106975,
+        "events": 1,
+        "weights": [
+          {
+            "event": "bitcoin-price-on-december-6-2026",
+            "market": "will-the-price-of-bitcoin-be-between-68000-70000-on-december-6-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "bitcoin-price-on-december-6-2026",
+            "market": "will-the-price-of-bitcoin-be-between-68000-70000-on-december-6-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 4,
+        "feasible": true,
+        "best_possible_cost": 1.00106975,
+        "events": 1,
+        "weights": [
+          {
+            "event": "bitcoin-price-on-december-6-2026",
+            "market": "will-the-price-of-bitcoin-be-between-68000-70000-on-december-6-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "bitcoin-price-on-december-6-2026",
+            "market": "will-the-price-of-bitcoin-be-between-68000-70000-on-december-6-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      }
+    ],
+    "ethereum-4": [
+      {
+        "frame": 0,
+        "feasible": true,
+        "best_possible_cost": 1.00126635,
+        "events": 1,
+        "weights": [
+          {
+            "event": "ethereum-price-on-december-4-2026",
+            "market": "will-the-price-of-ethereum-be-between-1300-1400-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "ethereum-price-on-december-4-2026",
+            "market": "will-the-price-of-ethereum-be-between-1300-1400-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 1,
+        "feasible": true,
+        "best_possible_cost": 1.00126635,
+        "events": 1,
+        "weights": [
+          {
+            "event": "ethereum-price-on-december-4-2026",
+            "market": "will-the-price-of-ethereum-be-between-1300-1400-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "ethereum-price-on-december-4-2026",
+            "market": "will-the-price-of-ethereum-be-between-1300-1400-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 2,
+        "feasible": true,
+        "best_possible_cost": 1.00126635,
+        "events": 1,
+        "weights": [
+          {
+            "event": "ethereum-price-on-december-4-2026",
+            "market": "will-the-price-of-ethereum-be-between-1300-1400-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "ethereum-price-on-december-4-2026",
+            "market": "will-the-price-of-ethereum-be-between-1300-1400-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 3,
+        "feasible": true,
+        "best_possible_cost": 1.00126635,
+        "events": 1,
+        "weights": [
+          {
+            "event": "ethereum-price-on-december-4-2026",
+            "market": "will-the-price-of-ethereum-be-between-1300-1400-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "ethereum-price-on-december-4-2026",
+            "market": "will-the-price-of-ethereum-be-between-1300-1400-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 4,
+        "feasible": true,
+        "best_possible_cost": 1.00126635,
+        "events": 1,
+        "weights": [
+          {
+            "event": "ethereum-price-on-december-4-2026",
+            "market": "will-the-price-of-ethereum-be-between-1300-1400-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "ethereum-price-on-december-4-2026",
+            "market": "will-the-price-of-ethereum-be-between-1300-1400-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      }
+    ],
+    "ethereum-5": [
+      {
+        "frame": 0,
+        "feasible": true,
+        "best_possible_cost": 1.0020399,
+        "events": 1,
+        "weights": [
+          {
+            "event": "ethereum-above-on-december-5-2026",
+            "market": "ethereum-above-2100-on-december-5-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "ethereum-above-on-december-5-2026",
+            "market": "ethereum-above-2100-on-december-5-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 1,
+        "feasible": true,
+        "best_possible_cost": 1.00257441,
+        "events": 2,
+        "weights": [
+          {
+            "event": "ethereum-above-on-december-5-2026",
+            "market": "ethereum-above-1300-on-december-5-2026",
+            "side": "no",
+            "shares": 0.5
+          },
+          {
+            "event": "ethereum-price-on-december-5-2026",
+            "market": "will-the-price-of-ethereum-be-less-than-1200-on-december-5-2026",
+            "side": "no",
+            "shares": 0.5
+          },
+          {
+            "event": "ethereum-price-on-december-5-2026",
+            "market": "will-the-price-of-ethereum-be-between-1200-1300-on-december-5-2026",
+            "side": "no",
+            "shares": 0.5
+          }
+        ]
+      },
+      {
+        "frame": 2,
+        "feasible": true,
+        "best_possible_cost": 1.0020399,
+        "events": 1,
+        "weights": [
+          {
+            "event": "ethereum-above-on-december-5-2026",
+            "market": "ethereum-above-2100-on-december-5-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "ethereum-above-on-december-5-2026",
+            "market": "ethereum-above-2100-on-december-5-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 3,
+        "feasible": true,
+        "best_possible_cost": 1.00246359,
+        "events": 1,
+        "weights": [
+          {
+            "event": "ethereum-above-on-december-5-2026",
+            "market": "ethereum-above-1500-on-december-5-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "ethereum-above-on-december-5-2026",
+            "market": "ethereum-above-1500-on-december-5-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 4,
+        "feasible": true,
+        "best_possible_cost": 1.00257441,
+        "events": 2,
+        "weights": [
+          {
+            "event": "ethereum-above-on-december-5-2026",
+            "market": "ethereum-above-1300-on-december-5-2026",
+            "side": "no",
+            "shares": 0.5
+          },
+          {
+            "event": "ethereum-price-on-december-5-2026",
+            "market": "will-the-price-of-ethereum-be-less-than-1200-on-december-5-2026",
+            "side": "no",
+            "shares": 0.5
+          },
+          {
+            "event": "ethereum-price-on-december-5-2026",
+            "market": "will-the-price-of-ethereum-be-between-1200-1300-on-december-5-2026",
+            "side": "no",
+            "shares": 0.5
+          }
+        ]
+      }
+    ],
+    "ethereum-6": [
+      {
+        "frame": 0,
+        "feasible": true,
+        "best_possible_cost": 1.00102995,
+        "events": 1,
+        "weights": [
+          {
+            "event": "ethereum-above-on-december-6-2026",
+            "market": "ethereum-above-2200-on-december-6-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "ethereum-above-on-december-6-2026",
+            "market": "ethereum-above-2200-on-december-6-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 1,
+        "feasible": true,
+        "best_possible_cost": 1.00102995,
+        "events": 1,
+        "weights": [
+          {
+            "event": "ethereum-above-on-december-6-2026",
+            "market": "ethereum-above-2200-on-december-6-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "ethereum-above-on-december-6-2026",
+            "market": "ethereum-above-2200-on-december-6-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 2,
+        "feasible": true,
+        "best_possible_cost": 1.00102995,
+        "events": 1,
+        "weights": [
+          {
+            "event": "ethereum-above-on-december-6-2026",
+            "market": "ethereum-above-2200-on-december-6-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "ethereum-above-on-december-6-2026",
+            "market": "ethereum-above-2200-on-december-6-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 3,
+        "feasible": true,
+        "best_possible_cost": 1.00102995,
+        "events": 1,
+        "weights": [
+          {
+            "event": "ethereum-above-on-december-6-2026",
+            "market": "ethereum-above-2200-on-december-6-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "ethereum-above-on-december-6-2026",
+            "market": "ethereum-above-2200-on-december-6-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 4,
+        "feasible": true,
+        "best_possible_cost": 1.00102995,
+        "events": 1,
+        "weights": [
+          {
+            "event": "ethereum-above-on-december-6-2026",
+            "market": "ethereum-above-2200-on-december-6-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "ethereum-above-on-december-6-2026",
+            "market": "ethereum-above-2200-on-december-6-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      }
+    ],
+    "solana-4": [
+      {
+        "frame": 0,
+        "feasible": true,
+        "best_possible_cost": 1.00712891,
+        "events": 1,
+        "weights": [
+          {
+            "event": "solana-above-on-december-4-2026",
+            "market": "solana-above-80-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "solana-above-on-december-4-2026",
+            "market": "solana-above-80-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 1,
+        "feasible": true,
+        "best_possible_cost": 1.00712891,
+        "events": 1,
+        "weights": [
+          {
+            "event": "solana-above-on-december-4-2026",
+            "market": "solana-above-80-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "solana-above-on-december-4-2026",
+            "market": "solana-above-80-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 2,
+        "feasible": true,
+        "best_possible_cost": 1.00712891,
+        "events": 1,
+        "weights": [
+          {
+            "event": "solana-above-on-december-4-2026",
+            "market": "solana-above-80-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "solana-above-on-december-4-2026",
+            "market": "solana-above-80-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 3,
+        "feasible": true,
+        "best_possible_cost": 1.00712891,
+        "events": 1,
+        "weights": [
+          {
+            "event": "solana-above-on-december-4-2026",
+            "market": "solana-above-80-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "solana-above-on-december-4-2026",
+            "market": "solana-above-80-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 4,
+        "feasible": true,
+        "best_possible_cost": 1.00712891,
+        "events": 1,
+        "weights": [
+          {
+            "event": "solana-above-on-december-4-2026",
+            "market": "solana-above-80-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "solana-above-on-december-4-2026",
+            "market": "solana-above-80-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      }
+    ],
+    "solana-5": [
+      {
+        "frame": 0,
+        "feasible": true,
+        "best_possible_cost": 1.00508947,
+        "events": 1,
+        "weights": [
+          {
+            "event": "solana-above-on-december-5-2026",
+            "market": "solana-above-50-on-december-5-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "solana-above-on-december-5-2026",
+            "market": "solana-above-50-on-december-5-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 1,
+        "feasible": true,
+        "best_possible_cost": 1.00508947,
+        "events": 1,
+        "weights": [
+          {
+            "event": "solana-above-on-december-5-2026",
+            "market": "solana-above-50-on-december-5-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "solana-above-on-december-5-2026",
+            "market": "solana-above-50-on-december-5-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 2,
+        "feasible": true,
+        "best_possible_cost": 1.00439192,
+        "events": 1,
+        "weights": [
+          {
+            "event": "solana-above-on-december-5-2026",
+            "market": "solana-above-80-on-december-5-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "solana-above-on-december-5-2026",
+            "market": "solana-above-80-on-december-5-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 3,
+        "feasible": true,
+        "best_possible_cost": 1.00439192,
+        "events": 1,
+        "weights": [
+          {
+            "event": "solana-above-on-december-5-2026",
+            "market": "solana-above-80-on-december-5-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "solana-above-on-december-5-2026",
+            "market": "solana-above-80-on-december-5-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 4,
+        "feasible": true,
+        "best_possible_cost": 1.00439192,
+        "events": 1,
+        "weights": [
+          {
+            "event": "solana-above-on-december-5-2026",
+            "market": "solana-above-80-on-december-5-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "solana-above-on-december-5-2026",
+            "market": "solana-above-80-on-december-5-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      }
+    ],
+    "solana-6": [
+      {
+        "frame": 0,
+        "feasible": true,
+        "best_possible_cost": 1.00059854,
+        "events": 2,
+        "weights": [
+          {
+            "event": "solana-above-on-december-6-2026",
+            "market": "solana-above-85-on-december-6-2026",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-between-90-100-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-between-100-110-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-between-110-120-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-greater-than-120-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          }
+        ]
+      },
+      {
+        "frame": 1,
+        "feasible": true,
+        "best_possible_cost": 1.00059854,
+        "events": 2,
+        "weights": [
+          {
+            "event": "solana-above-on-december-6-2026",
+            "market": "solana-above-85-on-december-6-2026",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-between-90-100-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-between-100-110-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-between-110-120-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-greater-than-120-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          }
+        ]
+      },
+      {
+        "frame": 2,
+        "feasible": true,
+        "best_possible_cost": 1.00059854,
+        "events": 2,
+        "weights": [
+          {
+            "event": "solana-above-on-december-6-2026",
+            "market": "solana-above-85-on-december-6-2026",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-between-90-100-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-between-100-110-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-between-110-120-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-greater-than-120-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          }
+        ]
+      },
+      {
+        "frame": 3,
+        "feasible": true,
+        "best_possible_cost": 1.00059854,
+        "events": 2,
+        "weights": [
+          {
+            "event": "solana-above-on-december-6-2026",
+            "market": "solana-above-85-on-december-6-2026",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-between-90-100-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-between-100-110-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-between-110-120-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-greater-than-120-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          }
+        ]
+      },
+      {
+        "frame": 4,
+        "feasible": true,
+        "best_possible_cost": 1.00059854,
+        "events": 2,
+        "weights": [
+          {
+            "event": "solana-above-on-december-6-2026",
+            "market": "solana-above-85-on-december-6-2026",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-between-90-100-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-between-100-110-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-between-110-120-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "solana-price-on-december-6-2026",
+            "market": "will-the-price-of-solana-be-greater-than-120-on-december-6-2026",
+            "side": "no",
+            "shares": 0.25
+          }
+        ]
+      }
+    ],
+    "xrp-4": [
+      {
+        "frame": 0,
+        "feasible": true,
+        "best_possible_cost": 1.00001998,
+        "events": 2,
+        "weights": [
+          {
+            "event": "xrp-above-on-december-4-2026",
+            "market": "xrp-above-1pt4-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          },
+          {
+            "event": "xrp-price-on-december-4-2026",
+            "market": "will-the-price-of-xrp-be-greater-than-1pt40-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 1,
+        "feasible": true,
+        "best_possible_cost": 1.00001998,
+        "events": 2,
+        "weights": [
+          {
+            "event": "xrp-above-on-december-4-2026",
+            "market": "xrp-above-1pt4-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          },
+          {
+            "event": "xrp-price-on-december-4-2026",
+            "market": "will-the-price-of-xrp-be-greater-than-1pt40-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 2,
+        "feasible": true,
+        "best_possible_cost": 1.00001998,
+        "events": 2,
+        "weights": [
+          {
+            "event": "xrp-above-on-december-4-2026",
+            "market": "xrp-above-1pt4-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          },
+          {
+            "event": "xrp-price-on-december-4-2026",
+            "market": "will-the-price-of-xrp-be-greater-than-1pt40-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 3,
+        "feasible": true,
+        "best_possible_cost": 1.00001998,
+        "events": 2,
+        "weights": [
+          {
+            "event": "xrp-above-on-december-4-2026",
+            "market": "xrp-above-1pt4-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          },
+          {
+            "event": "xrp-price-on-december-4-2026",
+            "market": "will-the-price-of-xrp-be-greater-than-1pt40-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 4,
+        "feasible": true,
+        "best_possible_cost": 1.00001998,
+        "events": 2,
+        "weights": [
+          {
+            "event": "xrp-above-on-december-4-2026",
+            "market": "xrp-above-1pt4-on-december-4-2026",
+            "side": "no",
+            "shares": 1.0
+          },
+          {
+            "event": "xrp-price-on-december-4-2026",
+            "market": "will-the-price-of-xrp-be-greater-than-1pt40-on-december-4-2026",
+            "side": "yes",
+            "shares": 1.0
+          }
+        ]
+      }
+    ],
+    "xrp-5": [
+      {
+        "frame": 0,
+        "feasible": true,
+        "best_possible_cost": 1.00037646,
+        "events": 2,
+        "weights": [
+          {
+            "event": "xrp-above-on-december-5-2026",
+            "market": "xrp-above-0pt7-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-5-2026",
+            "market": "will-the-price-of-xrp-be-less-than-0pt50-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-5-2026",
+            "market": "will-the-price-of-xrp-be-between-0pt50-0pt60-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-5-2026",
+            "market": "will-the-price-of-xrp-be-between-0pt60-0pt70-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          }
+        ]
+      },
+      {
+        "frame": 1,
+        "feasible": true,
+        "best_possible_cost": 1.00037646,
+        "events": 2,
+        "weights": [
+          {
+            "event": "xrp-above-on-december-5-2026",
+            "market": "xrp-above-0pt7-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-5-2026",
+            "market": "will-the-price-of-xrp-be-less-than-0pt50-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-5-2026",
+            "market": "will-the-price-of-xrp-be-between-0pt50-0pt60-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-5-2026",
+            "market": "will-the-price-of-xrp-be-between-0pt60-0pt70-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          }
+        ]
+      },
+      {
+        "frame": 2,
+        "feasible": true,
+        "best_possible_cost": 1.00037646,
+        "events": 2,
+        "weights": [
+          {
+            "event": "xrp-above-on-december-5-2026",
+            "market": "xrp-above-0pt7-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-5-2026",
+            "market": "will-the-price-of-xrp-be-less-than-0pt50-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-5-2026",
+            "market": "will-the-price-of-xrp-be-between-0pt50-0pt60-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-5-2026",
+            "market": "will-the-price-of-xrp-be-between-0pt60-0pt70-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          }
+        ]
+      },
+      {
+        "frame": 3,
+        "feasible": true,
+        "best_possible_cost": 1.00037646,
+        "events": 2,
+        "weights": [
+          {
+            "event": "xrp-above-on-december-5-2026",
+            "market": "xrp-above-0pt7-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-5-2026",
+            "market": "will-the-price-of-xrp-be-less-than-0pt50-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-5-2026",
+            "market": "will-the-price-of-xrp-be-between-0pt50-0pt60-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-5-2026",
+            "market": "will-the-price-of-xrp-be-between-0pt60-0pt70-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          }
+        ]
+      },
+      {
+        "frame": 4,
+        "feasible": true,
+        "best_possible_cost": 1.00037646,
+        "events": 2,
+        "weights": [
+          {
+            "event": "xrp-above-on-december-5-2026",
+            "market": "xrp-above-0pt7-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-5-2026",
+            "market": "will-the-price-of-xrp-be-less-than-0pt50-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-5-2026",
+            "market": "will-the-price-of-xrp-be-between-0pt50-0pt60-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-5-2026",
+            "market": "will-the-price-of-xrp-be-between-0pt60-0pt70-on-december-5-2026",
+            "side": "no",
+            "shares": 0.33333333
+          }
+        ]
+      }
+    ],
+    "xrp-6": [
+      {
+        "frame": 0,
+        "feasible": true,
+        "best_possible_cost": 1.00677751,
+        "events": 2,
+        "weights": [
+          {
+            "event": "xrp-above-on-december-6-2026",
+            "market": "xrp-above-1pt1-on-december-6-2026",
+            "side": "yes",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-6-2026",
+            "market": "will-the-price-of-xrp-be-between-1pt20-1pt30-on-december-6-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-6-2026",
+            "market": "will-the-price-of-xrp-be-between-1pt30-1pt40-on-december-6-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-6-2026",
+            "market": "will-the-price-of-xrp-be-greater-than-1pt40-on-december-6-2026",
+            "side": "no",
+            "shares": 0.33333333
+          }
+        ]
+      },
+      {
+        "frame": 1,
+        "feasible": true,
+        "best_possible_cost": 1.00677751,
+        "events": 2,
+        "weights": [
+          {
+            "event": "xrp-above-on-december-6-2026",
+            "market": "xrp-above-1pt1-on-december-6-2026",
+            "side": "yes",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-6-2026",
+            "market": "will-the-price-of-xrp-be-between-1pt20-1pt30-on-december-6-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-6-2026",
+            "market": "will-the-price-of-xrp-be-between-1pt30-1pt40-on-december-6-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-6-2026",
+            "market": "will-the-price-of-xrp-be-greater-than-1pt40-on-december-6-2026",
+            "side": "no",
+            "shares": 0.33333333
+          }
+        ]
+      },
+      {
+        "frame": 2,
+        "feasible": true,
+        "best_possible_cost": 1.00677751,
+        "events": 2,
+        "weights": [
+          {
+            "event": "xrp-above-on-december-6-2026",
+            "market": "xrp-above-1pt1-on-december-6-2026",
+            "side": "yes",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-6-2026",
+            "market": "will-the-price-of-xrp-be-between-1pt20-1pt30-on-december-6-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-6-2026",
+            "market": "will-the-price-of-xrp-be-between-1pt30-1pt40-on-december-6-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-6-2026",
+            "market": "will-the-price-of-xrp-be-greater-than-1pt40-on-december-6-2026",
+            "side": "no",
+            "shares": 0.33333333
+          }
+        ]
+      },
+      {
+        "frame": 3,
+        "feasible": true,
+        "best_possible_cost": 1.00677751,
+        "events": 2,
+        "weights": [
+          {
+            "event": "xrp-above-on-december-6-2026",
+            "market": "xrp-above-1pt1-on-december-6-2026",
+            "side": "yes",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-6-2026",
+            "market": "will-the-price-of-xrp-be-between-1pt20-1pt30-on-december-6-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-6-2026",
+            "market": "will-the-price-of-xrp-be-between-1pt30-1pt40-on-december-6-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-6-2026",
+            "market": "will-the-price-of-xrp-be-greater-than-1pt40-on-december-6-2026",
+            "side": "no",
+            "shares": 0.33333333
+          }
+        ]
+      },
+      {
+        "frame": 4,
+        "feasible": true,
+        "best_possible_cost": 1.00677751,
+        "events": 2,
+        "weights": [
+          {
+            "event": "xrp-above-on-december-6-2026",
+            "market": "xrp-above-1pt1-on-december-6-2026",
+            "side": "yes",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-6-2026",
+            "market": "will-the-price-of-xrp-be-between-1pt20-1pt30-on-december-6-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-6-2026",
+            "market": "will-the-price-of-xrp-be-between-1pt30-1pt40-on-december-6-2026",
+            "side": "no",
+            "shares": 0.33333333
+          },
+          {
+            "event": "xrp-price-on-december-6-2026",
+            "market": "will-the-price-of-xrp-be-greater-than-1pt40-on-december-6-2026",
+            "side": "no",
+            "shares": 0.33333333
+          }
+        ]
+      }
+    ],
+    "fed": [
+      {
+        "frame": 0,
+        "feasible": true,
+        "best_possible_cost": 0.99476731,
+        "events": 4,
+        "weights": [
+          {
+            "event": "fed-decision-in-december-20260729232808632",
+            "market": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-december-20260729232808632",
+            "market": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-december-20260729232808632",
+            "market": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-january-20260729233815502",
+            "market": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-january-20260729233815502",
+            "market": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-january-20260729233815502",
+            "market": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-march-2027",
+            "market": "will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-march-2027",
+            "market": "will-the-fed-increase-interest-rates-by-50-bps-after-the-march-2027-meeting",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decisions-dec-mar",
+            "market": "will-the-fed-hikehikehike-in-the-next-three-decisions-decjanmar-2027",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decisions-dec-mar",
+            "market": "will-the-fed-hikepausepause-in-the-next-three-decisions-decjanmar-2027",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decisions-dec-mar",
+            "market": "will-the-fed-hikepausecut-in-the-next-three-decisions-decjanmar-2027",
+            "side": "no",
+            "shares": 0.25
+          }
+        ]
+      },
+      {
+        "frame": 1,
+        "feasible": true,
+        "best_possible_cost": 0.99476731,
+        "events": 4,
+        "weights": [
+          {
+            "event": "fed-decision-in-december-20260729232808632",
+            "market": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-december-20260729232808632",
+            "market": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-december-20260729232808632",
+            "market": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-january-20260729233815502",
+            "market": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-january-20260729233815502",
+            "market": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-january-20260729233815502",
+            "market": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-march-2027",
+            "market": "will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-march-2027",
+            "market": "will-the-fed-increase-interest-rates-by-50-bps-after-the-march-2027-meeting",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decisions-dec-mar",
+            "market": "will-the-fed-hikehikehike-in-the-next-three-decisions-decjanmar-2027",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decisions-dec-mar",
+            "market": "will-the-fed-hikepausepause-in-the-next-three-decisions-decjanmar-2027",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decisions-dec-mar",
+            "market": "will-the-fed-hikepausecut-in-the-next-three-decisions-decjanmar-2027",
+            "side": "no",
+            "shares": 0.25
+          }
+        ]
+      },
+      {
+        "frame": 2,
+        "feasible": true,
+        "best_possible_cost": 0.99476731,
+        "events": 4,
+        "weights": [
+          {
+            "event": "fed-decision-in-december-20260729232808632",
+            "market": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-december-20260729232808632",
+            "market": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-december-20260729232808632",
+            "market": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-january-20260729233815502",
+            "market": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-january-20260729233815502",
+            "market": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-january-20260729233815502",
+            "market": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-march-2027",
+            "market": "will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-march-2027",
+            "market": "will-the-fed-increase-interest-rates-by-50-bps-after-the-march-2027-meeting",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decisions-dec-mar",
+            "market": "will-the-fed-hikehikehike-in-the-next-three-decisions-decjanmar-2027",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decisions-dec-mar",
+            "market": "will-the-fed-hikepausepause-in-the-next-three-decisions-decjanmar-2027",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decisions-dec-mar",
+            "market": "will-the-fed-hikepausecut-in-the-next-three-decisions-decjanmar-2027",
+            "side": "no",
+            "shares": 0.25
+          }
+        ]
+      },
+      {
+        "frame": 3,
+        "feasible": true,
+        "best_possible_cost": 0.99476731,
+        "events": 4,
+        "weights": [
+          {
+            "event": "fed-decision-in-december-20260729232808632",
+            "market": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-december-20260729232808632",
+            "market": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-december-20260729232808632",
+            "market": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-january-20260729233815502",
+            "market": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-january-20260729233815502",
+            "market": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-january-20260729233815502",
+            "market": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-march-2027",
+            "market": "will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-march-2027",
+            "market": "will-the-fed-increase-interest-rates-by-50-bps-after-the-march-2027-meeting",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decisions-dec-mar",
+            "market": "will-the-fed-hikehikehike-in-the-next-three-decisions-decjanmar-2027",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decisions-dec-mar",
+            "market": "will-the-fed-hikepausepause-in-the-next-three-decisions-decjanmar-2027",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decisions-dec-mar",
+            "market": "will-the-fed-hikepausecut-in-the-next-three-decisions-decjanmar-2027",
+            "side": "no",
+            "shares": 0.25
+          }
+        ]
+      },
+      {
+        "frame": 4,
+        "feasible": true,
+        "best_possible_cost": 0.99476731,
+        "events": 4,
+        "weights": [
+          {
+            "event": "fed-decision-in-december-20260729232808632",
+            "market": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-december-20260729232808632",
+            "market": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-december-20260729232808632",
+            "market": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-january-20260729233815502",
+            "market": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-january-20260729233815502",
+            "market": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-january-20260729233815502",
+            "market": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-march-2027",
+            "market": "will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decision-in-march-2027",
+            "market": "will-the-fed-increase-interest-rates-by-50-bps-after-the-march-2027-meeting",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decisions-dec-mar",
+            "market": "will-the-fed-hikehikehike-in-the-next-three-decisions-decjanmar-2027",
+            "side": "yes",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decisions-dec-mar",
+            "market": "will-the-fed-hikepausepause-in-the-next-three-decisions-decjanmar-2027",
+            "side": "no",
+            "shares": 0.25
+          },
+          {
+            "event": "fed-decisions-dec-mar",
+            "market": "will-the-fed-hikepausecut-in-the-next-three-decisions-decjanmar-2027",
+            "side": "no",
+            "shares": 0.25
+          }
+        ]
+      }
+    ],
+    "clarity": [
+      {
+        "frame": 0,
+        "feasible": true,
+        "best_possible_cost": 1.00112915,
+        "events": 1,
+        "weights": [
+          {
+            "event": "clarity-act-signed-into-law-in-2026",
+            "market": "clarity-act-signed-into-law-in-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "clarity-act-signed-into-law-in-2026",
+            "market": "clarity-act-signed-into-law-in-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 1,
+        "feasible": true,
+        "best_possible_cost": 1.00112915,
+        "events": 1,
+        "weights": [
+          {
+            "event": "clarity-act-signed-into-law-in-2026",
+            "market": "clarity-act-signed-into-law-in-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "clarity-act-signed-into-law-in-2026",
+            "market": "clarity-act-signed-into-law-in-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 2,
+        "feasible": true,
+        "best_possible_cost": 1.00112915,
+        "events": 1,
+        "weights": [
+          {
+            "event": "clarity-act-signed-into-law-in-2026",
+            "market": "clarity-act-signed-into-law-in-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "clarity-act-signed-into-law-in-2026",
+            "market": "clarity-act-signed-into-law-in-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 3,
+        "feasible": true,
+        "best_possible_cost": 1.00112915,
+        "events": 1,
+        "weights": [
+          {
+            "event": "clarity-act-signed-into-law-in-2026",
+            "market": "clarity-act-signed-into-law-in-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "clarity-act-signed-into-law-in-2026",
+            "market": "clarity-act-signed-into-law-in-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      },
+      {
+        "frame": 4,
+        "feasible": true,
+        "best_possible_cost": 1.00112915,
+        "events": 1,
+        "weights": [
+          {
+            "event": "clarity-act-signed-into-law-in-2026",
+            "market": "clarity-act-signed-into-law-in-2026",
+            "side": "yes",
+            "shares": 1.0
+          },
+          {
+            "event": "clarity-act-signed-into-law-in-2026",
+            "market": "clarity-act-signed-into-law-in-2026",
+            "side": "no",
+            "shares": 1.0
+          }
+        ]
+      }
+    ]
+  },
+  "candidate_depth": [
+    {
+      "family": "fed",
+      "frame": 0,
+      "prices": [
+        {
+          "payout_target": 20,
+          "available_depth": true,
+          "cost": 19.89537,
+          "floor_pnl": 0.10463,
+          "min_order_dollars": 0.005,
+          "one_leg_missing_worst_pnl": -4.89032
+        },
+        {
+          "payout_target": 40,
+          "available_depth": true,
+          "cost": 39.84027,
+          "floor_pnl": 0.15973,
+          "min_order_dollars": 0.01,
+          "one_leg_missing_worst_pnl": -9.83017
+        },
+        {
+          "payout_target": 100,
+          "available_depth": true,
+          "cost": 99.67509,
+          "floor_pnl": 0.32491,
+          "min_order_dollars": 0.025,
+          "one_leg_missing_worst_pnl": -24.64984
+        },
+        {
+          "payout_target": 200,
+          "available_depth": true,
+          "cost": 199.39972,
+          "floor_pnl": 0.60028,
+          "min_order_dollars": 0.05,
+          "one_leg_missing_worst_pnl": -49.34922
+        },
+        {
+          "payout_target": 400,
+          "available_depth": true,
+          "cost": 398.84903,
+          "floor_pnl": 1.15097,
+          "min_order_dollars": 0.1,
+          "one_leg_missing_worst_pnl": -98.74803
+        },
+        {
+          "payout_target": 1000,
+          "available_depth": true,
+          "cost": 997.24649,
+          "floor_pnl": 2.75351,
+          "min_order_dollars": 0.25,
+          "one_leg_missing_worst_pnl": -246.99399
+        },
+        {
+          "payout_target": 2000,
+          "available_depth": true,
+          "cost": 1994.74057,
+          "floor_pnl": 5.25943,
+          "min_order_dollars": 0.5,
+          "one_leg_missing_worst_pnl": -494.23557
+        },
+        {
+          "payout_target": 4000,
+          "available_depth": true,
+          "cost": 3994.7957,
+          "floor_pnl": 5.2043,
+          "min_order_dollars": 1.0,
+          "one_leg_missing_worst_pnl": -993.78571
+        },
+        {
+          "payout_target": 8000,
+          "available_depth": true,
+          "cost": 8016.9764,
+          "floor_pnl": -16.9764,
+          "min_order_dollars": 2.0,
+          "one_leg_missing_worst_pnl": -2014.95642
+        }
+      ]
+    },
+    {
+      "family": "fed",
+      "frame": 1,
+      "prices": [
+        {
+          "payout_target": 20,
+          "available_depth": true,
+          "cost": 19.89537,
+          "floor_pnl": 0.10463,
+          "min_order_dollars": 0.005,
+          "one_leg_missing_worst_pnl": -4.89032
+        },
+        {
+          "payout_target": 40,
+          "available_depth": true,
+          "cost": 39.84027,
+          "floor_pnl": 0.15973,
+          "min_order_dollars": 0.01,
+          "one_leg_missing_worst_pnl": -9.83017
+        },
+        {
+          "payout_target": 100,
+          "available_depth": true,
+          "cost": 99.67509,
+          "floor_pnl": 0.32491,
+          "min_order_dollars": 0.025,
+          "one_leg_missing_worst_pnl": -24.64984
+        },
+        {
+          "payout_target": 200,
+          "available_depth": true,
+          "cost": 199.39972,
+          "floor_pnl": 0.60028,
+          "min_order_dollars": 0.05,
+          "one_leg_missing_worst_pnl": -49.34922
+        },
+        {
+          "payout_target": 400,
+          "available_depth": true,
+          "cost": 398.84903,
+          "floor_pnl": 1.15097,
+          "min_order_dollars": 0.1,
+          "one_leg_missing_worst_pnl": -98.74803
+        },
+        {
+          "payout_target": 1000,
+          "available_depth": true,
+          "cost": 997.24649,
+          "floor_pnl": 2.75351,
+          "min_order_dollars": 0.25,
+          "one_leg_missing_worst_pnl": -246.99399
+        },
+        {
+          "payout_target": 2000,
+          "available_depth": true,
+          "cost": 1994.74057,
+          "floor_pnl": 5.25943,
+          "min_order_dollars": 0.5,
+          "one_leg_missing_worst_pnl": -494.23557
+        },
+        {
+          "payout_target": 4000,
+          "available_depth": true,
+          "cost": 3994.7957,
+          "floor_pnl": 5.2043,
+          "min_order_dollars": 1.0,
+          "one_leg_missing_worst_pnl": -993.78571
+        },
+        {
+          "payout_target": 8000,
+          "available_depth": true,
+          "cost": 8016.9764,
+          "floor_pnl": -16.9764,
+          "min_order_dollars": 2.0,
+          "one_leg_missing_worst_pnl": -2014.95642
+        }
+      ]
+    },
+    {
+      "family": "fed",
+      "frame": 2,
+      "prices": [
+        {
+          "payout_target": 20,
+          "available_depth": true,
+          "cost": 19.89537,
+          "floor_pnl": 0.10463,
+          "min_order_dollars": 0.005,
+          "one_leg_missing_worst_pnl": -4.89032
+        },
+        {
+          "payout_target": 40,
+          "available_depth": true,
+          "cost": 39.84027,
+          "floor_pnl": 0.15973,
+          "min_order_dollars": 0.01,
+          "one_leg_missing_worst_pnl": -9.83017
+        },
+        {
+          "payout_target": 100,
+          "available_depth": true,
+          "cost": 99.67509,
+          "floor_pnl": 0.32491,
+          "min_order_dollars": 0.025,
+          "one_leg_missing_worst_pnl": -24.64984
+        },
+        {
+          "payout_target": 200,
+          "available_depth": true,
+          "cost": 199.39972,
+          "floor_pnl": 0.60028,
+          "min_order_dollars": 0.05,
+          "one_leg_missing_worst_pnl": -49.34922
+        },
+        {
+          "payout_target": 400,
+          "available_depth": true,
+          "cost": 398.84903,
+          "floor_pnl": 1.15097,
+          "min_order_dollars": 0.1,
+          "one_leg_missing_worst_pnl": -98.74803
+        },
+        {
+          "payout_target": 1000,
+          "available_depth": true,
+          "cost": 997.24649,
+          "floor_pnl": 2.75351,
+          "min_order_dollars": 0.25,
+          "one_leg_missing_worst_pnl": -246.99399
+        },
+        {
+          "payout_target": 2000,
+          "available_depth": true,
+          "cost": 1994.74057,
+          "floor_pnl": 5.25943,
+          "min_order_dollars": 0.5,
+          "one_leg_missing_worst_pnl": -494.23557
+        },
+        {
+          "payout_target": 4000,
+          "available_depth": true,
+          "cost": 3994.7957,
+          "floor_pnl": 5.2043,
+          "min_order_dollars": 1.0,
+          "one_leg_missing_worst_pnl": -993.78571
+        },
+        {
+          "payout_target": 8000,
+          "available_depth": true,
+          "cost": 8016.9764,
+          "floor_pnl": -16.9764,
+          "min_order_dollars": 2.0,
+          "one_leg_missing_worst_pnl": -2014.95642
+        }
+      ]
+    },
+    {
+      "family": "fed",
+      "frame": 3,
+      "prices": [
+        {
+          "payout_target": 20,
+          "available_depth": true,
+          "cost": 19.89537,
+          "floor_pnl": 0.10463,
+          "min_order_dollars": 0.005,
+          "one_leg_missing_worst_pnl": -4.89032
+        },
+        {
+          "payout_target": 40,
+          "available_depth": true,
+          "cost": 39.84027,
+          "floor_pnl": 0.15973,
+          "min_order_dollars": 0.01,
+          "one_leg_missing_worst_pnl": -9.83017
+        },
+        {
+          "payout_target": 100,
+          "available_depth": true,
+          "cost": 99.67509,
+          "floor_pnl": 0.32491,
+          "min_order_dollars": 0.025,
+          "one_leg_missing_worst_pnl": -24.64984
+        },
+        {
+          "payout_target": 200,
+          "available_depth": true,
+          "cost": 199.39972,
+          "floor_pnl": 0.60028,
+          "min_order_dollars": 0.05,
+          "one_leg_missing_worst_pnl": -49.34922
+        },
+        {
+          "payout_target": 400,
+          "available_depth": true,
+          "cost": 398.84903,
+          "floor_pnl": 1.15097,
+          "min_order_dollars": 0.1,
+          "one_leg_missing_worst_pnl": -98.74803
+        },
+        {
+          "payout_target": 1000,
+          "available_depth": true,
+          "cost": 997.24649,
+          "floor_pnl": 2.75351,
+          "min_order_dollars": 0.25,
+          "one_leg_missing_worst_pnl": -246.99399
+        },
+        {
+          "payout_target": 2000,
+          "available_depth": true,
+          "cost": 1994.74057,
+          "floor_pnl": 5.25943,
+          "min_order_dollars": 0.5,
+          "one_leg_missing_worst_pnl": -494.23557
+        },
+        {
+          "payout_target": 4000,
+          "available_depth": true,
+          "cost": 3994.7957,
+          "floor_pnl": 5.2043,
+          "min_order_dollars": 1.0,
+          "one_leg_missing_worst_pnl": -993.78571
+        },
+        {
+          "payout_target": 8000,
+          "available_depth": true,
+          "cost": 8016.9764,
+          "floor_pnl": -16.9764,
+          "min_order_dollars": 2.0,
+          "one_leg_missing_worst_pnl": -2014.95642
+        }
+      ]
+    },
+    {
+      "family": "fed",
+      "frame": 4,
+      "prices": [
+        {
+          "payout_target": 20,
+          "available_depth": true,
+          "cost": 19.89537,
+          "floor_pnl": 0.10463,
+          "min_order_dollars": 0.005,
+          "one_leg_missing_worst_pnl": -4.89032
+        },
+        {
+          "payout_target": 40,
+          "available_depth": true,
+          "cost": 39.79069,
+          "floor_pnl": 0.20931,
+          "min_order_dollars": 0.01,
+          "one_leg_missing_worst_pnl": -9.78059
+        },
+        {
+          "payout_target": 100,
+          "available_depth": true,
+          "cost": 99.47675,
+          "floor_pnl": 0.52325,
+          "min_order_dollars": 0.025,
+          "one_leg_missing_worst_pnl": -24.4515
+        },
+        {
+          "payout_target": 200,
+          "available_depth": true,
+          "cost": 199.00304,
+          "floor_pnl": 0.99696,
+          "min_order_dollars": 0.05,
+          "one_leg_missing_worst_pnl": -48.95254
+        },
+        {
+          "payout_target": 400,
+          "available_depth": true,
+          "cost": 398.45235,
+          "floor_pnl": 1.54765,
+          "min_order_dollars": 0.1,
+          "one_leg_missing_worst_pnl": -98.35135
+        },
+        {
+          "payout_target": 1000,
+          "available_depth": true,
+          "cost": 996.84981,
+          "floor_pnl": 3.15019,
+          "min_order_dollars": 0.25,
+          "one_leg_missing_worst_pnl": -246.59731
+        },
+        {
+          "payout_target": 2000,
+          "available_depth": true,
+          "cost": 1994.34389,
+          "floor_pnl": 5.65611,
+          "min_order_dollars": 0.5,
+          "one_leg_missing_worst_pnl": -493.83889
+        },
+        {
+          "payout_target": 4000,
+          "available_depth": true,
+          "cost": 3994.00242,
+          "floor_pnl": 5.99758,
+          "min_order_dollars": 1.0,
+          "one_leg_missing_worst_pnl": -992.99243
+        },
+        {
+          "payout_target": 8000,
+          "available_depth": true,
+          "cost": 8014.9938,
+          "floor_pnl": -14.9938,
+          "min_order_dollars": 2.0,
+          "one_leg_missing_worst_pnl": -2012.97382
+        }
+      ]
+    }
+  ]
+}

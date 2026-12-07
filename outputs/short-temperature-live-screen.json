@@ -1,0 +1,290 @@
+{
+  "events": {
+    "temp-nychigh-2026-12-04": [
+      "tc-temp-nychigh-2026-12-04-lt56f",
+      "tc-temp-nychigh-2026-12-04-gte56lt57f",
+      "tc-temp-nychigh-2026-12-04-gte58lt59f",
+      "tc-temp-nychigh-2026-12-04-gte60lt61f",
+      "tc-temp-nychigh-2026-12-04-gte62lt63f",
+      "tc-temp-nychigh-2026-12-04-gte64f"
+    ],
+    "temp-mdwhigh-2026-12-04": [
+      "tc-temp-mdwhigh-2026-12-04-lt57f",
+      "tc-temp-mdwhigh-2026-12-04-gte57lt58f",
+      "tc-temp-mdwhigh-2026-12-04-gte59lt60f",
+      "tc-temp-mdwhigh-2026-12-04-gte61lt62f",
+      "tc-temp-mdwhigh-2026-12-04-gte63lt64f",
+      "tc-temp-mdwhigh-2026-12-04-gte65f"
+    ],
+    "temp-miahigh-2026-12-04": [
+      "tc-temp-miahigh-2026-12-04-lt81f",
+      "tc-temp-miahigh-2026-12-04-gte81lt82f",
+      "tc-temp-miahigh-2026-12-04-gte83lt84f",
+      "tc-temp-miahigh-2026-12-04-gte85lt86f",
+      "tc-temp-miahigh-2026-12-04-gte87lt88f",
+      "tc-temp-miahigh-2026-12-04-gte89f"
+    ],
+    "temp-laxhigh-2026-12-04": [
+      "tc-temp-laxhigh-2026-12-04-lt62f",
+      "tc-temp-laxhigh-2026-12-04-gte62lt63f",
+      "tc-temp-laxhigh-2026-12-04-gte64lt65f",
+      "tc-temp-laxhigh-2026-12-04-gte66lt67f",
+      "tc-temp-laxhigh-2026-12-04-gte68lt69f",
+      "tc-temp-laxhigh-2026-12-04-gte70f"
+    ],
+    "temp-sfohigh-2026-12-04": [
+      "tc-temp-sfohigh-2026-12-04-lt52f",
+      "tc-temp-sfohigh-2026-12-04-gte52lt53f",
+      "tc-temp-sfohigh-2026-12-04-gte54lt55f",
+      "tc-temp-sfohigh-2026-12-04-gte56lt57f",
+      "tc-temp-sfohigh-2026-12-04-gte58lt59f",
+      "tc-temp-sfohigh-2026-12-04-gte60f"
+    ]
+  },
+  "statistics": {
+    "priced": 49,
+    "positive": 0
+  },
+  "frames": [
+    {
+      "at": "2026-12-04T19:22:53.892753+00:00",
+      "open_books": 30,
+      "2_legs_10_shares": {
+        "priced": 3,
+        "positive": 0,
+        "best": {
+          "pnl": -1.5623,
+          "event": "temp-nychigh-2026-12-04",
+          "legs": [
+            "tc-temp-nychigh-2026-12-04-gte58lt59f",
+            "tc-temp-nychigh-2026-12-04-gte60lt61f"
+          ]
+        }
+      },
+      "3_legs_10_shares": {
+        "priced": 0,
+        "positive": 0,
+        "best": null
+      },
+      "2_legs_25_shares": {
+        "priced": 3,
+        "positive": 0,
+        "best": {
+          "pnl": -5.816,
+          "event": "temp-nychigh-2026-12-04",
+          "legs": [
+            "tc-temp-nychigh-2026-12-04-gte58lt59f",
+            "tc-temp-nychigh-2026-12-04-gte60lt61f"
+          ]
+        }
+      },
+      "3_legs_25_shares": {
+        "priced": 0,
+        "positive": 0,
+        "best": null
+      },
+      "2_legs_50_shares": {
+        "priced": 3,
+        "positive": 0,
+        "best": {
+          "pnl": -13.3077,
+          "event": "temp-nychigh-2026-12-04",
+          "legs": [
+            "tc-temp-nychigh-2026-12-04-gte58lt59f",
+            "tc-temp-nychigh-2026-12-04-gte60lt61f"
+          ]
+        }
+      },
+      "3_legs_50_shares": {
+        "priced": 0,
+        "positive": 0,
+        "best": null
+      },
+      "2_legs_100_shares": {
+        "priced": 2,
+        "positive": 0,
+        "best": {
+          "pnl": -36.648,
+          "event": "temp-nychigh-2026-12-04",
+          "legs": [
+            "tc-temp-nychigh-2026-12-04-gte58lt59f",
+            "tc-temp-nychigh-2026-12-04-gte60lt61f"
+          ]
+        }
+      },
+      "3_legs_100_shares": {
+        "priced": 0,
+        "positive": 0,
+        "best": null
+      }
+    },
+    {
+      "at": "2026-12-04T19:23:07.614604+00:00",
+      "open_books": 30,
+      "2_legs_10_shares": {
+        "priced": 4,
+        "positive": 0,
+        "best": {
+          "pnl": -1.5623,
+          "event": "temp-nychigh-2026-12-04",
+          "legs": [
+            "tc-temp-nychigh-2026-12-04-gte58lt59f",
+            "tc-temp-nychigh-2026-12-04-gte60lt61f"
+          ]
+        }
+      },
+      "3_legs_10_shares": {
+        "priced": 0,
+        "positive": 0,
+        "best": null
+      },
+      "2_legs_25_shares": {
+        "priced": 4,
+        "positive": 0,
+        "best": {
+          "pnl": -5.816,
+          "event": "temp-nychigh-2026-12-04",
+          "legs": [
+            "tc-temp-nychigh-2026-12-04-gte58lt59f",
+            "tc-temp-nychigh-2026-12-04-gte60lt61f"
+          ]
+        }
+      },
+      "3_legs_25_shares": {
+        "priced": 0,
+        "positive": 0,
+        "best": null
+      },
+      "2_legs_50_shares": {
+        "priced": 4,
+        "positive": 0,
+        "best": {
+          "pnl": -12.9736,
+          "event": "temp-laxhigh-2026-12-04",
+          "legs": [
+            "tc-temp-laxhigh-2026-12-04-gte64lt65f",
+            "tc-temp-laxhigh-2026-12-04-gte66lt67f"
+          ]
+        }
+      },
+      "3_legs_50_shares": {
+        "priced": 0,
+        "positive": 0,
+        "best": null
+      },
+      "2_legs_100_shares": {
+        "priced": 2,
+        "positive": 0,
+        "best": {
+          "pnl": -31.4083,
+          "event": "temp-laxhigh-2026-12-04",
+          "legs": [
+            "tc-temp-laxhigh-2026-12-04-gte64lt65f",
+            "tc-temp-laxhigh-2026-12-04-gte66lt67f"
+          ]
+        }
+      },
+      "3_legs_100_shares": {
+        "priced": 0,
+        "positive": 0,
+        "best": null
+      }
+    },
+    {
+      "at": "2026-12-04T19:23:17.037011+00:00",
+      "open_books": 30,
+      "2_legs_10_shares": {
+        "priced": 6,
+        "positive": 0,
+        "best": {
+          "pnl": -2.2572,
+          "event": "temp-laxhigh-2026-12-04",
+          "legs": [
+            "tc-temp-laxhigh-2026-12-04-gte64lt65f",
+            "tc-temp-laxhigh-2026-12-04-gte66lt67f"
+          ]
+        }
+      },
+      "3_legs_10_shares": {
+        "priced": 1,
+        "positive": 0,
+        "best": {
+          "pnl": -4.6172,
+          "event": "temp-laxhigh-2026-12-04",
+          "legs": [
+            "tc-temp-laxhigh-2026-12-04-gte62lt63f",
+            "tc-temp-laxhigh-2026-12-04-gte66lt67f",
+            "tc-temp-laxhigh-2026-12-04-gte68lt69f"
+          ]
+        }
+      },
+      "2_legs_25_shares": {
+        "priced": 6,
+        "positive": 0,
+        "best": {
+          "pnl": -6.1534,
+          "event": "temp-laxhigh-2026-12-04",
+          "legs": [
+            "tc-temp-laxhigh-2026-12-04-gte64lt65f",
+            "tc-temp-laxhigh-2026-12-04-gte66lt67f"
+          ]
+        }
+      },
+      "3_legs_25_shares": {
+        "priced": 1,
+        "positive": 0,
+        "best": {
+          "pnl": -12.2494,
+          "event": "temp-laxhigh-2026-12-04",
+          "legs": [
+            "tc-temp-laxhigh-2026-12-04-gte62lt63f",
+            "tc-temp-laxhigh-2026-12-04-gte66lt67f",
+            "tc-temp-laxhigh-2026-12-04-gte68lt69f"
+          ]
+        }
+      },
+      "2_legs_50_shares": {
+        "priced": 6,
+        "positive": 0,
+        "best": {
+          "pnl": -12.9736,
+          "event": "temp-laxhigh-2026-12-04",
+          "legs": [
+            "tc-temp-laxhigh-2026-12-04-gte64lt65f",
+            "tc-temp-laxhigh-2026-12-04-gte66lt67f"
+          ]
+        }
+      },
+      "3_legs_50_shares": {
+        "priced": 1,
+        "positive": 0,
+        "best": {
+          "pnl": -25.2294,
+          "event": "temp-laxhigh-2026-12-04",
+          "legs": [
+            "tc-temp-laxhigh-2026-12-04-gte62lt63f",
+            "tc-temp-laxhigh-2026-12-04-gte66lt67f",
+            "tc-temp-laxhigh-2026-12-04-gte68lt69f"
+          ]
+        }
+      },
+      "2_legs_100_shares": {
+        "priced": 3,
+        "positive": 0,
+        "best": {
+          "pnl": -31.4083,
+          "event": "temp-laxhigh-2026-12-04",
+          "legs": [
+            "tc-temp-laxhigh-2026-12-04-gte64lt65f",
+            "tc-temp-laxhigh-2026-12-04-gte66lt67f"
+          ]
+        }
+      },
+      "3_legs_100_shares": {
+        "priced": 0,
+        "positive": 0,
+        "best": null
+      }
+    }
+  ]
+}

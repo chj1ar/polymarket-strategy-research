@@ -1,0 +1,140 @@
+{
+  "dates": [
+    "2026-12-03",
+    "2026-12-04"
+  ],
+  "qty": 58,
+  "delays": [
+    25,
+    50,
+    100,
+    250,
+    1000
+  ],
+  "games": [
+    {
+      "game": "nba-was-mia-2026-12-03",
+      "scores": {
+        "Heat": 125,
+        "Wizards": 121
+      },
+      "espn_event": "401910086",
+      "status": "ready",
+      "periods": [
+        [
+          "2026-12-04T02:56:07+00:00",
+          "2026-12-04T03:00:00+00:00"
+        ],
+        [
+          "2026-12-04T03:00:00+00:00",
+          "2026-12-04T03:05:57+00:00"
+        ]
+      ],
+      "pairs_verified": 34,
+      "pairs_with_covered_quote": 14,
+      "positive_sweep_segments": 0,
+      "omissions": [],
+      "first_signal": null,
+      "positive_fixed_size_segments": 0,
+      "unseeded": [
+        [
+          "2026-12-04T03:00:00+00:00",
+          "2026-12-04T03:05:57+00:00"
+        ]
+      ]
+    },
+    {
+      "game": "nba-cle-chi-2026-12-03",
+      "scores": {
+        "Bulls": 104,
+        "Cavaliers": 116
+      },
+      "espn_event": "401910087",
+      "status": "ready",
+      "periods": [
+        [
+          "2026-12-04T03:21:15+00:00",
+          "2026-12-04T03:31:05+00:00"
+        ]
+      ],
+      "pairs_verified": 33,
+      "pairs_with_covered_quote": 0,
+      "positive_sweep_segments": 0,
+      "omissions": [],
+      "first_signal": null,
+      "positive_fixed_size_segments": 0,
+      "unseeded": [
+        [
+          "2026-12-04T03:21:15+00:00",
+          "2026-12-04T03:31:05+00:00"
+        ]
+      ]
+    },
+    {
+      "game": "nba-uta-por-2026-12-03",
+      "scores": {
+        "Trail Blazers": 118,
+        "Jazz": 109
+      },
+      "espn_event": "401910089",
+      "status": "ready",
+      "periods": [
+        [
+          "2026-12-04T05:19:23+00:00",
+          "2026-12-04T05:29:13+00:00"
+        ]
+      ],
+      "pairs_verified": 34,
+      "pairs_with_covered_quote": 18,
+      "positive_sweep_segments": 0,
+      "omissions": [],
+      "first_signal": null,
+      "positive_fixed_size_segments": 0,
+      "unseeded": []
+    },
+    {
+      "game": "nba-phi-atl-2026-12-04",
+      "scores": {
+        "Hawks": 107,
+        "76ers": 98
+      },
+      "espn_event": "401909450",
+      "status": "ready",
+      "periods": [
+        [
+          "2026-12-05T02:27:45+00:00",
+          "2026-12-05T02:37:35+00:00"
+        ]
+      ],
+      "pairs_verified": 33,
+      "pairs_with_covered_quote": 15,
+      "positive_sweep_segments": 0,
+      "omissions": [],
+      "first_signal": null,
+      "positive_fixed_size_segments": 0,
+      "unseeded": []
+    },
+    {
+      "game": "nba-sas-dal-2026-12-04",
+      "scores": {
+        "Mavericks": 122,
+        "Spurs": 129
+      },
+      "espn_event": "401909451",
+      "status": "ready",
+      "periods": [
+        [
+          "2026-12-05T05:10:39+00:00",
+          "2026-12-05T05:20:29+00:00"
+        ]
+      ],
+      "pairs_verified": 34,
+      "pairs_with_covered_quote": 14,
+      "positive_sweep_segments": 0,
+      "omissions": [],
+      "first_signal": null,
+      "positive_fixed_size_segments": 0,
+      "unseeded": []
+    }
+  ]
+}

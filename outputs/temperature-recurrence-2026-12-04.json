@@ -1,0 +1,276 @@
+{
+  "started": "2026-12-04T22:07:30.091053+00:00",
+  "observation_date_eastern": "2026-12-04",
+  "planned_minutes": 4.0,
+  "shares": 10,
+  "threshold_cents": [
+    25,
+    50,
+    75
+  ],
+  "snapshot_span_seconds": 0.5,
+  "reprice_after_seconds": 1,
+  "latest_reprice_seconds": 2,
+  "pause_between_polls_seconds": 7,
+  "rate_limit_backoff_seconds": 15,
+  "ended": "2026-12-04T22:11:30.243900+00:00",
+  "events": {
+    "temp-nychigh-2026-12-04": [
+      "tc-temp-nychigh-2026-12-04-lt56f",
+      "tc-temp-nychigh-2026-12-04-gte56lt57f",
+      "tc-temp-nychigh-2026-12-04-gte58lt59f",
+      "tc-temp-nychigh-2026-12-04-gte60lt61f",
+      "tc-temp-nychigh-2026-12-04-gte62lt63f",
+      "tc-temp-nychigh-2026-12-04-gte64f"
+    ],
+    "temp-mdwhigh-2026-12-04": [
+      "tc-temp-mdwhigh-2026-12-04-lt57f",
+      "tc-temp-mdwhigh-2026-12-04-gte57lt58f",
+      "tc-temp-mdwhigh-2026-12-04-gte59lt60f",
+      "tc-temp-mdwhigh-2026-12-04-gte61lt62f",
+      "tc-temp-mdwhigh-2026-12-04-gte63lt64f",
+      "tc-temp-mdwhigh-2026-12-04-gte65f"
+    ],
+    "temp-miahigh-2026-12-04": [
+      "tc-temp-miahigh-2026-12-04-lt81f",
+      "tc-temp-miahigh-2026-12-04-gte81lt82f",
+      "tc-temp-miahigh-2026-12-04-gte83lt84f",
+      "tc-temp-miahigh-2026-12-04-gte85lt86f",
+      "tc-temp-miahigh-2026-12-04-gte87lt88f",
+      "tc-temp-miahigh-2026-12-04-gte89f"
+    ],
+    "temp-laxhigh-2026-12-04": [
+      "tc-temp-laxhigh-2026-12-04-lt62f",
+      "tc-temp-laxhigh-2026-12-04-gte62lt63f",
+      "tc-temp-laxhigh-2026-12-04-gte64lt65f",
+      "tc-temp-laxhigh-2026-12-04-gte66lt67f",
+      "tc-temp-laxhigh-2026-12-04-gte68lt69f",
+      "tc-temp-laxhigh-2026-12-04-gte70f"
+    ],
+    "temp-sfohigh-2026-12-04": [
+      "tc-temp-sfohigh-2026-12-04-lt52f",
+      "tc-temp-sfohigh-2026-12-04-gte52lt53f",
+      "tc-temp-sfohigh-2026-12-04-gte54lt55f",
+      "tc-temp-sfohigh-2026-12-04-gte56lt57f",
+      "tc-temp-sfohigh-2026-12-04-gte58lt59f",
+      "tc-temp-sfohigh-2026-12-04-gte60f"
+    ],
+    "temp-nychigh-2026-12-05": [
+      "tc-temp-nychigh-2026-12-05-lt62f",
+      "tc-temp-nychigh-2026-12-05-gte62lt63f",
+      "tc-temp-nychigh-2026-12-05-gte64lt65f",
+      "tc-temp-nychigh-2026-12-05-gte66lt67f",
+      "tc-temp-nychigh-2026-12-05-gte68lt69f",
+      "tc-temp-nychigh-2026-12-05-gte70f"
+    ],
+    "temp-mdwhigh-2026-12-05": [
+      "tc-temp-mdwhigh-2026-12-05-lt52f",
+      "tc-temp-mdwhigh-2026-12-05-gte52lt53f",
+      "tc-temp-mdwhigh-2026-12-05-gte54lt55f",
+      "tc-temp-mdwhigh-2026-12-05-gte56lt57f",
+      "tc-temp-mdwhigh-2026-12-05-gte58lt59f",
+      "tc-temp-mdwhigh-2026-12-05-gte60f"
+    ],
+    "temp-miahigh-2026-12-05": [
+      "tc-temp-miahigh-2026-12-05-lt81f",
+      "tc-temp-miahigh-2026-12-05-gte81lt82f",
+      "tc-temp-miahigh-2026-12-05-gte83lt84f",
+      "tc-temp-miahigh-2026-12-05-gte85lt86f",
+      "tc-temp-miahigh-2026-12-05-gte87lt88f",
+      "tc-temp-miahigh-2026-12-05-gte89f"
+    ],
+    "temp-laxhigh-2026-12-05": [
+      "tc-temp-laxhigh-2026-12-05-lt63f",
+      "tc-temp-laxhigh-2026-12-05-gte63lt64f",
+      "tc-temp-laxhigh-2026-12-05-gte65lt66f",
+      "tc-temp-laxhigh-2026-12-05-gte67lt68f",
+      "tc-temp-laxhigh-2026-12-05-gte69lt70f",
+      "tc-temp-laxhigh-2026-12-05-gte71f"
+    ],
+    "temp-sfohigh-2026-12-05": [
+      "tc-temp-sfohigh-2026-12-05-lt54f",
+      "tc-temp-sfohigh-2026-12-05-gte54lt55f",
+      "tc-temp-sfohigh-2026-12-05-gte56lt57f",
+      "tc-temp-sfohigh-2026-12-05-gte58lt59f",
+      "tc-temp-sfohigh-2026-12-05-gte60lt61f",
+      "tc-temp-sfohigh-2026-12-05-gte62f"
+    ]
+  },
+  "results": {
+    "temp-nychigh-2026-12-04": {
+      "polls": 3,
+      "full_polls": 3,
+      "priced_polls": 0,
+      "counts": {
+        "open_books": 18,
+        "deep_books": 6
+      },
+      "best": null,
+      "first_opportunity": {}
+    },
+    "temp-mdwhigh-2026-12-04": {
+      "polls": 3,
+      "full_polls": 1,
+      "priced_polls": 0,
+      "counts": {
+        "open_books": 6,
+        "deep_books": 1
+      },
+      "best": null,
+      "first_opportunity": {}
+    },
+    "temp-miahigh-2026-12-04": {
+      "polls": 3,
+      "full_polls": 2,
+      "priced_polls": 0,
+      "counts": {
+        "open_books": 12,
+        "deep_books": 2
+      },
+      "best": null,
+      "first_opportunity": {}
+    },
+    "temp-laxhigh-2026-12-04": {
+      "polls": 2,
+      "full_polls": 0,
+      "priced_polls": 0,
+      "counts": {
+        "open_books": 7,
+        "deep_books": 2
+      },
+      "best": null,
+      "first_opportunity": {}
+    },
+    "temp-sfohigh-2026-12-04": {
+      "polls": 2,
+      "full_polls": 2,
+      "priced_polls": 0,
+      "counts": {
+        "open_books": 12,
+        "deep_books": 2
+      },
+      "best": null,
+      "first_opportunity": {}
+    },
+    "temp-nychigh-2026-12-05": {
+      "polls": 2,
+      "full_polls": 1,
+      "priced_polls": 1,
+      "counts": {
+        "open_books": 6,
+        "deep_books": 4,
+        "priced_triples": 4,
+        "at_least_25c": 0,
+        "at_least_50c": 0,
+        "at_least_75c": 0
+      },
+      "best": {
+        "pnl_cents": -436,
+        "legs": [
+          "tc-temp-nychigh-2026-12-05-gte64lt65f",
+          "tc-temp-nychigh-2026-12-05-gte66lt67f",
+          "tc-temp-nychigh-2026-12-05-gte68lt69f"
+        ],
+        "costs_cents": [
+          763,
+          710,
+          963
+        ]
+      },
+      "first_opportunity": {}
+    },
+    "temp-mdwhigh-2026-12-05": {
+      "polls": 2,
+      "full_polls": 1,
+      "priced_polls": 1,
+      "counts": {
+        "open_books": 6,
+        "deep_books": 3,
+        "priced_triples": 1,
+        "at_least_25c": 0,
+        "at_least_50c": 0,
+        "at_least_75c": 0
+      },
+      "best": {
+        "pnl_cents": -145,
+        "legs": [
+          "tc-temp-mdwhigh-2026-12-05-gte54lt55f",
+          "tc-temp-mdwhigh-2026-12-05-gte56lt57f",
+          "tc-temp-mdwhigh-2026-12-05-gte58lt59f"
+        ],
+        "costs_cents": [
+          763,
+          447,
+          935
+        ]
+      },
+      "first_opportunity": {}
+    },
+    "temp-miahigh-2026-12-05": {
+      "polls": 2,
+      "full_polls": 1,
+      "priced_polls": 0,
+      "counts": {
+        "open_books": 7,
+        "deep_books": 2
+      },
+      "best": null,
+      "first_opportunity": {}
+    },
+    "temp-laxhigh-2026-12-05": {
+      "polls": 2,
+      "full_polls": 2,
+      "priced_polls": 1,
+      "counts": {
+        "open_books": 12,
+        "deep_books": 8,
+        "priced_triples": 4,
+        "at_least_25c": 0,
+        "at_least_50c": 0,
+        "at_least_75c": 0,
+        "misaligned_triples": 4
+      },
+      "best": {
+        "pnl_cents": -84,
+        "legs": [
+          "tc-temp-laxhigh-2026-12-05-gte63lt64f",
+          "tc-temp-laxhigh-2026-12-05-gte65lt66f",
+          "tc-temp-laxhigh-2026-12-05-gte67lt68f"
+        ],
+        "costs_cents": [
+          981,
+          457,
+          646
+        ]
+      },
+      "first_opportunity": {}
+    },
+    "temp-sfohigh-2026-12-05": {
+      "polls": 2,
+      "full_polls": 1,
+      "priced_polls": 1,
+      "counts": {
+        "open_books": 6,
+        "deep_books": 4,
+        "priced_triples": 4,
+        "at_least_25c": 0,
+        "at_least_50c": 0,
+        "at_least_75c": 0
+      },
+      "best": {
+        "pnl_cents": -136,
+        "legs": [
+          "tc-temp-sfohigh-2026-12-05-gte58lt59f",
+          "tc-temp-sfohigh-2026-12-05-gte60lt61f",
+          "tc-temp-sfohigh-2026-12-05-gte62f"
+        ],
+        "costs_cents": [
+          753,
+          477,
+          906
+        ]
+      },
+      "first_opportunity": {}
+    }
+  }
+}

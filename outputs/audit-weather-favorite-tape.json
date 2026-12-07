@@ -1,0 +1,188 @@
+[
+  {
+    "slug": "tc-temp-miahigh-2026-07-22-gte92lt93f",
+    "start": 1784743274.0,
+    "tape": "20260722-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-nychigh-2026-07-24-gte81lt82f",
+    "start": 1784916128.0,
+    "tape": "20260724-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-laxhigh-2026-07-25-gte79lt80f",
+    "start": 1785013281.0,
+    "tape": "20260726-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-miahigh-2026-07-25-gte92lt93f",
+    "start": 1785002474.0,
+    "tape": "20260725-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-nychigh-2026-07-25-gte80lt81f",
+    "start": 1785002474.0,
+    "tape": "20260725-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-laxhigh-2026-07-26-gte79lt80f",
+    "start": 1785099704.0,
+    "tape": "20260727-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-nychigh-2026-07-26-gte83lt84f",
+    "start": 1785088905.0,
+    "tape": "20260726-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-sfohigh-2026-07-26-gte69lt70f",
+    "start": 1785099704.0,
+    "tape": "20260727-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-miahigh-2026-07-27-gte91lt92f",
+    "start": 1785175248.0,
+    "tape": "20260727-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-nychigh-2026-07-27-gte83lt84f",
+    "start": 1785175248.0,
+    "tape": "20260727-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-laxhigh-2026-07-28-gte78lt79f",
+    "start": 1785272491.0,
+    "tape": "20260729-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-miahigh-2026-07-30-gte96lt97f",
+    "start": 1785434458.0,
+    "tape": "20260730-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-sfohigh-2026-07-30-gte73lt74f",
+    "start": 1785445242.0,
+    "tape": "20260731-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-laxhigh-2026-08-02-gte78lt79f",
+    "start": 1785704438.0,
+    "tape": "20260803-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-miahigh-2026-08-02-gte90lt91f",
+    "start": 1785693648.0,
+    "tape": "20260802-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-nychigh-2026-08-02-gte82lt83f",
+    "start": 1785693648.0,
+    "tape": "20260802-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-laxhigh-2026-08-04-gte77lt78f",
+    "start": 1785877335.0,
+    "tape": "20260805-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-mdwhigh-2026-08-05-gte83lt84f",
+    "start": 1785956545.0,
+    "tape": "20260805-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-nychigh-2026-08-05-gte82lt83f",
+    "start": 1785952926.0,
+    "tape": "20260805-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-sfohigh-2026-08-05-lt74f",
+    "start": 1785963732.0,
+    "tape": "20260806-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-nychigh-2026-08-06-gte88lt89f",
+    "start": 1786039257.0,
+    "tape": "20260806-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-sfohigh-2026-08-07-lt73f",
+    "start": 1786136500.0,
+    "tape": "20260808-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-laxhigh-2026-08-08-gte78lt79f",
+    "start": 1786222875.0,
+    "tape": "20260809-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-nychigh-2026-08-08-lt89f",
+    "start": 1786212086.0,
+    "tape": "20260808-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-sfohigh-2026-08-09-lt76f",
+    "start": 1786309322.0,
+    "tape": "20260810-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-laxhigh-2026-08-10-gte78lt79f",
+    "start": 1786395742.0,
+    "tape": "20260811-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-nychigh-2026-07-11-lt81f",
+    "start": 1783792898.0,
+    "tape": "20260711-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-sfohigh-2026-07-11-lt69f",
+    "start": 1783803737.0,
+    "tape": "20260712-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-laxhigh-2026-07-15-gte80lt81f",
+    "start": 1784149287.0,
+    "tape": "20260716-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-nychigh-2026-07-15-lt97f",
+    "start": 1784138549.0,
+    "tape": "20260715-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "slug": "tc-temp-mdwhigh-2026-07-16-lt92f",
+    "start": 1784228518.0,
+    "tape": "20260716-time-and-sales.csv",
+    "error": "HTTP Error 404: Not Found"
+  }
+]

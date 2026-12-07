@@ -1,0 +1,411 @@
+{
+  "date": "2026-11-29",
+  "data_type": "Pregame screen using public pages. The sportsbook board displayed a 09:36 ET update; official US display is a separate page observation. Neither source establishes a synchronized 60-minute-before-tipoff executable book.",
+  "bookmakers": [
+    "FanDuel",
+    "DraftKings",
+    "BetMGM",
+    "Caesars",
+    "Fanatics"
+  ],
+  "fee_coefficients": {
+    "us_low_volume_app_web": 0.11,
+    "international_sports": 0.05
+  },
+  "execution_buffer_cents": 1,
+  "sources": [
+    "https://oddsandmarkets.com/odds/nba?date=2026-11-29&market=moneyline",
+    "https://polymarket.us/sports/nba",
+    "https://docs.polymarket.us/fees",
+    "https://docs.polymarket.com/trading/fees"
+  ],
+  "method": "Convert both American moneylines for each sportsbook to implied probabilities; divide each by their sum, then take the median across the five books. U.S. quote proxy equals 100 divided by the displayed multiplier; International proxy is the comparison board's indicative quote. Edge in cents is 100 times the fair probability minus displayed price in cents, venue taker fee in cents per contract and a one-cent buffer.",
+  "rows": [
+    {
+      "away": "Heat",
+      "home": "Cavaliers",
+      "team": "Heat",
+      "sportsbook_american_odds": [
+        -108,
+        -111,
+        -115,
+        -110,
+        -115
+      ],
+      "consensus_probability": 0.50552706048815,
+      "international_indicative_price_cents": 53,
+      "us_implied_display_price_cents": 51.02040816326531,
+      "international_raw_gap_cents": -2.447293951185003,
+      "us_raw_gap_cents": -0.4677021144503115,
+      "international_gap_after_fee_and_buffer_cents": -4.692793951185003,
+      "us_gap_after_fee_and_buffer_cents": -4.216556758348688
+    },
+    {
+      "away": "Heat",
+      "home": "Cavaliers",
+      "team": "Cavaliers",
+      "sportsbook_american_odds": [
+        -108,
+        -106,
+        -105,
+        -110,
+        -105
+      ],
+      "consensus_probability": 0.49447293951185,
+      "international_indicative_price_cents": 50,
+      "us_implied_display_price_cents": 50,
+      "international_raw_gap_cents": -0.5527060488149971,
+      "us_raw_gap_cents": -0.5527060488149971,
+      "international_gap_after_fee_and_buffer_cents": -2.802706048814997,
+      "us_gap_after_fee_and_buffer_cents": -4.302706048814997
+    },
+    {
+      "away": "Lakers",
+      "home": "Grizzlies",
+      "team": "Lakers",
+      "sportsbook_american_odds": [
+        -186,
+        -191,
+        -190,
+        -190,
+        -196
+      ],
+      "consensus_probability": 0.6283004357856959,
+      "international_indicative_price_cents": 66,
+      "us_implied_display_price_cents": 64.93506493506493,
+      "international_raw_gap_cents": -3.169956421430406,
+      "us_raw_gap_cents": -2.1050213564953353,
+      "international_gap_after_fee_and_buffer_cents": -5.291956421430406,
+      "us_gap_after_fee_and_buffer_cents": -5.609659575419268
+    },
+    {
+      "away": "Lakers",
+      "home": "Grizzlies",
+      "team": "Grizzlies",
+      "sportsbook_american_odds": [
+        156,
+        160,
+        155,
+        158,
+        160
+      ],
+      "consensus_probability": 0.37169956421430406,
+      "international_indicative_price_cents": 37,
+      "us_implied_display_price_cents": 35.97122302158274,
+      "international_raw_gap_cents": 0.16995642143040612,
+      "us_raw_gap_cents": 1.1987333998476686,
+      "international_gap_after_fee_and_buffer_cents": -1.9955435785695939,
+      "us_gap_after_fee_and_buffer_cents": -2.3347793582911445
+    },
+    {
+      "away": "Celtics",
+      "home": "Spurs",
+      "team": "Celtics",
+      "sportsbook_american_odds": [
+        164,
+        164,
+        165,
+        162,
+        160
+      ],
+      "consensus_probability": 0.36388670338316287,
+      "international_indicative_price_cents": 37,
+      "us_implied_display_price_cents": 35.97122302158274,
+      "international_raw_gap_cents": -0.6113296616837118,
+      "us_raw_gap_cents": 0.4174473167335506,
+      "international_gap_after_fee_and_buffer_cents": -2.7768296616837116,
+      "us_gap_after_fee_and_buffer_cents": -3.1160654414052624
+    },
+    {
+      "away": "Celtics",
+      "home": "Spurs",
+      "team": "Spurs",
+      "sportsbook_american_odds": [
+        -196,
+        -196,
+        -200,
+        -195,
+        -196
+      ],
+      "consensus_probability": 0.6361132966168371,
+      "international_indicative_price_cents": 66,
+      "us_implied_display_price_cents": 64.93506493506493,
+      "international_raw_gap_cents": -2.388670338316288,
+      "us_raw_gap_cents": -1.3237352733812173,
+      "international_gap_after_fee_and_buffer_cents": -4.510670338316288,
+      "us_gap_after_fee_and_buffer_cents": -4.8283734923051504
+    },
+    {
+      "away": "Suns",
+      "home": "Jazz",
+      "team": "Suns",
+      "sportsbook_american_odds": [
+        -200,
+        -203,
+        -210,
+        -205,
+        -204
+      ],
+      "consensus_probability": 0.6443612540945252,
+      "international_indicative_price_cents": 66,
+      "us_implied_display_price_cents": 64.93506493506493,
+      "international_raw_gap_cents": -1.563874590547485,
+      "us_raw_gap_cents": -0.49893952561241406,
+      "international_gap_after_fee_and_buffer_cents": -3.685874590547485,
+      "us_gap_after_fee_and_buffer_cents": -4.003577744536347
+    },
+    {
+      "away": "Suns",
+      "home": "Jazz",
+      "team": "Jazz",
+      "sportsbook_american_odds": [
+        168,
+        169,
+        170,
+        170,
+        170
+      ],
+      "consensus_probability": 0.35563874590547484,
+      "international_indicative_price_cents": 37,
+      "us_implied_display_price_cents": 35.97122302158274,
+      "international_raw_gap_cents": -1.436125409452515,
+      "us_raw_gap_cents": -0.40734843103525264,
+      "international_gap_after_fee_and_buffer_cents": -3.601625409452515,
+      "us_gap_after_fee_and_buffer_cents": -3.9408611891740657
+    },
+    {
+      "away": "Pelicans",
+      "home": "Trail Blazers",
+      "team": "Pelicans",
+      "sportsbook_american_odds": [
+        350,
+        351,
+        350,
+        345,
+        340
+      ],
+      "consensus_probability": 0.21359223300970873,
+      "international_indicative_price_cents": 23,
+      "us_implied_display_price_cents": 21.978021978021978,
+      "international_raw_gap_cents": -1.6407766990291286,
+      "us_raw_gap_cents": -0.6187986770511067,
+      "international_gap_after_fee_and_buffer_cents": -3.526276699029129,
+      "us_gap_after_fee_and_buffer_cents": -3.505044299560465
+    },
+    {
+      "away": "Pelicans",
+      "home": "Trail Blazers",
+      "team": "Trail Blazers",
+      "sportsbook_american_odds": [
+        -450,
+        -452,
+        -450,
+        -455,
+        -455
+      ],
+      "consensus_probability": 0.7864077669902912,
+      "international_indicative_price_cents": 80,
+      "us_implied_display_price_cents": 78.74015748031496,
+      "international_raw_gap_cents": -1.359223300970882,
+      "us_raw_gap_cents": -0.09938078128584493,
+      "international_gap_after_fee_and_buffer_cents": -3.159223300970882,
+      "us_gap_after_fee_and_buffer_cents": -2.9407844640932104
+    },
+    {
+      "away": "Magic",
+      "home": "Pistons",
+      "team": "Magic",
+      "sportsbook_american_odds": [
+        164,
+        164,
+        165,
+        162,
+        160
+      ],
+      "consensus_probability": 0.36388670338316287,
+      "international_indicative_price_cents": 38,
+      "us_implied_display_price_cents": 35.97122302158274,
+      "international_raw_gap_cents": -1.6113296616837118,
+      "us_raw_gap_cents": 0.4174473167335506,
+      "international_gap_after_fee_and_buffer_cents": -3.7893296616837118,
+      "us_gap_after_fee_and_buffer_cents": -3.1160654414052624
+    },
+    {
+      "away": "Magic",
+      "home": "Pistons",
+      "team": "Pistons",
+      "sportsbook_american_odds": [
+        -196,
+        -197,
+        -200,
+        -195,
+        -196
+      ],
+      "consensus_probability": 0.6361132966168371,
+      "international_indicative_price_cents": 65,
+      "us_implied_display_price_cents": 64.93506493506493,
+      "international_raw_gap_cents": -1.3886703383162882,
+      "us_raw_gap_cents": -1.3237352733812173,
+      "international_gap_after_fee_and_buffer_cents": -3.5261703383162883,
+      "us_gap_after_fee_and_buffer_cents": -4.8283734923051504
+    },
+    {
+      "away": "Nuggets",
+      "home": "Raptors",
+      "team": "Nuggets",
+      "sportsbook_american_odds": [
+        -168,
+        -169,
+        -170,
+        -165,
+        -169
+      ],
+      "consensus_probability": 0.6017699115044248,
+      "international_indicative_price_cents": 62,
+      "us_implied_display_price_cents": 59.880239520958085,
+      "international_raw_gap_cents": -1.8230088495575174,
+      "us_raw_gap_cents": 0.2967516294843975,
+      "international_gap_after_fee_and_buffer_cents": -4.001008849557517,
+      "us_gap_after_fee_and_buffer_cents": -3.34586732422495
+    },
+    {
+      "away": "Nuggets",
+      "home": "Raptors",
+      "team": "Raptors",
+      "sportsbook_american_odds": [
+        142,
+        142,
+        140,
+        140,
+        140
+      ],
+      "consensus_probability": 0.3982300884955752,
+      "international_indicative_price_cents": 41,
+      "us_implied_display_price_cents": 40.98360655737705,
+      "international_raw_gap_cents": -1.1769911504424826,
+      "us_raw_gap_cents": -1.1605977078195338,
+      "international_gap_after_fee_and_buffer_cents": -3.386491150442483,
+      "us_gap_after_fee_and_buffer_cents": -4.821172822036142
+    },
+    {
+      "away": "Hawks",
+      "home": "Knicks",
+      "team": "Hawks",
+      "sportsbook_american_odds": [
+        194,
+        185,
+        185,
+        185,
+        185
+      ],
+      "consensus_probability": 0.33635187580853815,
+      "international_indicative_price_cents": 35,
+      "us_implied_display_price_cents": 34.013605442176875,
+      "international_raw_gap_cents": -1.3648124191461832,
+      "us_raw_gap_cents": -0.378417861323058,
+      "international_gap_after_fee_and_buffer_cents": -3.5023124191461834,
+      "us_gap_after_fee_and_buffer_cents": -3.8472965692688215
+    },
+    {
+      "away": "Hawks",
+      "home": "Knicks",
+      "team": "Knicks",
+      "sportsbook_american_odds": [
+        -235,
+        -223,
+        -225,
+        -225,
+        -227
+      ],
+      "consensus_probability": 0.6636481241914618,
+      "international_indicative_price_cents": 68,
+      "us_implied_display_price_cents": 67.11409395973155,
+      "international_raw_gap_cents": -1.6351875808538239,
+      "us_raw_gap_cents": -0.7492815405853719,
+      "international_gap_after_fee_and_buffer_cents": -3.723187580853824,
+      "us_gap_after_fee_and_buffer_cents": -4.1771001073166
+    },
+    {
+      "away": "Clippers",
+      "home": "Warriors",
+      "team": "Clippers",
+      "sportsbook_american_odds": [
+        132,
+        130,
+        125,
+        130,
+        125
+      ],
+      "consensus_probability": 0.4176257809930944,
+      "international_indicative_price_cents": 44,
+      "us_implied_display_price_cents": 42.918454935622314,
+      "international_raw_gap_cents": -2.2374219006905633,
+      "us_raw_gap_cents": -1.1558768363128777,
+      "international_gap_after_fee_and_buffer_cents": -4.4694219006905636,
+      "us_gap_after_fee_and_buffer_cents": -4.850713727764184
+    },
+    {
+      "away": "Clippers",
+      "home": "Warriors",
+      "team": "Warriors",
+      "sportsbook_american_odds": [
+        -156,
+        -154,
+        -155,
+        -155,
+        -149
+      ],
+      "consensus_probability": 0.5823742190069057,
+      "international_indicative_price_cents": 59,
+      "us_implied_display_price_cents": 58.139534883720934,
+      "international_raw_gap_cents": -0.7625780993094367,
+      "us_raw_gap_cents": 0.09788701696962931,
+      "international_gap_after_fee_and_buffer_cents": -2.972078099309437,
+      "us_gap_after_fee_and_buffer_cents": -3.5792357520947298
+    },
+    {
+      "away": "Timberwolves",
+      "home": "Kings",
+      "team": "Timberwolves",
+      "sportsbook_american_odds": [
+        -335,
+        -359,
+        -350,
+        -355,
+        -345
+      ],
+      "consensus_probability": 0.7467861316712116,
+      "international_indicative_price_cents": 77,
+      "us_implied_display_price_cents": 75.75757575757575,
+      "international_raw_gap_cents": -2.3213868328788436,
+      "us_raw_gap_cents": -1.0789625904545943,
+      "international_gap_after_fee_and_buffer_cents": -4.206886832878844,
+      "us_gap_after_fee_and_buffer_cents": -4.099164610656615
+    },
+    {
+      "away": "Timberwolves",
+      "home": "Kings",
+      "team": "Kings",
+      "sportsbook_american_odds": [
+        270,
+        286,
+        280,
+        278,
+        275
+      ],
+      "consensus_probability": 0.25321386832878845,
+      "international_indicative_price_cents": 26,
+      "us_implied_display_price_cents": 25,
+      "international_raw_gap_cents": -0.6786131671211564,
+      "us_raw_gap_cents": 0.3213868328788436,
+      "international_gap_after_fee_and_buffer_cents": -2.640613167121156,
+      "us_gap_after_fee_and_buffer_cents": -2.7411131671211564
+    }
+  ],
+  "checks": {
+    "matchups": 10,
+    "team_outcomes": 20,
+    "international_positive_after_fee_and_buffer": 0,
+    "us_positive_after_fee_and_buffer": 0
+  }
+}

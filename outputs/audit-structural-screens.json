@@ -1,0 +1,26 @@
+{
+  "weather_historical": {
+    "portfolios": 132,
+    "complete_both": 81,
+    "cheapest_first": 1.00115,
+    "cheapest_second": 1.00115,
+    "below_one_both": 0,
+    "incomplete_with_known_cost_under_one": 46
+  },
+  "weather_live": {
+    "portfolios": 144,
+    "complete_both": 75,
+    "cheapest_first": 1.0012079999999999,
+    "cheapest_second": 1.0012079999999999,
+    "below_one_both": 0,
+    "incomplete_with_known_cost_under_one": 69
+  },
+  "nested_crypto": {
+    "portfolios": 880,
+    "complete_both": 665,
+    "cheapest_first": 1.00305,
+    "cheapest_second": 1.00305,
+    "below_one_both": 0,
+    "incomplete_with_known_cost_under_one": 215
+  }
+}

@@ -1,0 +1,1213 @@
+{
+  "unwind_delay_after_attempt_ms": 250,
+  "results": {
+    "all_yes": {
+      "signals": 4,
+      "dates": [
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-13"
+      ],
+      "by_delay": {
+        "25": {
+          "priced_attempts": 4,
+          "passes": 3,
+          "completion_dates": [
+            "2026-11-04",
+            "2026-11-06",
+            "2026-11-13"
+          ]
+        },
+        "50": {
+          "priced_attempts": 4,
+          "passes": 3,
+          "completion_dates": [
+            "2026-11-04",
+            "2026-11-06",
+            "2026-11-13"
+          ]
+        },
+        "100": {
+          "priced_attempts": 4,
+          "passes": 3,
+          "completion_dates": [
+            "2026-11-04",
+            "2026-11-06",
+            "2026-11-13"
+          ]
+        },
+        "250": {
+          "priced_attempts": 4,
+          "passes": 3,
+          "completion_dates": [
+            "2026-11-04",
+            "2026-11-06",
+            "2026-11-13"
+          ],
+          "paper_results": {
+            "complete": 3,
+            "unwind_unpriced": 1
+          },
+          "priced_pnl_sum": 5.1925,
+          "exit_or_hold_floor_sum": 2.0434,
+          "exit_or_hold_attempts": 4,
+          "crossed_arrival_count": 0
+        },
+        "1000": {
+          "priced_attempts": 4,
+          "passes": 1,
+          "completion_dates": [
+            "2026-11-04"
+          ],
+          "paper_results": {
+            "unwind_unpriced": 3,
+            "complete": 1
+          },
+          "priced_pnl_sum": 0.5525,
+          "exit_or_hold_floor_sum": -10.6519,
+          "exit_or_hold_attempts": 4,
+          "crossed_arrival_count": 0
+        }
+      },
+      "cases": [
+        {
+          "event": "temp-mdwhigh-2026-11-13",
+          "initial_margin": 3.2997,
+          "signal_utc": "2026-11-13T20:19:01.156128735Z",
+          "arrivals": {
+            "25": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 3.2997
+            },
+            "50": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 3.2997
+            },
+            "100": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 3.2997
+            },
+            "250": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 3.29
+            },
+            "1000": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 3,
+              "margin": null
+            }
+          },
+          "unwind_checks": {
+            "250": {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-13-lt42f",
+                "tc-temp-mdwhigh-2026-11-13-gte42lt43f",
+                "tc-temp-mdwhigh-2026-11-13-gte48lt49f",
+                "tc-temp-mdwhigh-2026-11-13-gte50f",
+                "tc-temp-mdwhigh-2026-11-13-gte46lt47f",
+                "tc-temp-mdwhigh-2026-11-13-gte44lt45f"
+              ],
+              "crossed_arrival": [],
+              "result": "complete",
+              "pnl": 3.29,
+              "pnl_floor": 3.29
+            },
+            "1000": {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-13-lt42f",
+                "tc-temp-mdwhigh-2026-11-13-gte42lt43f",
+                "tc-temp-mdwhigh-2026-11-13-gte48lt49f"
+              ],
+              "crossed_arrival": [],
+              "result": "unwind_unpriced",
+              "pnl": null,
+              "pnl_floor": -0.53,
+              "retained_legs": [
+                "tc-temp-mdwhigh-2026-11-13-lt42f",
+                "tc-temp-mdwhigh-2026-11-13-gte42lt43f",
+                "tc-temp-mdwhigh-2026-11-13-gte48lt49f"
+              ],
+              "received_on_priced_exits": 0.0
+            }
+          }
+        },
+        {
+          "event": "temp-mdwhigh-2026-11-04",
+          "initial_margin": 0.5525,
+          "signal_utc": "2026-11-04T06:05:07.421975454Z",
+          "arrivals": {
+            "25": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 0.5525
+            },
+            "50": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 0.5525
+            },
+            "100": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 0.5525
+            },
+            "250": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 0.5525
+            },
+            "1000": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 0.5525
+            }
+          },
+          "unwind_checks": {
+            "250": {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-04-gte64lt65f",
+                "tc-temp-mdwhigh-2026-11-04-gte66lt67f",
+                "tc-temp-mdwhigh-2026-11-04-lt64f",
+                "tc-temp-mdwhigh-2026-11-04-gte72f",
+                "tc-temp-mdwhigh-2026-11-04-gte68lt69f",
+                "tc-temp-mdwhigh-2026-11-04-gte70lt71f"
+              ],
+              "crossed_arrival": [],
+              "result": "complete",
+              "pnl": 0.5525,
+              "pnl_floor": 0.5525
+            },
+            "1000": {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-04-gte64lt65f",
+                "tc-temp-mdwhigh-2026-11-04-gte66lt67f",
+                "tc-temp-mdwhigh-2026-11-04-lt64f",
+                "tc-temp-mdwhigh-2026-11-04-gte72f",
+                "tc-temp-mdwhigh-2026-11-04-gte68lt69f",
+                "tc-temp-mdwhigh-2026-11-04-gte70lt71f"
+              ],
+              "crossed_arrival": [],
+              "result": "complete",
+              "pnl": 0.5525,
+              "pnl_floor": 0.5525
+            }
+          }
+        },
+        {
+          "event": "temp-nychigh-2026-11-06",
+          "initial_margin": 1.35,
+          "signal_utc": "2026-11-06T11:53:04.560683260Z",
+          "arrivals": {
+            "25": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 1.35
+            },
+            "50": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 1.35
+            },
+            "100": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 1.35
+            },
+            "250": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 1.35
+            },
+            "1000": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 4,
+              "margin": null
+            }
+          },
+          "unwind_checks": {
+            "250": {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-06-gte66lt67f",
+                "tc-temp-nychigh-2026-11-06-gte68lt69f",
+                "tc-temp-nychigh-2026-11-06-lt66f",
+                "tc-temp-nychigh-2026-11-06-gte74f",
+                "tc-temp-nychigh-2026-11-06-gte72lt73f",
+                "tc-temp-nychigh-2026-11-06-gte70lt71f"
+              ],
+              "crossed_arrival": [],
+              "result": "complete",
+              "pnl": 1.35,
+              "pnl_floor": 1.35
+            },
+            "1000": {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-06-gte66lt67f",
+                "tc-temp-nychigh-2026-11-06-gte68lt69f",
+                "tc-temp-nychigh-2026-11-06-lt66f",
+                "tc-temp-nychigh-2026-11-06-gte70lt71f"
+              ],
+              "crossed_arrival": [],
+              "result": "unwind_unpriced",
+              "pnl": null,
+              "pnl_floor": -7.3854,
+              "retained_legs": [
+                "tc-temp-nychigh-2026-11-06-gte66lt67f",
+                "tc-temp-nychigh-2026-11-06-gte68lt69f",
+                "tc-temp-nychigh-2026-11-06-lt66f"
+              ],
+              "received_on_priced_exits": 0.0946
+            }
+          }
+        },
+        {
+          "event": "temp-sfohigh-2026-11-05",
+          "initial_margin": 0.25,
+          "signal_utc": "2026-11-05T22:43:26.606893695Z",
+          "arrivals": {
+            "25": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 5,
+              "margin": null
+            },
+            "50": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 5,
+              "margin": null
+            },
+            "100": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 5,
+              "margin": null
+            },
+            "250": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 5,
+              "margin": null
+            },
+            "1000": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 5,
+              "margin": null
+            }
+          },
+          "unwind_checks": {
+            "250": {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-05-gte64lt65f",
+                "tc-temp-sfohigh-2026-11-05-gte66lt67f",
+                "tc-temp-sfohigh-2026-11-05-gte68lt69f",
+                "tc-temp-sfohigh-2026-11-05-lt64f",
+                "tc-temp-sfohigh-2026-11-05-gte72f"
+              ],
+              "crossed_arrival": [],
+              "result": "unwind_unpriced",
+              "pnl": null,
+              "pnl_floor": -3.1491,
+              "retained_legs": [
+                "tc-temp-sfohigh-2026-11-05-gte64lt65f",
+                "tc-temp-sfohigh-2026-11-05-gte66lt67f",
+                "tc-temp-sfohigh-2026-11-05-gte68lt69f",
+                "tc-temp-sfohigh-2026-11-05-lt64f"
+              ],
+              "received_on_priced_exits": 0.3309
+            },
+            "1000": {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-05-gte64lt65f",
+                "tc-temp-sfohigh-2026-11-05-gte66lt67f",
+                "tc-temp-sfohigh-2026-11-05-gte68lt69f",
+                "tc-temp-sfohigh-2026-11-05-lt64f",
+                "tc-temp-sfohigh-2026-11-05-gte72f"
+              ],
+              "crossed_arrival": [],
+              "result": "unwind_unpriced",
+              "pnl": null,
+              "pnl_floor": -3.289,
+              "retained_legs": [
+                "tc-temp-sfohigh-2026-11-05-gte64lt65f",
+                "tc-temp-sfohigh-2026-11-05-gte66lt67f",
+                "tc-temp-sfohigh-2026-11-05-gte68lt69f",
+                "tc-temp-sfohigh-2026-11-05-lt64f"
+              ],
+              "received_on_priced_exits": 0.191
+            }
+          }
+        }
+      ]
+    },
+    "three_no": {
+      "signals": 7,
+      "dates": [
+        "2026-10-31",
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-04",
+        "2026-11-05"
+      ],
+      "by_delay": {
+        "25": {
+          "priced_attempts": 7,
+          "passes": 6,
+          "completion_dates": [
+            "2026-10-31",
+            "2026-11-01",
+            "2026-11-02",
+            "2026-11-04",
+            "2026-11-05"
+          ]
+        },
+        "50": {
+          "priced_attempts": 7,
+          "passes": 5,
+          "completion_dates": [
+            "2026-10-31",
+            "2026-11-01",
+            "2026-11-02",
+            "2026-11-04"
+          ]
+        },
+        "100": {
+          "priced_attempts": 7,
+          "passes": 5,
+          "completion_dates": [
+            "2026-10-31",
+            "2026-11-01",
+            "2026-11-02",
+            "2026-11-04"
+          ]
+        },
+        "250": {
+          "priced_attempts": 7,
+          "passes": 2,
+          "completion_dates": [
+            "2026-10-31",
+            "2026-11-01"
+          ],
+          "paper_results": {
+            "complete": 2,
+            "partial_unwound": 5
+          },
+          "priced_pnl_sum": -6.1994,
+          "exit_or_hold_floor_sum": -6.1994,
+          "exit_or_hold_attempts": 7,
+          "crossed_arrival_count": 0
+        },
+        "1000": {
+          "priced_attempts": 7,
+          "passes": 3,
+          "completion_dates": [
+            "2026-10-31",
+            "2026-11-01",
+            "2026-11-04"
+          ],
+          "paper_results": {
+            "complete": 3,
+            "partial_unwound": 4
+          },
+          "priced_pnl_sum": -5.1798,
+          "exit_or_hold_floor_sum": -5.1798,
+          "exit_or_hold_attempts": 7,
+          "crossed_arrival_count": 0
+        }
+      },
+      "cases": [
+        {
+          "event": "temp-laxhigh-2026-10-31",
+          "initial_margin": 0.5598,
+          "signal_utc": "2026-10-31T08:19:51.953584524Z",
+          "arrivals": {
+            "25": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.5598
+            },
+            "50": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.5598
+            },
+            "100": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.5598
+            },
+            "250": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.5598
+            },
+            "1000": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.5198
+            }
+          },
+          "unwind_checks": {
+            "250": {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-10-31-gte72f",
+                "tc-temp-laxhigh-2026-10-31-gte70lt71f",
+                "tc-temp-laxhigh-2026-10-31-gte66lt67f"
+              ],
+              "crossed_arrival": [],
+              "result": "complete",
+              "pnl": 0.5598,
+              "pnl_floor": 0.5598
+            },
+            "1000": {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-10-31-gte72f",
+                "tc-temp-laxhigh-2026-10-31-gte70lt71f",
+                "tc-temp-laxhigh-2026-10-31-gte66lt67f"
+              ],
+              "crossed_arrival": [],
+              "result": "complete",
+              "pnl": 0.5198,
+              "pnl_floor": 0.5198
+            }
+          }
+        },
+        {
+          "event": "temp-laxhigh-2026-11-01",
+          "initial_margin": 0.277,
+          "signal_utc": "2026-11-01T15:10:00.605756987Z",
+          "arrivals": {
+            "25": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.277
+            },
+            "50": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.277
+            },
+            "100": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.277
+            },
+            "250": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.277
+            },
+            "1000": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.277
+            }
+          },
+          "unwind_checks": {
+            "250": {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-01-gte70lt71f",
+                "tc-temp-laxhigh-2026-11-01-gte68lt69f",
+                "tc-temp-laxhigh-2026-11-01-gte72f"
+              ],
+              "crossed_arrival": [],
+              "result": "complete",
+              "pnl": 0.277,
+              "pnl_floor": 0.277
+            },
+            "1000": {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-01-gte70lt71f",
+                "tc-temp-laxhigh-2026-11-01-gte68lt69f",
+                "tc-temp-laxhigh-2026-11-01-gte72f"
+              ],
+              "crossed_arrival": [],
+              "result": "complete",
+              "pnl": 0.277,
+              "pnl_floor": 0.277
+            }
+          }
+        },
+        {
+          "event": "temp-laxhigh-2026-11-04",
+          "initial_margin": 0.286,
+          "signal_utc": "2026-11-04T14:04:33.928694630Z",
+          "arrivals": {
+            "25": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.286
+            },
+            "50": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.286
+            },
+            "100": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.286
+            },
+            "250": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 2,
+              "margin": null
+            },
+            "1000": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.286
+            }
+          },
+          "unwind_checks": {
+            "250": {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-04-gte75lt76f",
+                "tc-temp-laxhigh-2026-11-04-gte73lt74f"
+              ],
+              "crossed_arrival": [],
+              "result": "partial_unwound",
+              "pnl": -0.392,
+              "pnl_floor": -0.392
+            },
+            "1000": {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-04-gte75lt76f",
+                "tc-temp-laxhigh-2026-11-04-gte73lt74f",
+                "tc-temp-laxhigh-2026-11-04-gte77lt78f"
+              ],
+              "crossed_arrival": [],
+              "result": "complete",
+              "pnl": 0.286,
+              "pnl_floor": 0.286
+            }
+          }
+        },
+        {
+          "event": "temp-laxhigh-2026-11-05",
+          "initial_margin": 0.783,
+          "signal_utc": "2026-11-05T06:17:46.773696336Z",
+          "arrivals": {
+            "25": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.783
+            },
+            "50": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 1,
+              "margin": null
+            },
+            "100": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 1,
+              "margin": null
+            },
+            "250": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 1,
+              "margin": null
+            },
+            "1000": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 1,
+              "margin": null
+            }
+          },
+          "unwind_checks": {
+            "250": {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-05-gte76lt77f"
+              ],
+              "crossed_arrival": [],
+              "result": "partial_unwound",
+              "pnl": -0.396,
+              "pnl_floor": -0.396
+            },
+            "1000": {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-05-gte76lt77f"
+              ],
+              "crossed_arrival": [],
+              "result": "partial_unwound",
+              "pnl": -0.386,
+              "pnl_floor": -0.386
+            }
+          }
+        },
+        {
+          "event": "temp-nychigh-2026-11-02",
+          "initial_margin": 0.2871,
+          "signal_utc": "2026-11-02T13:00:34.956306350Z",
+          "arrivals": {
+            "25": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.2871
+            },
+            "50": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.2871
+            },
+            "100": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.267
+            },
+            "250": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 2,
+              "margin": null
+            },
+            "1000": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 2,
+              "margin": null
+            }
+          },
+          "unwind_checks": {
+            "250": {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-02-gte64lt65f",
+                "tc-temp-nychigh-2026-11-02-lt64f"
+              ],
+              "crossed_arrival": [],
+              "result": "partial_unwound",
+              "pnl": -4.8702,
+              "pnl_floor": -4.8702
+            },
+            "1000": {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-02-gte64lt65f",
+                "tc-temp-nychigh-2026-11-02-lt64f"
+              ],
+              "crossed_arrival": [],
+              "result": "partial_unwound",
+              "pnl": -4.8706,
+              "pnl_floor": -4.8706
+            }
+          }
+        },
+        {
+          "event": "temp-nychigh-2026-11-04",
+          "initial_margin": 0.323,
+          "signal_utc": "2026-11-04T18:25:18.073014365Z",
+          "arrivals": {
+            "25": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 2,
+              "margin": null
+            },
+            "50": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 2,
+              "margin": null
+            },
+            "100": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 2,
+              "margin": null
+            },
+            "250": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 2,
+              "margin": null
+            },
+            "1000": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 2,
+              "margin": null
+            }
+          },
+          "unwind_checks": {
+            "250": {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-04-gte70lt71f",
+                "tc-temp-nychigh-2026-11-04-gte74lt75f"
+              ],
+              "crossed_arrival": [],
+              "result": "partial_unwound",
+              "pnl": -0.492,
+              "pnl_floor": -0.492
+            },
+            "1000": {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-04-gte70lt71f",
+                "tc-temp-nychigh-2026-11-04-gte74lt75f"
+              ],
+              "crossed_arrival": [],
+              "result": "partial_unwound",
+              "pnl": -0.492,
+              "pnl_floor": -0.492
+            }
+          }
+        },
+        {
+          "event": "temp-sfohigh-2026-10-31",
+          "initial_margin": 0.298,
+          "signal_utc": "2026-10-31T20:28:15.429352242Z",
+          "arrivals": {
+            "25": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.298
+            },
+            "50": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.298
+            },
+            "100": {
+              "status": "complete",
+              "legs_priceable_at_limits": 3,
+              "margin": 0.298
+            },
+            "250": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 2,
+              "margin": null
+            },
+            "1000": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 2,
+              "margin": null
+            }
+          },
+          "unwind_checks": {
+            "250": {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-10-31-gte66lt67f",
+                "tc-temp-sfohigh-2026-10-31-gte64lt65f"
+              ],
+              "crossed_arrival": [],
+              "result": "partial_unwound",
+              "pnl": -0.886,
+              "pnl_floor": -0.886
+            },
+            "1000": {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-10-31-gte64lt65f",
+                "tc-temp-sfohigh-2026-10-31-gte68f"
+              ],
+              "crossed_arrival": [],
+              "result": "partial_unwound",
+              "pnl": -0.514,
+              "pnl_floor": -0.514
+            }
+          }
+        }
+      ]
+    },
+    "all_no": {
+      "signals": 2,
+      "dates": [
+        "2026-11-01",
+        "2026-11-05"
+      ],
+      "by_delay": {
+        "25": {
+          "priced_attempts": 2,
+          "passes": 2,
+          "completion_dates": [
+            "2026-11-01",
+            "2026-11-05"
+          ]
+        },
+        "50": {
+          "priced_attempts": 2,
+          "passes": 1,
+          "completion_dates": [
+            "2026-11-01"
+          ]
+        },
+        "100": {
+          "priced_attempts": 2,
+          "passes": 1,
+          "completion_dates": [
+            "2026-11-01"
+          ]
+        },
+        "250": {
+          "priced_attempts": 2,
+          "passes": 1,
+          "completion_dates": [
+            "2026-11-01"
+          ],
+          "paper_results": {
+            "partial_unwound": 1,
+            "complete": 1
+          },
+          "priced_pnl_sum": -5.045,
+          "exit_or_hold_floor_sum": -5.045,
+          "exit_or_hold_attempts": 2,
+          "crossed_arrival_count": 0
+        },
+        "1000": {
+          "priced_attempts": 2,
+          "passes": 1,
+          "completion_dates": [
+            "2026-11-01"
+          ],
+          "paper_results": {
+            "partial_unwound": 1,
+            "complete": 1
+          },
+          "priced_pnl_sum": -4.932,
+          "exit_or_hold_floor_sum": -4.932,
+          "exit_or_hold_attempts": 2,
+          "crossed_arrival_count": 0
+        }
+      },
+      "cases": [
+        {
+          "event": "temp-laxhigh-2026-11-05",
+          "initial_margin": 1.074,
+          "signal_utc": "2026-11-05T06:17:46.773696336Z",
+          "arrivals": {
+            "25": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 1.074
+            },
+            "50": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 4,
+              "margin": null
+            },
+            "100": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 4,
+              "margin": null
+            },
+            "250": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 4,
+              "margin": null
+            },
+            "1000": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 4,
+              "margin": null
+            }
+          },
+          "unwind_checks": {
+            "250": {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-05-gte76lt77f",
+                "tc-temp-laxhigh-2026-11-05-gte74lt75f",
+                "tc-temp-laxhigh-2026-11-05-gte82f",
+                "tc-temp-laxhigh-2026-11-05-lt74f"
+              ],
+              "crossed_arrival": [],
+              "result": "partial_unwound",
+              "pnl": -5.295,
+              "pnl_floor": -5.295
+            },
+            "1000": {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-05-gte76lt77f",
+                "tc-temp-laxhigh-2026-11-05-gte74lt75f",
+                "tc-temp-laxhigh-2026-11-05-gte82f",
+                "tc-temp-laxhigh-2026-11-05-lt74f"
+              ],
+              "crossed_arrival": [],
+              "result": "partial_unwound",
+              "pnl": -5.182,
+              "pnl_floor": -5.182
+            }
+          }
+        },
+        {
+          "event": "temp-mdwhigh-2026-11-01",
+          "initial_margin": 0.25,
+          "signal_utc": "2026-11-01T05:47:22.257506552Z",
+          "arrivals": {
+            "25": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 0.25
+            },
+            "50": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 0.25
+            },
+            "100": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 0.25
+            },
+            "250": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 0.25
+            },
+            "1000": {
+              "status": "complete",
+              "legs_priceable_at_limits": 6,
+              "margin": 0.25
+            }
+          },
+          "unwind_checks": {
+            "250": {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-01-lt64f",
+                "tc-temp-mdwhigh-2026-11-01-gte64lt65f",
+                "tc-temp-mdwhigh-2026-11-01-gte66lt67f",
+                "tc-temp-mdwhigh-2026-11-01-gte68lt69f",
+                "tc-temp-mdwhigh-2026-11-01-gte70lt71f",
+                "tc-temp-mdwhigh-2026-11-01-gte72f"
+              ],
+              "crossed_arrival": [],
+              "result": "complete",
+              "pnl": 0.25,
+              "pnl_floor": 0.25
+            },
+            "1000": {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-01-lt64f",
+                "tc-temp-mdwhigh-2026-11-01-gte64lt65f",
+                "tc-temp-mdwhigh-2026-11-01-gte66lt67f",
+                "tc-temp-mdwhigh-2026-11-01-gte68lt69f",
+                "tc-temp-mdwhigh-2026-11-01-gte70lt71f",
+                "tc-temp-mdwhigh-2026-11-01-gte72f"
+              ],
+              "crossed_arrival": [],
+              "result": "complete",
+              "pnl": 0.25,
+              "pnl_floor": 0.25
+            }
+          }
+        }
+      ]
+    },
+    "two_no_exploratory": {
+      "signals": 3,
+      "dates": [
+        "2026-10-31",
+        "2026-11-05",
+        "2026-11-06"
+      ],
+      "by_delay": {
+        "25": {
+          "priced_attempts": 3,
+          "passes": 1,
+          "completion_dates": [
+            "2026-10-31"
+          ]
+        },
+        "50": {
+          "priced_attempts": 3,
+          "passes": 1,
+          "completion_dates": [
+            "2026-10-31"
+          ]
+        },
+        "100": {
+          "priced_attempts": 3,
+          "passes": 1,
+          "completion_dates": [
+            "2026-10-31"
+          ]
+        },
+        "250": {
+          "priced_attempts": 3,
+          "passes": 1,
+          "completion_dates": [
+            "2026-10-31"
+          ],
+          "paper_results": {
+            "no_fills": 1,
+            "complete": 1,
+            "unwind_unpriced": 1
+          },
+          "priced_pnl_sum": 0.296,
+          "exit_or_hold_floor_sum": 0.086,
+          "exit_or_hold_attempts": 3,
+          "crossed_arrival_count": 0
+        },
+        "1000": {
+          "priced_attempts": 3,
+          "passes": 1,
+          "completion_dates": [
+            "2026-10-31"
+          ],
+          "paper_results": {
+            "no_fills": 1,
+            "complete": 1,
+            "unwind_unpriced": 1
+          },
+          "priced_pnl_sum": 0.296,
+          "exit_or_hold_floor_sum": 0.086,
+          "exit_or_hold_attempts": 3,
+          "crossed_arrival_count": 0
+        }
+      },
+      "cases": [
+        {
+          "event": "temp-miahigh-2026-11-06",
+          "initial_margin": 0.4,
+          "signal_utc": "2026-11-06T18:41:08.859168303Z",
+          "arrivals": {
+            "25": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 1,
+              "margin": null
+            },
+            "50": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 1,
+              "margin": null
+            },
+            "100": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 1,
+              "margin": null
+            },
+            "250": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 0,
+              "margin": null
+            },
+            "1000": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 0,
+              "margin": null
+            }
+          },
+          "unwind_checks": {
+            "250": {
+              "filled_legs": [],
+              "crossed_arrival": [],
+              "result": "no_fills",
+              "pnl": 0,
+              "pnl_floor": 0
+            },
+            "1000": {
+              "filled_legs": [],
+              "crossed_arrival": [],
+              "result": "no_fills",
+              "pnl": 0,
+              "pnl_floor": 0
+            }
+          }
+        },
+        {
+          "event": "temp-nychigh-2026-10-31",
+          "initial_margin": 0.296,
+          "signal_utc": "2026-10-31T20:17:20.848425731Z",
+          "arrivals": {
+            "25": {
+              "status": "complete",
+              "legs_priceable_at_limits": 2,
+              "margin": 0.296
+            },
+            "50": {
+              "status": "complete",
+              "legs_priceable_at_limits": 2,
+              "margin": 0.296
+            },
+            "100": {
+              "status": "complete",
+              "legs_priceable_at_limits": 2,
+              "margin": 0.296
+            },
+            "250": {
+              "status": "complete",
+              "legs_priceable_at_limits": 2,
+              "margin": 0.296
+            },
+            "1000": {
+              "status": "complete",
+              "legs_priceable_at_limits": 2,
+              "margin": 0.296
+            }
+          },
+          "unwind_checks": {
+            "250": {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-10-31-lt59f",
+                "tc-temp-nychigh-2026-10-31-gte59lt60f"
+              ],
+              "crossed_arrival": [],
+              "result": "complete",
+              "pnl": 0.296,
+              "pnl_floor": 0.296
+            },
+            "1000": {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-10-31-lt59f",
+                "tc-temp-nychigh-2026-10-31-gte59lt60f"
+              ],
+              "crossed_arrival": [],
+              "result": "complete",
+              "pnl": 0.296,
+              "pnl_floor": 0.296
+            }
+          }
+        },
+        {
+          "event": "temp-sfohigh-2026-11-05",
+          "initial_margin": 4.52,
+          "signal_utc": "2026-11-05T23:58:07.665768129Z",
+          "arrivals": {
+            "25": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 1,
+              "margin": null
+            },
+            "50": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 1,
+              "margin": null
+            },
+            "100": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 1,
+              "margin": null
+            },
+            "250": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 1,
+              "margin": null
+            },
+            "1000": {
+              "status": "incomplete",
+              "legs_priceable_at_limits": 1,
+              "margin": null
+            }
+          },
+          "unwind_checks": {
+            "250": {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-05-gte72f"
+              ],
+              "crossed_arrival": [],
+              "result": "unwind_unpriced",
+              "pnl": null,
+              "pnl_floor": -0.21,
+              "retained_legs": [
+                "tc-temp-sfohigh-2026-11-05-gte72f"
+              ],
+              "received_on_priced_exits": 0.0
+            },
+            "1000": {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-05-gte72f"
+              ],
+              "crossed_arrival": [],
+              "result": "unwind_unpriced",
+              "pnl": null,
+              "pnl_floor": -0.21,
+              "retained_legs": [
+                "tc-temp-sfohigh-2026-11-05-gte72f"
+              ],
+              "received_on_priced_exits": 0.0
+            }
+          }
+        }
+      ]
+    }
+  }
+}

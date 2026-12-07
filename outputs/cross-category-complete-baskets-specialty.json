@@ -1,0 +1,799 @@
+{
+  "venue": "Polymarket International",
+  "sampled_events": 78,
+  "discovery": {
+    "pop-culture": {
+      "missing_negative_risk": 26,
+      "incomplete_or_nontrading_group": 3,
+      "eligible": 10,
+      "augmented_group": 20,
+      "group_size": 1
+    },
+    "science": {
+      "missing_negative_risk": 45,
+      "eligible": 13,
+      "augmented_group": 1,
+      "incomplete_or_nontrading_group": 1
+    },
+    "weather": {
+      "eligible": 56,
+      "augmented_group": 4
+    }
+  },
+  "event_universe": [
+    {
+      "slug": "time-person-of-the-year-2026-which-theme",
+      "title": "TIME Person of the Year 2026: Which theme?",
+      "categories": [
+        "pop-culture"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "avengers-doomsday-opening-weekend-box-office",
+      "title": "\"Avengers: Doomsday\" Opening Weekend Box Office",
+      "categories": [
+        "pop-culture"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "elon-musk-of-tweets-december-4-december-11-2026",
+      "title": "Elon Musk # tweets December 4 - December 11, 2026?",
+      "categories": [
+        "pop-culture"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "elon-musk-of-tweets-december-3-december-5-2026",
+      "title": "Elon Musk # tweets December 3 - December 5, 2026?",
+      "categories": [
+        "pop-culture"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "how-many-gta-vi-units-sold-reported-before-2027",
+      "title": "How many GTA VI units sold reported before 2027?",
+      "categories": [
+        "pop-culture"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "of-views-of-next-mrbeast-video-on-week-1-higher-brackets-20261128",
+      "title": "# of views of next MrBeast video on week 1 (Higher Brackets)?",
+      "categories": [
+        "pop-culture"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "gta-vi-on-pc-in-what-month-20261021185317733",
+      "title": "GTA VI on PC in what month?",
+      "categories": [
+        "pop-culture"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "violent-night-2-opening-weekend-box-office-20261123",
+      "title": "\"Violent Night 2\" Opening Weekend Box Office",
+      "categories": [
+        "pop-culture"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "of-views-of-next-mrbeast-video-on-week-1-20261125",
+      "title": "# of views of next MrBeast video on week 1?",
+      "categories": [
+        "pop-culture"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "how-many-us-births-in-2026-20261026033533965",
+      "title": "How many US births in 2026?",
+      "categories": [
+        "pop-culture",
+        "science"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "p-vs-np-proven-equal-or-unequal-by-end-of-2027",
+      "title": "P vs NP proven equal or unequal by end of 2027?",
+      "categories": [
+        "science"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
+      "title": "How many Millennium solutions will AI labs announce in 2026?",
+      "categories": [
+        "science"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "which-millennium-prize-problem-will-ai-solve-next",
+      "title": "Next Millennium Prize Problem an AI lab announces solved?",
+      "categories": [
+        "science"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "west-nile-neuroinvasive-cases-nyc-2026-20260820104404",
+      "title": "How many West Nile neuroinvasive disease cases will be reported among New York City residents in 2026?",
+      "categories": [
+        "science"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "how-many-spacex-starship-launches-reach-space-in-2026",
+      "title": "How many SpaceX Starship launches reach space in 2026?",
+      "categories": [
+        "science"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "december-2026-1st-2nd-or-3rd-hottest-on-record",
+      "title": "December 2026 1st, 2nd, or 3rd hottest on record?",
+      "categories": [
+        "science"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "precipitation-in-nyc-in-december-20270307",
+      "title": "Precipitation in NYC in December?",
+      "categories": [
+        "science"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "precipitation-in-seoul-in-december",
+      "title": "Precipitation in Seoul in December?",
+      "categories": [
+        "science"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "precipitation-in-hong-kong-in-december",
+      "title": "Precipitation in Hong Kong in December?",
+      "categories": [
+        "science"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "which-listed-millennium-prize-problem-will-be-solved-next",
+      "title": "Which listed Millennium Prize Problem will be solved next?",
+      "categories": [
+        "science"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "precipitation-in-london-in-december",
+      "title": "Precipitation in London in December?",
+      "categories": [
+        "science"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "precipitation-in-seattle-in-december-20270307",
+      "title": "Precipitation in Seattle in December?",
+      "categories": [
+        "science"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "highest-temperature-in-paris-on-december-3-2026",
+      "title": "Highest temperature in Paris on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-tokyo-on-december-4-2026",
+      "title": "Highest temperature in Tokyo on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-seoul-on-december-4-2026",
+      "title": "Highest temperature in Seoul (Incheon) on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-madrid-on-december-3-2026",
+      "title": "Highest temperature in Madrid on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-munich-on-december-3-2026",
+      "title": "Highest temperature in Munich on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-buenos-aires-on-december-3-2026",
+      "title": "Highest temperature in Buenos Aires on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-houston-on-december-3-2026",
+      "title": "Highest temperature in Houston on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-wellington-on-december-4-2026",
+      "title": "Highest temperature in Wellington on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-buenos-aires-on-december-4-2026",
+      "title": "Highest temperature in Buenos Aires on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-toronto-on-december-3-2026",
+      "title": "Highest temperature in Toronto on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-milan-on-december-3-2026",
+      "title": "Highest temperature in Milan on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-paris-on-december-4-2026",
+      "title": "Highest temperature in Paris on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-warsaw-on-december-4-2026",
+      "title": "Highest temperature in Warsaw on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-sao-paulo-on-december-3-2026",
+      "title": "Highest temperature in Sao Paulo on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-munich-on-december-4-2026",
+      "title": "Highest temperature in Munich on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-helsinki-on-december-4-2026",
+      "title": "Highest temperature in Helsinki on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-busan-on-december-4-2026",
+      "title": "Highest temperature in Busan on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-nyc-on-december-3-2026",
+      "title": "Highest temperature in NYC on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-london-on-december-3-2026",
+      "title": "Highest temperature in London on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-milan-on-december-4-2026",
+      "title": "Highest temperature in Milan on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "lowest-temperature-in-london-on-december-3-2026",
+      "title": "Lowest temperature in London on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-miami-on-december-3-2026",
+      "title": "Highest temperature in Miami on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "how-many-5pt5-or-above-earthquakes-worldwide-november-30-december-6",
+      "title": "How many 5.5 or above earthquakes worldwide November 30 - December 6?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": false
+    },
+    {
+      "slug": "highest-temperature-in-lucknow-on-december-5-2026",
+      "title": "Highest temperature in Lucknow on December 5?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-seoul-on-december-5-2026",
+      "title": "Highest temperature in Seoul (Incheon) on December 5?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-dallas-on-december-3-2026",
+      "title": "Highest temperature in Dallas on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-paris-on-december-5-2026",
+      "title": "Highest temperature in Paris on December 5?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-tel-aviv-on-december-3-2026",
+      "title": "Highest temperature in Tel Aviv on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-shanghai-on-december-4-2026",
+      "title": "Highest temperature in Shanghai on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-busan-on-december-5-2026",
+      "title": "Highest temperature in Busan on December 5?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-moscow-on-december-3-2026",
+      "title": "Highest temperature in Moscow on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-amsterdam-on-december-4-2026",
+      "title": "Highest temperature in Amsterdam on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-madrid-on-december-4-2026",
+      "title": "Highest temperature in Madrid on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-nyc-on-december-4-2026",
+      "title": "Highest temperature in NYC on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-denver-on-december-3-2026",
+      "title": "Highest temperature in Denver on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-warsaw-on-december-5-2026",
+      "title": "Highest temperature in Warsaw on December 5?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-jeddah-on-december-3-2026",
+      "title": "Highest temperature in Jeddah on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-warsaw-on-december-3-2026",
+      "title": "Highest temperature in Warsaw on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-amsterdam-on-december-3-2026",
+      "title": "Highest temperature in Amsterdam on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "lowest-temperature-in-seoul-on-december-4-2026",
+      "title": "Lowest temperature in Seoul (Incheon) on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-los-angeles-on-december-4-2026",
+      "title": "Highest temperature in Los Angeles on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-moscow-on-december-4-2026",
+      "title": "Highest temperature in Moscow on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-austin-on-december-4-2026",
+      "title": "Highest temperature in Austin on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-chicago-on-december-4-2026",
+      "title": "Highest temperature in Chicago on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-wellington-on-december-5-2026",
+      "title": "Highest temperature in Wellington on December 5?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-chicago-on-december-3-2026",
+      "title": "Highest temperature in Chicago on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-guangzhou-on-december-4-2026",
+      "title": "Highest temperature in Guangzhou on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-ankara-on-december-4-2026",
+      "title": "Highest temperature in Ankara on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-munich-on-december-5-2026",
+      "title": "Highest temperature in Munich on December 5?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-austin-on-december-3-2026",
+      "title": "Highest temperature in Austin on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-beijing-on-december-4-2026",
+      "title": "Highest temperature in Beijing on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-chongqing-on-december-4-2026",
+      "title": "Highest temperature in Chongqing on December 4?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-shenzhen-on-december-5-2026",
+      "title": "Highest temperature in Shenzhen on December 5?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-ankara-on-december-3-2026",
+      "title": "Highest temperature in Ankara on December 3?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-tokyo-on-december-5-2026",
+      "title": "Highest temperature in Tokyo on December 5?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    },
+    {
+      "slug": "highest-temperature-in-buenos-aires-on-december-5-2026",
+      "title": "Highest temperature in Buenos Aires on December 5?",
+      "categories": [
+        "weather"
+      ],
+      "numeric_temperature_partition": true
+    }
+  ],
+  "frame_times_utc": [
+    "2026-12-03T20:08:50.764163+00:00",
+    "2026-12-03T20:09:02.859257+00:00",
+    "2026-12-03T20:09:14.544284+00:00",
+    "2026-12-03T20:09:26.767188+00:00",
+    "2026-12-03T20:09:38.637255+00:00"
+  ],
+  "summary": {
+    "5": {
+      "by_tag": {
+        "pop-culture": {
+          "priced": 80,
+          "insufficient_displayed_depth": 20
+        },
+        "science": {
+          "priced": 130
+        },
+        "weather": {
+          "insufficient_displayed_depth": 310,
+          "priced": 250
+        },
+        "all_unique": {
+          "priced": 450,
+          "insufficient_displayed_depth": 330
+        }
+      },
+      "priced_events": 70,
+      "best": {
+        "event": "time-person-of-the-year-2026-which-theme",
+        "side": "no",
+        "frame": 0,
+        "status": "priced",
+        "pnl": -0.03048
+      }
+    },
+    "10": {
+      "by_tag": {
+        "pop-culture": {
+          "priced": 80,
+          "insufficient_displayed_depth": 20
+        },
+        "science": {
+          "priced": 130
+        },
+        "weather": {
+          "insufficient_displayed_depth": 310,
+          "priced": 250
+        },
+        "all_unique": {
+          "priced": 450,
+          "insufficient_displayed_depth": 330
+        }
+      },
+      "priced_events": 70,
+      "best": {
+        "event": "time-person-of-the-year-2026-which-theme",
+        "side": "no",
+        "frame": 0,
+        "status": "priced",
+        "pnl": -0.06097
+      }
+    },
+    "25": {
+      "by_tag": {
+        "pop-culture": {
+          "priced": 80,
+          "insufficient_displayed_depth": 20
+        },
+        "science": {
+          "priced": 130
+        },
+        "weather": {
+          "insufficient_displayed_depth": 310,
+          "priced": 250
+        },
+        "all_unique": {
+          "priced": 450,
+          "insufficient_displayed_depth": 330
+        }
+      },
+      "priced_events": 70,
+      "best": {
+        "event": "time-person-of-the-year-2026-which-theme",
+        "side": "no",
+        "frame": 0,
+        "status": "priced",
+        "pnl": -0.15241
+      }
+    },
+    "50": {
+      "by_tag": {
+        "pop-culture": {
+          "priced": 80,
+          "insufficient_displayed_depth": 20
+        },
+        "science": {
+          "priced": 120,
+          "insufficient_displayed_depth": 10
+        },
+        "weather": {
+          "insufficient_displayed_depth": 310,
+          "priced": 250
+        },
+        "all_unique": {
+          "priced": 440,
+          "insufficient_displayed_depth": 340
+        }
+      },
+      "priced_events": 70,
+      "best": {
+        "event": "time-person-of-the-year-2026-which-theme",
+        "side": "no",
+        "frame": 0,
+        "status": "priced",
+        "pnl": -0.30484
+      }
+    },
+    "100": {
+      "by_tag": {
+        "pop-culture": {
+          "priced": 80,
+          "insufficient_displayed_depth": 20
+        },
+        "science": {
+          "priced": 108,
+          "insufficient_displayed_depth": 22
+        },
+        "weather": {
+          "insufficient_displayed_depth": 320,
+          "priced": 240
+        },
+        "all_unique": {
+          "priced": 418,
+          "insufficient_displayed_depth": 362
+        }
+      },
+      "priced_events": 68,
+      "best": {
+        "event": "of-views-of-next-mrbeast-video-on-week-1-20261125",
+        "side": "yes",
+        "frame": 0,
+        "status": "priced",
+        "pnl": -0.79866
+      }
+    }
+  },
+  "hits": [],
+  "discovery_limit_per_tag": 60,
+  "discovery_offset_per_tag": 0
+}

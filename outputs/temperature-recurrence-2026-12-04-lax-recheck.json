@@ -1,0 +1,40 @@
+{
+  "started": "2026-12-04T22:11:33.268071+00:00",
+  "observation_date_eastern": "2026-12-04",
+  "planned_minutes": 0.55,
+  "shares": 10,
+  "threshold_cents": [
+    25,
+    50,
+    75
+  ],
+  "snapshot_span_seconds": 0.5,
+  "reprice_after_seconds": 1,
+  "latest_reprice_seconds": 2,
+  "pause_between_polls_seconds": 7,
+  "rate_limit_backoff_seconds": 15,
+  "ended": "2026-12-04T22:12:06.321027+00:00",
+  "events": {
+    "temp-laxhigh-2026-12-04": [
+      "tc-temp-laxhigh-2026-12-04-lt62f",
+      "tc-temp-laxhigh-2026-12-04-gte62lt63f",
+      "tc-temp-laxhigh-2026-12-04-gte64lt65f",
+      "tc-temp-laxhigh-2026-12-04-gte66lt67f",
+      "tc-temp-laxhigh-2026-12-04-gte68lt69f",
+      "tc-temp-laxhigh-2026-12-04-gte70f"
+    ]
+  },
+  "results": {
+    "temp-laxhigh-2026-12-04": {
+      "polls": 4,
+      "full_polls": 3,
+      "priced_polls": 0,
+      "counts": {
+        "open_books": 18,
+        "deep_books": 6
+      },
+      "best": null,
+      "first_opportunity": {}
+    }
+  }
+}

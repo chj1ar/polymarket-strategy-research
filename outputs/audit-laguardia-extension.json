@@ -1,0 +1,168 @@
+{
+  "summary": {
+    "eligible": {
+      "n": 10,
+      "constant": {
+        "delta_log_loss": 0.06612488467074315,
+        "delta_brier": 0.019605261718444178
+      },
+      "disagreement": {
+        "delta_log_loss": 0.06844112917273797,
+        "delta_brier": 0.019861301027572775
+      }
+    },
+    "complete": {
+      "n": 4,
+      "constant": {
+        "delta_log_loss": 0.09040582029794694,
+        "delta_brier": 0.039592996839953085
+      },
+      "disagreement": {
+        "delta_log_loss": 0.0958242759911524,
+        "delta_brier": 0.04121511685403785
+      }
+    }
+  },
+  "rows": [
+    {
+      "day": "2026-08-11",
+      "eligible": true,
+      "complete": false,
+      "constant": {
+        "delta_log_loss": -0.21477231651884132,
+        "delta_brier": -0.11107412298226582
+      },
+      "disagreement": {
+        "delta_log_loss": -0.21345608160104956,
+        "delta_brier": -0.11128295123287457
+      }
+    },
+    {
+      "day": "2026-08-12",
+      "eligible": true,
+      "complete": false,
+      "constant": {
+        "delta_log_loss": 0.17317266675726273,
+        "delta_brier": 0.09102733793758616
+      },
+      "disagreement": {
+        "delta_log_loss": 0.17381097816380375,
+        "delta_brier": 0.09026140804038901
+      }
+    },
+    {
+      "day": "2026-08-13",
+      "eligible": true,
+      "complete": true,
+      "constant": {
+        "delta_log_loss": 0.081545221513039,
+        "delta_brier": 0.03618677468872705
+      },
+      "disagreement": {
+        "delta_log_loss": 0.08270289867002723,
+        "delta_brier": 0.03654235783808907
+      }
+    },
+    {
+      "day": "2026-08-14",
+      "eligible": true,
+      "complete": true,
+      "constant": {
+        "delta_log_loss": 0.12112490454943925,
+        "delta_brier": 0.06721465868371107
+      },
+      "disagreement": {
+        "delta_log_loss": 0.12865559554544792,
+        "delta_brier": 0.06962921972691621
+      }
+    },
+    {
+      "day": "2026-08-15",
+      "eligible": true,
+      "complete": false,
+      "constant": {
+        "delta_log_loss": 0.0642848931797021,
+        "delta_brier": 0.002083849172555774
+      },
+      "disagreement": {
+        "delta_log_loss": 0.07308296107729795,
+        "delta_brier": 0.0038060085778856
+      }
+    },
+    {
+      "day": "2026-08-16",
+      "eligible": true,
+      "complete": true,
+      "constant": {
+        "delta_log_loss": 0.12236348406044861,
+        "delta_brier": 0.039057784338578816
+      },
+      "disagreement": {
+        "delta_log_loss": 0.11950512816668724,
+        "delta_brier": 0.037686238451249354
+      }
+    },
+    {
+      "day": "2026-08-17",
+      "eligible": true,
+      "complete": false,
+      "constant": {
+        "delta_log_loss": 0.20940418989265486,
+        "delta_brier": 0.03086164273866987
+      },
+      "disagreement": {
+        "delta_log_loss": 0.21640696726585262,
+        "delta_brier": 0.033285506539717735
+      }
+    },
+    {
+      "day": "2026-08-18",
+      "eligible": false,
+      "complete": false
+    },
+    {
+      "day": "2026-08-19",
+      "eligible": false,
+      "complete": false
+    },
+    {
+      "day": "2026-08-20",
+      "eligible": true,
+      "complete": false,
+      "constant": {
+        "delta_log_loss": -0.019784363304849784,
+        "delta_brier": -0.01631000465117105
+      },
+      "disagreement": {
+        "delta_log_loss": -0.019035449753729505,
+        "delta_brier": -0.016428776340340234
+      }
+    },
+    {
+      "day": "2026-08-21",
+      "eligible": true,
+      "complete": true,
+      "constant": {
+        "delta_log_loss": 0.03658967106886091,
+        "delta_brier": 0.0159127696487954
+      },
+      "disagreement": {
+        "delta_log_loss": 0.052433481582447206,
+        "delta_brier": 0.021002651399896766
+      }
+    },
+    {
+      "day": "2026-08-22",
+      "eligible": true,
+      "complete": false,
+      "constant": {
+        "delta_log_loss": 0.0873204955097151,
+        "delta_brier": 0.04109192760925451
+      },
+      "disagreement": {
+        "delta_log_loss": 0.07030481261059485,
+        "delta_brier": 0.03411134727479881
+      }
+    }
+  ]
+}

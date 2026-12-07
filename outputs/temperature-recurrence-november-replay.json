@@ -1,0 +1,3347 @@
+{
+  "shares": 10,
+  "minimum_payout": 20,
+  "thresholds_cents": [
+    25,
+    50,
+    75
+  ],
+  "taker_fee_coefficient": 0.0695,
+  "rebate_assumed": 0,
+  "api_rebate_sensitivity": 0.7,
+  "results": {
+    "temp-laxhigh-2026-11-08": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-laxhigh-2026-11-08-lt81f": 2428,
+        "tc-temp-laxhigh-2026-11-08-gte81lt82f": 1640,
+        "tc-temp-laxhigh-2026-11-08-gte83lt84f": 7779,
+        "tc-temp-laxhigh-2026-11-08-gte85lt86f": 35789,
+        "tc-temp-laxhigh-2026-11-08-gte87lt88f": 34912,
+        "tc-temp-laxhigh-2026-11-08-gte89f": 18023
+      },
+      "evaluation_window_utc": [
+        "2026-11-08T00:00:14.518949091Z",
+        "2026-11-08T23:59:43.080343573Z"
+      ],
+      "counts": {
+        "overlap_updates": 100471,
+        "priceable_updates": 82536,
+        "fresh_priceable_updates": 79938,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-08T19:35:26.041691658Z",
+        "floor_margin": -0.8197,
+        "legs": [
+          {
+            "slug": "tc-temp-laxhigh-2026-11-08-gte87lt88f",
+            "limit": 0.33,
+            "entry_cost": 3.45
+          },
+          {
+            "slug": "tc-temp-laxhigh-2026-11-08-gte89f",
+            "limit": 0.79,
+            "entry_cost": 7.8397
+          },
+          {
+            "slug": "tc-temp-laxhigh-2026-11-08-gte85lt86f",
+            "limit": 0.95,
+            "entry_cost": 9.53
+          }
+        ],
+        "oldest_book_seconds": 14.858810041,
+        "after_one_second": {
+          "at": "2026-11-08T19:35:27.041691658Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": -0.8197,
+          "oldest_book_seconds": 6.622331201,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-08-gte87lt88f"
+              ],
+              "unwind_pnl": -0.6899,
+              "worst_hold_pnl": -3.45
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-08-gte89f"
+              ],
+              "unwind_pnl": -1.3397,
+              "worst_hold_pnl": -7.8397
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-08-gte85lt86f"
+              ],
+              "unwind_pnl": -0.17,
+              "worst_hold_pnl": -9.53
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-08-gte87lt88f",
+                "tc-temp-laxhigh-2026-11-08-gte89f"
+              ],
+              "unwind_pnl": -2.0296,
+              "worst_hold_pnl": -1.2897
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-08-gte87lt88f",
+                "tc-temp-laxhigh-2026-11-08-gte85lt86f"
+              ],
+              "unwind_pnl": -0.8599,
+              "worst_hold_pnl": -2.98
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-08-gte89f",
+                "tc-temp-laxhigh-2026-11-08-gte85lt86f"
+              ],
+              "unwind_pnl": -1.5097,
+              "worst_hold_pnl": -7.3697
+            }
+          ]
+        }
+      },
+      "best_before_fees": -0.5197,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    },
+    "temp-laxhigh-2026-11-09": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-laxhigh-2026-11-09-lt81f": 638,
+        "tc-temp-laxhigh-2026-11-09-gte81lt82f": 1315,
+        "tc-temp-laxhigh-2026-11-09-gte83lt84f": 6825,
+        "tc-temp-laxhigh-2026-11-09-gte85lt86f": 24082,
+        "tc-temp-laxhigh-2026-11-09-gte87lt88f": 6172,
+        "tc-temp-laxhigh-2026-11-09-gte89f": 812
+      },
+      "evaluation_window_utc": [
+        "2026-11-09T00:03:01.764356909Z",
+        "2026-11-09T23:44:26.172009938Z"
+      ],
+      "counts": {
+        "overlap_updates": 39749,
+        "priceable_updates": 39493,
+        "fresh_priceable_updates": 24414,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-09T19:29:04.464463406Z",
+        "floor_margin": -0.4699,
+        "legs": [
+          {
+            "slug": "tc-temp-laxhigh-2026-11-09-gte85lt86f",
+            "limit": 0.15,
+            "entry_cost": 1.59
+          },
+          {
+            "slug": "tc-temp-laxhigh-2026-11-09-gte87lt88f",
+            "limit": 0.89,
+            "entry_cost": 8.97
+          },
+          {
+            "slug": "tc-temp-laxhigh-2026-11-09-gte89f",
+            "limit": 0.99,
+            "entry_cost": 9.9099
+          }
+        ],
+        "oldest_book_seconds": 0.091184638,
+        "after_one_second": {
+          "at": "2026-11-09T19:29:05.464463406Z",
+          "limit_depth_available": [
+            true,
+            false,
+            true
+          ],
+          "repriced_margin": null,
+          "oldest_book_seconds": 0.338668259,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-09-gte85lt86f"
+              ],
+              "unwind_pnl": -0.37,
+              "worst_hold_pnl": -1.59
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-09-gte87lt88f"
+              ],
+              "unwind_pnl": -0.56,
+              "worst_hold_pnl": -8.97
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-09-gte89f"
+              ],
+              "unwind_pnl": -0.4399,
+              "worst_hold_pnl": -9.9099
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-09-gte85lt86f",
+                "tc-temp-laxhigh-2026-11-09-gte87lt88f"
+              ],
+              "unwind_pnl": -0.93,
+              "worst_hold_pnl": -0.56
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-09-gte85lt86f",
+                "tc-temp-laxhigh-2026-11-09-gte89f"
+              ],
+              "unwind_pnl": -0.8099,
+              "worst_hold_pnl": -1.4999
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-09-gte87lt88f",
+                "tc-temp-laxhigh-2026-11-09-gte89f"
+              ],
+              "unwind_pnl": -0.9999,
+              "worst_hold_pnl": -8.8799
+            }
+          ]
+        }
+      },
+      "best_before_fees": -0.2999,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    },
+    "temp-laxhigh-2026-11-10": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-laxhigh-2026-11-10-lt80f": 1709,
+        "tc-temp-laxhigh-2026-11-10-gte80lt81f": 2803,
+        "tc-temp-laxhigh-2026-11-10-gte82lt83f": 28261,
+        "tc-temp-laxhigh-2026-11-10-gte84lt85f": 46515,
+        "tc-temp-laxhigh-2026-11-10-gte86lt87f": 37578,
+        "tc-temp-laxhigh-2026-11-10-gte88f": 5425
+      },
+      "evaluation_window_utc": [
+        "2026-11-10T00:01:41.145956095Z",
+        "2026-11-10T23:58:22.084458191Z"
+      ],
+      "counts": {
+        "overlap_updates": 119339,
+        "priceable_updates": 114399,
+        "fresh_priceable_updates": 114044,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-10T19:02:24.288882217Z",
+        "floor_margin": -0.21,
+        "legs": [
+          {
+            "slug": "tc-temp-laxhigh-2026-11-10-gte84lt85f",
+            "limit": 0.51,
+            "entry_cost": 5.27
+          },
+          {
+            "slug": "tc-temp-laxhigh-2026-11-10-gte82lt83f",
+            "limit": 0.58,
+            "entry_cost": 5.97
+          },
+          {
+            "slug": "tc-temp-laxhigh-2026-11-10-gte86lt87f",
+            "limit": 0.89,
+            "entry_cost": 8.97
+          }
+        ],
+        "oldest_book_seconds": 0.055785955,
+        "after_one_second": {
+          "at": "2026-11-10T19:02:25.288882217Z",
+          "limit_depth_available": [
+            true,
+            false,
+            true
+          ],
+          "repriced_margin": -0.57,
+          "oldest_book_seconds": 0.094259182,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-10-gte84lt85f"
+              ],
+              "unwind_pnl": -0.9299,
+              "worst_hold_pnl": -5.27
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-10-gte82lt83f"
+              ],
+              "unwind_pnl": -0.44,
+              "worst_hold_pnl": -5.97
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-10-gte86lt87f"
+              ],
+              "unwind_pnl": -0.24,
+              "worst_hold_pnl": -8.97
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-10-gte84lt85f",
+                "tc-temp-laxhigh-2026-11-10-gte82lt83f"
+              ],
+              "unwind_pnl": -1.3699,
+              "worst_hold_pnl": -1.24
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-10-gte84lt85f",
+                "tc-temp-laxhigh-2026-11-10-gte86lt87f"
+              ],
+              "unwind_pnl": -1.1699,
+              "worst_hold_pnl": -4.24
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-10-gte82lt83f",
+                "tc-temp-laxhigh-2026-11-10-gte86lt87f"
+              ],
+              "unwind_pnl": -0.68,
+              "worst_hold_pnl": -4.94
+            }
+          ]
+        }
+      },
+      "best_before_fees": 0.2,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    },
+    "temp-laxhigh-2026-11-11": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-laxhigh-2026-11-11-lt82f": 15393,
+        "tc-temp-laxhigh-2026-11-11-gte82lt83f": 5779,
+        "tc-temp-laxhigh-2026-11-11-gte84lt85f": 8117,
+        "tc-temp-laxhigh-2026-11-11-gte86lt87f": 3354,
+        "tc-temp-laxhigh-2026-11-11-gte88lt89f": 1721,
+        "tc-temp-laxhigh-2026-11-11-gte90f": 1438
+      },
+      "evaluation_window_utc": [
+        "2026-11-11T00:03:01.969186587Z",
+        "2026-11-11T23:48:13.609478061Z"
+      ],
+      "counts": {
+        "overlap_updates": 34566,
+        "priceable_updates": 33785,
+        "fresh_priceable_updates": 19459,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-11T17:15:38.803476747Z",
+        "floor_margin": -1.7493,
+        "legs": [
+          {
+            "slug": "tc-temp-laxhigh-2026-11-11-gte82lt83f",
+            "limit": 0.4,
+            "entry_cost": 4.17
+          },
+          {
+            "slug": "tc-temp-laxhigh-2026-11-11-lt82f",
+            "limit": 0.83,
+            "entry_cost": 8.3999
+          },
+          {
+            "slug": "tc-temp-laxhigh-2026-11-11-gte84lt85f",
+            "limit": 0.92,
+            "entry_cost": 9.1794
+          }
+        ],
+        "oldest_book_seconds": 26.557670436,
+        "after_one_second": {
+          "at": "2026-11-11T17:15:39.803476747Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": -1.7493,
+          "oldest_book_seconds": 0.640397023,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-11-gte82lt83f"
+              ],
+              "unwind_pnl": -1.9698,
+              "worst_hold_pnl": -4.17
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-11-lt82f"
+              ],
+              "unwind_pnl": -1.5496,
+              "worst_hold_pnl": -8.3999
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-11-gte84lt85f"
+              ],
+              "unwind_pnl": -2.8975,
+              "worst_hold_pnl": -9.1794
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-11-gte82lt83f",
+                "tc-temp-laxhigh-2026-11-11-lt82f"
+              ],
+              "unwind_pnl": -3.5194,
+              "worst_hold_pnl": -2.5699
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-11-gte82lt83f",
+                "tc-temp-laxhigh-2026-11-11-gte84lt85f"
+              ],
+              "unwind_pnl": -4.8673,
+              "worst_hold_pnl": -3.3494
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-11-lt82f",
+                "tc-temp-laxhigh-2026-11-11-gte84lt85f"
+              ],
+              "unwind_pnl": -4.4471,
+              "worst_hold_pnl": -7.5793
+            }
+          ]
+        }
+      },
+      "best_before_fees": -1.4193,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    },
+    "temp-laxhigh-2026-11-12": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-laxhigh-2026-11-12-lt80f": 1285,
+        "tc-temp-laxhigh-2026-11-12-gte80lt81f": 1134,
+        "tc-temp-laxhigh-2026-11-12-gte82lt83f": 934,
+        "tc-temp-laxhigh-2026-11-12-gte84lt85f": 708,
+        "tc-temp-laxhigh-2026-11-12-gte86lt87f": 470,
+        "tc-temp-laxhigh-2026-11-12-gte88f": 888
+      },
+      "evaluation_window_utc": [
+        "2026-11-12T00:00:06.241951721Z",
+        "2026-11-12T23:54:44.093784741Z"
+      ],
+      "counts": {
+        "overlap_updates": 4835,
+        "priceable_updates": 2764,
+        "fresh_priceable_updates": 1592,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-12T15:52:40.991755735Z",
+        "floor_margin": -0.3797,
+        "legs": [
+          {
+            "slug": "tc-temp-laxhigh-2026-11-12-lt80f",
+            "limit": 0.08,
+            "entry_cost": 0.7599
+          },
+          {
+            "slug": "tc-temp-laxhigh-2026-11-12-gte80lt81f",
+            "limit": 0.97,
+            "entry_cost": 9.7199
+          },
+          {
+            "slug": "tc-temp-laxhigh-2026-11-12-gte82lt83f",
+            "limit": 0.99,
+            "entry_cost": 9.8999
+          }
+        ],
+        "oldest_book_seconds": 2.309221654,
+        "after_one_second": {
+          "at": "2026-11-12T15:52:41.991755735Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": -0.3797,
+          "oldest_book_seconds": 3.309221654,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-12-lt80f"
+              ],
+              "unwind_pnl": -0.6697,
+              "worst_hold_pnl": -0.7599
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-12-gte80lt81f"
+              ],
+              "unwind_pnl": -0.678,
+              "worst_hold_pnl": -9.7199
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-12-gte82lt83f"
+              ],
+              "unwind_pnl": -0.6198,
+              "worst_hold_pnl": -9.8999
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-12-lt80f",
+                "tc-temp-laxhigh-2026-11-12-gte80lt81f"
+              ],
+              "unwind_pnl": -1.3477,
+              "worst_hold_pnl": -0.4798
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-12-lt80f",
+                "tc-temp-laxhigh-2026-11-12-gte82lt83f"
+              ],
+              "unwind_pnl": -1.2895,
+              "worst_hold_pnl": -0.6598
+            },
+            {
+              "filled_legs": [
+                "tc-temp-laxhigh-2026-11-12-gte80lt81f",
+                "tc-temp-laxhigh-2026-11-12-gte82lt83f"
+              ],
+              "unwind_pnl": -1.2978,
+              "worst_hold_pnl": -9.6198
+            }
+          ]
+        }
+      },
+      "best_before_fees": -0.2997,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    },
+    "temp-mdwhigh-2026-11-08": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-mdwhigh-2026-11-08-lt57f": 10947,
+        "tc-temp-mdwhigh-2026-11-08-gte57lt58f": 13210,
+        "tc-temp-mdwhigh-2026-11-08-gte59lt60f": 97387,
+        "tc-temp-mdwhigh-2026-11-08-gte61lt62f": 50673,
+        "tc-temp-mdwhigh-2026-11-08-gte63lt64f": 14921,
+        "tc-temp-mdwhigh-2026-11-08-gte65f": 12000
+      },
+      "evaluation_window_utc": [
+        "2026-11-08T00:00:00.683947623Z",
+        "2026-11-08T23:59:43.580636354Z"
+      ],
+      "counts": {
+        "overlap_updates": 198752,
+        "priceable_updates": 197812,
+        "fresh_priceable_updates": 195220,
+        "positive_after_fee_updates": 35
+      },
+      "best": {
+        "at": "2026-11-08T19:44:34.022845147Z",
+        "floor_margin": 0.04,
+        "legs": [
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-08-gte61lt62f",
+            "limit": 0.23,
+            "entry_cost": 2.42
+          },
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-08-gte59lt60f",
+            "limit": 0.76,
+            "entry_cost": 7.73
+          },
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-08-gte63lt64f",
+            "limit": 0.98,
+            "entry_cost": 9.81
+          }
+        ],
+        "oldest_book_seconds": 0.10457981,
+        "after_one_second": {
+          "at": "2026-11-08T19:44:35.022845147Z",
+          "limit_depth_available": [
+            false,
+            true,
+            true
+          ],
+          "repriced_margin": -1.0992,
+          "oldest_book_seconds": 0.200680778,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-08-gte61lt62f"
+              ],
+              "unwind_pnl": -0.34,
+              "worst_hold_pnl": -2.42
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-08-gte59lt60f"
+              ],
+              "unwind_pnl": -0.36,
+              "worst_hold_pnl": -7.73
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-08-gte63lt64f"
+              ],
+              "unwind_pnl": -0.13,
+              "worst_hold_pnl": -9.81
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-08-gte61lt62f",
+                "tc-temp-mdwhigh-2026-11-08-gte59lt60f"
+              ],
+              "unwind_pnl": -0.7,
+              "worst_hold_pnl": -0.15
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-08-gte61lt62f",
+                "tc-temp-mdwhigh-2026-11-08-gte63lt64f"
+              ],
+              "unwind_pnl": -0.47,
+              "worst_hold_pnl": -2.23
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-08-gte59lt60f",
+                "tc-temp-mdwhigh-2026-11-08-gte63lt64f"
+              ],
+              "unwind_pnl": -0.49,
+              "worst_hold_pnl": -7.54
+            }
+          ]
+        }
+      },
+      "best_before_fees": 0.3,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": {
+        "at": "2026-11-08T19:44:34.022845147Z",
+        "floor_margin": 0.222,
+        "legs": [
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-08-gte61lt62f",
+            "limit": 0.23,
+            "entry_cost": 2.336
+          },
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-08-gte59lt60f",
+            "limit": 0.76,
+            "entry_cost": 7.639
+          },
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-08-gte63lt64f",
+            "limit": 0.98,
+            "entry_cost": 9.803
+          }
+        ],
+        "oldest_book_seconds": 0.10457981,
+        "after_one_second": {
+          "at": "2026-11-08T19:44:35.022845147Z",
+          "limit_depth_available": [
+            false,
+            true,
+            true
+          ],
+          "repriced_margin": -0.8892,
+          "oldest_book_seconds": 0.200680778,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-08-gte61lt62f"
+              ],
+              "unwind_pnl": -0.172,
+              "worst_hold_pnl": -2.336
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-08-gte59lt60f"
+              ],
+              "unwind_pnl": -0.178,
+              "worst_hold_pnl": -7.639
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-08-gte63lt64f"
+              ],
+              "unwind_pnl": -0.109,
+              "worst_hold_pnl": -9.803
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-08-gte61lt62f",
+                "tc-temp-mdwhigh-2026-11-08-gte59lt60f"
+              ],
+              "unwind_pnl": -0.35,
+              "worst_hold_pnl": 0.025
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-08-gte61lt62f",
+                "tc-temp-mdwhigh-2026-11-08-gte63lt64f"
+              ],
+              "unwind_pnl": -0.281,
+              "worst_hold_pnl": -2.139
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-08-gte59lt60f",
+                "tc-temp-mdwhigh-2026-11-08-gte63lt64f"
+              ],
+              "unwind_pnl": -0.287,
+              "worst_hold_pnl": -7.442
+            }
+          ]
+        }
+      }
+    },
+    "temp-mdwhigh-2026-11-09": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-mdwhigh-2026-11-09-lt58f": 12000,
+        "tc-temp-mdwhigh-2026-11-09-gte58lt59f": 22041,
+        "tc-temp-mdwhigh-2026-11-09-gte60lt61f": 16220,
+        "tc-temp-mdwhigh-2026-11-09-gte62lt63f": 8772,
+        "tc-temp-mdwhigh-2026-11-09-gte64lt65f": 9591,
+        "tc-temp-mdwhigh-2026-11-09-gte66f": 1186
+      },
+      "evaluation_window_utc": [
+        "2026-11-09T00:02:39.712988670Z",
+        "2026-11-09T23:58:51.655382556Z"
+      ],
+      "counts": {
+        "overlap_updates": 69719,
+        "priceable_updates": 67945,
+        "fresh_priceable_updates": 43681,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-09T11:42:46.109778193Z",
+        "floor_margin": -0.01,
+        "legs": [
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-09-gte60lt61f",
+            "limit": 0.42,
+            "entry_cost": 4.37
+          },
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-09-gte62lt63f",
+            "limit": 0.7,
+            "entry_cost": 7.15
+          },
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-09-gte58lt59f",
+            "limit": 0.84,
+            "entry_cost": 8.49
+          }
+        ],
+        "oldest_book_seconds": 41.150764409,
+        "after_one_second": {
+          "at": "2026-11-09T11:42:47.109778193Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": -0.01,
+          "oldest_book_seconds": 0.902211179,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-09-gte60lt61f"
+              ],
+              "unwind_pnl": -0.44,
+              "worst_hold_pnl": -4.37
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-09-gte62lt63f"
+              ],
+              "unwind_pnl": -0.4,
+              "worst_hold_pnl": -7.15
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-09-gte58lt59f"
+              ],
+              "unwind_pnl": -0.29,
+              "worst_hold_pnl": -8.49
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-09-gte60lt61f",
+                "tc-temp-mdwhigh-2026-11-09-gte62lt63f"
+              ],
+              "unwind_pnl": -0.84,
+              "worst_hold_pnl": -1.52
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-09-gte60lt61f",
+                "tc-temp-mdwhigh-2026-11-09-gte58lt59f"
+              ],
+              "unwind_pnl": -0.73,
+              "worst_hold_pnl": -2.86
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-09-gte62lt63f",
+                "tc-temp-mdwhigh-2026-11-09-gte58lt59f"
+              ],
+              "unwind_pnl": -0.69,
+              "worst_hold_pnl": -5.64
+            }
+          ]
+        }
+      },
+      "best_before_fees": 0.4,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {
+        "25": {
+          "at": "2026-11-09T11:42:46.109778193Z",
+          "floor_margin": 0.277,
+          "legs": [
+            {
+              "slug": "tc-temp-mdwhigh-2026-11-09-gte60lt61f",
+              "limit": 0.42,
+              "entry_cost": 4.251
+            },
+            {
+              "slug": "tc-temp-mdwhigh-2026-11-09-gte62lt63f",
+              "limit": 0.7,
+              "entry_cost": 7.045
+            },
+            {
+              "slug": "tc-temp-mdwhigh-2026-11-09-gte58lt59f",
+              "limit": 0.84,
+              "entry_cost": 8.427
+            }
+          ],
+          "oldest_book_seconds": 41.150764409,
+          "after_one_second": {
+            "at": "2026-11-09T11:42:47.109778193Z",
+            "limit_depth_available": [
+              true,
+              true,
+              true
+            ],
+            "repriced_margin": 0.277,
+            "oldest_book_seconds": 0.902211179,
+            "incomplete_fill_scenarios": [
+              {
+                "filled_legs": [
+                  "tc-temp-mdwhigh-2026-11-09-gte60lt61f"
+                ],
+                "unwind_pnl": -0.202,
+                "worst_hold_pnl": -4.251
+              },
+              {
+                "filled_legs": [
+                  "tc-temp-mdwhigh-2026-11-09-gte62lt63f"
+                ],
+                "unwind_pnl": -0.19,
+                "worst_hold_pnl": -7.045
+              },
+              {
+                "filled_legs": [
+                  "tc-temp-mdwhigh-2026-11-09-gte58lt59f"
+                ],
+                "unwind_pnl": -0.157,
+                "worst_hold_pnl": -8.427
+              },
+              {
+                "filled_legs": [
+                  "tc-temp-mdwhigh-2026-11-09-gte60lt61f",
+                  "tc-temp-mdwhigh-2026-11-09-gte62lt63f"
+                ],
+                "unwind_pnl": -0.392,
+                "worst_hold_pnl": -1.296
+              },
+              {
+                "filled_legs": [
+                  "tc-temp-mdwhigh-2026-11-09-gte60lt61f",
+                  "tc-temp-mdwhigh-2026-11-09-gte58lt59f"
+                ],
+                "unwind_pnl": -0.359,
+                "worst_hold_pnl": -2.678
+              },
+              {
+                "filled_legs": [
+                  "tc-temp-mdwhigh-2026-11-09-gte62lt63f",
+                  "tc-temp-mdwhigh-2026-11-09-gte58lt59f"
+                ],
+                "unwind_pnl": -0.347,
+                "worst_hold_pnl": -5.472
+              }
+            ]
+          }
+        }
+      },
+      "api_rebate_best_given_gross_margin_at_least_25c": {
+        "at": "2026-11-09T11:42:46.109778193Z",
+        "floor_margin": 0.277,
+        "legs": [
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-09-gte60lt61f",
+            "limit": 0.42,
+            "entry_cost": 4.251
+          },
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-09-gte62lt63f",
+            "limit": 0.7,
+            "entry_cost": 7.045
+          },
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-09-gte58lt59f",
+            "limit": 0.84,
+            "entry_cost": 8.427
+          }
+        ],
+        "oldest_book_seconds": 41.150764409,
+        "after_one_second": {
+          "at": "2026-11-09T11:42:47.109778193Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": 0.277,
+          "oldest_book_seconds": 0.902211179,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-09-gte60lt61f"
+              ],
+              "unwind_pnl": -0.202,
+              "worst_hold_pnl": -4.251
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-09-gte62lt63f"
+              ],
+              "unwind_pnl": -0.19,
+              "worst_hold_pnl": -7.045
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-09-gte58lt59f"
+              ],
+              "unwind_pnl": -0.157,
+              "worst_hold_pnl": -8.427
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-09-gte60lt61f",
+                "tc-temp-mdwhigh-2026-11-09-gte62lt63f"
+              ],
+              "unwind_pnl": -0.392,
+              "worst_hold_pnl": -1.296
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-09-gte60lt61f",
+                "tc-temp-mdwhigh-2026-11-09-gte58lt59f"
+              ],
+              "unwind_pnl": -0.359,
+              "worst_hold_pnl": -2.678
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-09-gte62lt63f",
+                "tc-temp-mdwhigh-2026-11-09-gte58lt59f"
+              ],
+              "unwind_pnl": -0.347,
+              "worst_hold_pnl": -5.472
+            }
+          ]
+        }
+      }
+    },
+    "temp-mdwhigh-2026-11-10": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-mdwhigh-2026-11-10-lt59f": 3467,
+        "tc-temp-mdwhigh-2026-11-10-gte59lt60f": 2469,
+        "tc-temp-mdwhigh-2026-11-10-gte61lt62f": 6688,
+        "tc-temp-mdwhigh-2026-11-10-gte63lt64f": 16617,
+        "tc-temp-mdwhigh-2026-11-10-gte65lt66f": 6972,
+        "tc-temp-mdwhigh-2026-11-10-gte67f": 6472
+      },
+      "evaluation_window_utc": [
+        "2026-11-10T00:00:22.398915443Z",
+        "2026-11-10T23:54:04.953441248Z"
+      ],
+      "counts": {
+        "overlap_updates": 42437,
+        "priceable_updates": 38955,
+        "fresh_priceable_updates": 32437,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-10T17:59:02.023605921Z",
+        "floor_margin": -0.46,
+        "legs": [
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-10-gte65lt66f",
+            "limit": 0.41,
+            "entry_cost": 4.27
+          },
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-10-gte63lt64f",
+            "limit": 0.65,
+            "entry_cost": 6.66
+          },
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-10-gte61lt62f",
+            "limit": 0.95,
+            "entry_cost": 9.53
+          }
+        ],
+        "oldest_book_seconds": 91.59242803,
+        "after_one_second": {
+          "at": "2026-11-10T17:59:03.023605921Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": -0.46,
+          "oldest_book_seconds": 92.59242803,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-10-gte65lt66f"
+              ],
+              "unwind_pnl": -1.6994,
+              "worst_hold_pnl": -4.27
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-10-gte63lt64f"
+              ],
+              "unwind_pnl": -0.93,
+              "worst_hold_pnl": -6.66
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-10-gte61lt62f"
+              ],
+              "unwind_pnl": -0.17,
+              "worst_hold_pnl": -9.53
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-10-gte65lt66f",
+                "tc-temp-mdwhigh-2026-11-10-gte63lt64f"
+              ],
+              "unwind_pnl": -2.6294,
+              "worst_hold_pnl": -0.93
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-10-gte65lt66f",
+                "tc-temp-mdwhigh-2026-11-10-gte61lt62f"
+              ],
+              "unwind_pnl": -1.8694,
+              "worst_hold_pnl": -3.8
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-10-gte63lt64f",
+                "tc-temp-mdwhigh-2026-11-10-gte61lt62f"
+              ],
+              "unwind_pnl": -1.1,
+              "worst_hold_pnl": -6.19
+            }
+          ]
+        }
+      },
+      "best_before_fees": -0.1,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    },
+    "temp-mdwhigh-2026-11-11": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-mdwhigh-2026-11-11-lt53f": 12213,
+        "tc-temp-mdwhigh-2026-11-11-gte53lt54f": 26857,
+        "tc-temp-mdwhigh-2026-11-11-gte55lt56f": 38786,
+        "tc-temp-mdwhigh-2026-11-11-gte57lt58f": 33479,
+        "tc-temp-mdwhigh-2026-11-11-gte59lt60f": 16349,
+        "tc-temp-mdwhigh-2026-11-11-gte61f": 4088
+      },
+      "evaluation_window_utc": [
+        "2026-11-11T00:00:11.650619957Z",
+        "2026-11-11T23:56:19.219305749Z"
+      ],
+      "counts": {
+        "overlap_updates": 123824,
+        "priceable_updates": 116040,
+        "fresh_priceable_updates": 115844,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-11T16:05:53.808439065Z",
+        "floor_margin": -0.3198,
+        "legs": [
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-11-gte55lt56f",
+            "limit": 0.49,
+            "entry_cost": 4.9898
+          },
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-11-gte53lt54f",
+            "limit": 0.6,
+            "entry_cost": 6.17
+          },
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-11-gte57lt58f",
+            "limit": 0.91,
+            "entry_cost": 9.16
+          }
+        ],
+        "oldest_book_seconds": 0.068865138,
+        "after_one_second": {
+          "at": "2026-11-11T16:05:54.808439065Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": -0.3198,
+          "oldest_book_seconds": 0.194954588,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-11-gte55lt56f"
+              ],
+              "unwind_pnl": -0.5598,
+              "worst_hold_pnl": -4.9898
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-11-gte53lt54f"
+              ],
+              "unwind_pnl": -0.84,
+              "worst_hold_pnl": -6.17
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-11-gte57lt58f"
+              ],
+              "unwind_pnl": -0.22,
+              "worst_hold_pnl": -9.16
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-11-gte55lt56f",
+                "tc-temp-mdwhigh-2026-11-11-gte53lt54f"
+              ],
+              "unwind_pnl": -1.3998,
+              "worst_hold_pnl": -1.1598
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-11-gte55lt56f",
+                "tc-temp-mdwhigh-2026-11-11-gte57lt58f"
+              ],
+              "unwind_pnl": -0.7798,
+              "worst_hold_pnl": -4.1498
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-11-gte53lt54f",
+                "tc-temp-mdwhigh-2026-11-11-gte57lt58f"
+              ],
+              "unwind_pnl": -1.06,
+              "worst_hold_pnl": -5.33
+            }
+          ]
+        }
+      },
+      "best_before_fees": 0.0802,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    },
+    "temp-mdwhigh-2026-11-12": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-mdwhigh-2026-11-12-lt43f": 303,
+        "tc-temp-mdwhigh-2026-11-12-gte43lt44f": 325,
+        "tc-temp-mdwhigh-2026-11-12-gte45lt46f": 1126,
+        "tc-temp-mdwhigh-2026-11-12-gte47lt48f": 1997,
+        "tc-temp-mdwhigh-2026-11-12-gte49lt50f": 650,
+        "tc-temp-mdwhigh-2026-11-12-gte51f": 9168
+      },
+      "evaluation_window_utc": [
+        "2026-11-12T00:00:55.954205267Z",
+        "2026-11-12T23:57:36.884742582Z"
+      ],
+      "counts": {
+        "overlap_updates": 13451,
+        "priceable_updates": 2406,
+        "fresh_priceable_updates": 927,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-12T15:17:45.784461177Z",
+        "floor_margin": -0.4599,
+        "legs": [
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-12-gte47lt48f",
+            "limit": 0.06,
+            "entry_cost": 0.64
+          },
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-12-gte49lt50f",
+            "limit": 0.99,
+            "entry_cost": 9.9099
+          },
+          {
+            "slug": "tc-temp-mdwhigh-2026-11-12-gte51f",
+            "limit": 0.99,
+            "entry_cost": 9.91
+          }
+        ],
+        "oldest_book_seconds": 1306.47560371,
+        "after_one_second": {
+          "at": "2026-11-12T15:17:46.784461177Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": -0.4599,
+          "oldest_book_seconds": 1.0,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-12-gte47lt48f"
+              ],
+              "unwind_pnl": -0.5499,
+              "worst_hold_pnl": -0.64
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-12-gte49lt50f"
+              ],
+              "unwind_pnl": -0.6599,
+              "worst_hold_pnl": -9.9099
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-12-gte51f"
+              ],
+              "unwind_pnl": -0.12,
+              "worst_hold_pnl": -9.91
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-12-gte47lt48f",
+                "tc-temp-mdwhigh-2026-11-12-gte49lt50f"
+              ],
+              "unwind_pnl": -1.2098,
+              "worst_hold_pnl": -0.5499
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-12-gte47lt48f",
+                "tc-temp-mdwhigh-2026-11-12-gte51f"
+              ],
+              "unwind_pnl": -0.6699,
+              "worst_hold_pnl": -0.55
+            },
+            {
+              "filled_legs": [
+                "tc-temp-mdwhigh-2026-11-12-gte49lt50f",
+                "tc-temp-mdwhigh-2026-11-12-gte51f"
+              ],
+              "unwind_pnl": -0.7799,
+              "worst_hold_pnl": -9.8199
+            }
+          ]
+        }
+      },
+      "best_before_fees": -0.3999,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    },
+    "temp-miahigh-2026-11-08": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-miahigh-2026-11-08-lt80f": 554,
+        "tc-temp-miahigh-2026-11-08-gte80lt81f": 380,
+        "tc-temp-miahigh-2026-11-08-gte82lt83f": 14403,
+        "tc-temp-miahigh-2026-11-08-gte84lt85f": 9311,
+        "tc-temp-miahigh-2026-11-08-gte86lt87f": 9249,
+        "tc-temp-miahigh-2026-11-08-gte88f": 17091
+      },
+      "evaluation_window_utc": [
+        "2026-11-08T00:01:02.083843772Z",
+        "2026-11-08T23:53:32.484703498Z"
+      ],
+      "counts": {
+        "overlap_updates": 50798,
+        "priceable_updates": 50648,
+        "fresh_priceable_updates": 40445,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-08T01:09:41.489891428Z",
+        "floor_margin": -0.32,
+        "legs": [
+          {
+            "slug": "tc-temp-miahigh-2026-11-08-gte86lt87f",
+            "limit": 0.48,
+            "entry_cost": 4.43
+          },
+          {
+            "slug": "tc-temp-miahigh-2026-11-08-gte84lt85f",
+            "limit": 0.6,
+            "entry_cost": 6.17
+          },
+          {
+            "slug": "tc-temp-miahigh-2026-11-08-gte88f",
+            "limit": 0.97,
+            "entry_cost": 9.72
+          }
+        ],
+        "oldest_book_seconds": 356.273305523,
+        "after_one_second": {
+          "at": "2026-11-08T01:09:42.489891428Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": -0.38,
+          "oldest_book_seconds": 0.900618358,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-08-gte86lt87f"
+              ],
+              "unwind_pnl": -0.59,
+              "worst_hold_pnl": -4.43
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-08-gte84lt85f"
+              ],
+              "unwind_pnl": -1.94,
+              "worst_hold_pnl": -6.17
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-08-gte88f"
+              ],
+              "unwind_pnl": -1.62,
+              "worst_hold_pnl": -9.72
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-08-gte86lt87f",
+                "tc-temp-miahigh-2026-11-08-gte84lt85f"
+              ],
+              "unwind_pnl": -2.53,
+              "worst_hold_pnl": -0.6
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-08-gte86lt87f",
+                "tc-temp-miahigh-2026-11-08-gte88f"
+              ],
+              "unwind_pnl": -2.21,
+              "worst_hold_pnl": -4.15
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-08-gte84lt85f",
+                "tc-temp-miahigh-2026-11-08-gte88f"
+              ],
+              "unwind_pnl": -3.56,
+              "worst_hold_pnl": -5.89
+            }
+          ]
+        }
+      },
+      "best_before_fees": 0.04,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    },
+    "temp-miahigh-2026-11-09": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-miahigh-2026-11-09-lt79f": 4124,
+        "tc-temp-miahigh-2026-11-09-gte79lt80f": 3669,
+        "tc-temp-miahigh-2026-11-09-gte81lt82f": 6036,
+        "tc-temp-miahigh-2026-11-09-gte83lt84f": 21529,
+        "tc-temp-miahigh-2026-11-09-gte85lt86f": 23834,
+        "tc-temp-miahigh-2026-11-09-gte87f": 10534
+      },
+      "evaluation_window_utc": [
+        "2026-11-09T00:02:44.394540582Z",
+        "2026-11-09T23:58:36.746354801Z"
+      ],
+      "counts": {
+        "overlap_updates": 69550,
+        "priceable_updates": 65574,
+        "fresh_priceable_updates": 63856,
+        "positive_after_fee_updates": 96
+      },
+      "best": {
+        "at": "2026-11-09T15:35:44.608755933Z",
+        "floor_margin": 0.01,
+        "legs": [
+          {
+            "slug": "tc-temp-miahigh-2026-11-09-gte85lt86f",
+            "limit": 0.14,
+            "entry_cost": 1.48
+          },
+          {
+            "slug": "tc-temp-miahigh-2026-11-09-gte83lt84f",
+            "limit": 0.91,
+            "entry_cost": 9.16
+          },
+          {
+            "slug": "tc-temp-miahigh-2026-11-09-gte87f",
+            "limit": 0.93,
+            "entry_cost": 9.35
+          }
+        ],
+        "oldest_book_seconds": 0.246116285,
+        "after_one_second": {
+          "at": "2026-11-09T15:35:45.608755933Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": 0.01,
+          "oldest_book_seconds": 0.340409232,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-09-gte85lt86f"
+              ],
+              "unwind_pnl": -0.35,
+              "worst_hold_pnl": -1.48
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-09-gte83lt84f"
+              ],
+              "unwind_pnl": -0.22,
+              "worst_hold_pnl": -9.16
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-09-gte87f"
+              ],
+              "unwind_pnl": -0.2,
+              "worst_hold_pnl": -9.35
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-09-gte85lt86f",
+                "tc-temp-miahigh-2026-11-09-gte83lt84f"
+              ],
+              "unwind_pnl": -0.57,
+              "worst_hold_pnl": -0.64
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-09-gte85lt86f",
+                "tc-temp-miahigh-2026-11-09-gte87f"
+              ],
+              "unwind_pnl": -0.55,
+              "worst_hold_pnl": -0.83
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-09-gte83lt84f",
+                "tc-temp-miahigh-2026-11-09-gte87f"
+              ],
+              "unwind_pnl": -0.42,
+              "worst_hold_pnl": -8.51
+            }
+          ]
+        }
+      },
+      "best_before_fees": 0.2571,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": {
+        "at": "2026-11-09T11:17:15.129612076Z",
+        "floor_margin": 0.1461,
+        "legs": [
+          {
+            "slug": "tc-temp-miahigh-2026-11-09-gte85lt86f",
+            "limit": 0.38,
+            "entry_cost": 3.7909
+          },
+          {
+            "slug": "tc-temp-miahigh-2026-11-09-gte83lt84f",
+            "limit": 0.72,
+            "entry_cost": 7.242
+          },
+          {
+            "slug": "tc-temp-miahigh-2026-11-09-gte87f",
+            "limit": 0.88,
+            "entry_cost": 8.821
+          }
+        ],
+        "oldest_book_seconds": 67.797089562,
+        "after_one_second": {
+          "at": "2026-11-09T11:17:16.129612076Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": 0.1162,
+          "oldest_book_seconds": 68.797089562,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-09-gte85lt86f"
+              ],
+              "unwind_pnl": -0.5339,
+              "worst_hold_pnl": -3.7909
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-09-gte83lt84f"
+              ],
+              "unwind_pnl": -0.184,
+              "worst_hold_pnl": -7.242
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-09-gte87f"
+              ],
+              "unwind_pnl": -0.6999,
+              "worst_hold_pnl": -8.821
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-09-gte85lt86f",
+                "tc-temp-miahigh-2026-11-09-gte83lt84f"
+              ],
+              "unwind_pnl": -0.7179,
+              "worst_hold_pnl": -1.0329
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-09-gte85lt86f",
+                "tc-temp-miahigh-2026-11-09-gte87f"
+              ],
+              "unwind_pnl": -1.2338,
+              "worst_hold_pnl": -2.6119
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-09-gte83lt84f",
+                "tc-temp-miahigh-2026-11-09-gte87f"
+              ],
+              "unwind_pnl": -0.8839,
+              "worst_hold_pnl": -6.063
+            }
+          ]
+        }
+      }
+    },
+    "temp-miahigh-2026-11-10": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-miahigh-2026-11-10-lt79f": 3868,
+        "tc-temp-miahigh-2026-11-10-gte79lt80f": 6628,
+        "tc-temp-miahigh-2026-11-10-gte81lt82f": 7128,
+        "tc-temp-miahigh-2026-11-10-gte83lt84f": 23555,
+        "tc-temp-miahigh-2026-11-10-gte85lt86f": 18456,
+        "tc-temp-miahigh-2026-11-10-gte87f": 44682
+      },
+      "evaluation_window_utc": [
+        "2026-11-10T00:02:19.884148669Z",
+        "2026-11-10T23:38:56.464028939Z"
+      ],
+      "counts": {
+        "overlap_updates": 103668,
+        "priceable_updates": 98833,
+        "fresh_priceable_updates": 88198,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-10T08:41:22.288734358Z",
+        "floor_margin": 0.0,
+        "legs": [
+          {
+            "slug": "tc-temp-miahigh-2026-11-10-gte85lt86f",
+            "limit": 0.4,
+            "entry_cost": 4.17
+          },
+          {
+            "slug": "tc-temp-miahigh-2026-11-10-gte83lt84f",
+            "limit": 0.71,
+            "entry_cost": 7.24
+          },
+          {
+            "slug": "tc-temp-miahigh-2026-11-10-gte87f",
+            "limit": 0.85,
+            "entry_cost": 8.59
+          }
+        ],
+        "oldest_book_seconds": 247.796990555,
+        "after_one_second": {
+          "at": "2026-11-10T08:41:23.288734358Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": 0.0,
+          "oldest_book_seconds": 0.319821259,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-10-gte85lt86f"
+              ],
+              "unwind_pnl": -1.22,
+              "worst_hold_pnl": -4.17
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-10-gte83lt84f"
+              ],
+              "unwind_pnl": -0.49,
+              "worst_hold_pnl": -7.24
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-10-gte87f"
+              ],
+              "unwind_pnl": -0.28,
+              "worst_hold_pnl": -8.59
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-10-gte85lt86f",
+                "tc-temp-miahigh-2026-11-10-gte83lt84f"
+              ],
+              "unwind_pnl": -1.71,
+              "worst_hold_pnl": -1.41
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-10-gte85lt86f",
+                "tc-temp-miahigh-2026-11-10-gte87f"
+              ],
+              "unwind_pnl": -1.5,
+              "worst_hold_pnl": -2.76
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-10-gte83lt84f",
+                "tc-temp-miahigh-2026-11-10-gte87f"
+              ],
+              "unwind_pnl": -0.77,
+              "worst_hold_pnl": -5.83
+            }
+          ]
+        }
+      },
+      "best_before_fees": 0.4,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {
+        "25": {
+          "at": "2026-11-10T08:41:22.288734358Z",
+          "floor_margin": 0.28,
+          "legs": [
+            {
+              "slug": "tc-temp-miahigh-2026-11-10-gte85lt86f",
+              "limit": 0.4,
+              "entry_cost": 4.051
+            },
+            {
+              "slug": "tc-temp-miahigh-2026-11-10-gte83lt84f",
+              "limit": 0.71,
+              "entry_cost": 7.142
+            },
+            {
+              "slug": "tc-temp-miahigh-2026-11-10-gte87f",
+              "limit": 0.85,
+              "entry_cost": 8.527
+            }
+          ],
+          "oldest_book_seconds": 247.796990555,
+          "after_one_second": {
+            "at": "2026-11-10T08:41:23.288734358Z",
+            "limit_depth_available": [
+              true,
+              true,
+              true
+            ],
+            "repriced_margin": 0.28,
+            "oldest_book_seconds": 0.319821259,
+            "incomplete_fill_scenarios": [
+              {
+                "filled_legs": [
+                  "tc-temp-miahigh-2026-11-10-gte85lt86f"
+                ],
+                "unwind_pnl": -0.996,
+                "worst_hold_pnl": -4.051
+              },
+              {
+                "filled_legs": [
+                  "tc-temp-miahigh-2026-11-10-gte83lt84f"
+                ],
+                "unwind_pnl": -0.287,
+                "worst_hold_pnl": -7.142
+              },
+              {
+                "filled_legs": [
+                  "tc-temp-miahigh-2026-11-10-gte87f"
+                ],
+                "unwind_pnl": -0.154,
+                "worst_hold_pnl": -8.527
+              },
+              {
+                "filled_legs": [
+                  "tc-temp-miahigh-2026-11-10-gte85lt86f",
+                  "tc-temp-miahigh-2026-11-10-gte83lt84f"
+                ],
+                "unwind_pnl": -1.283,
+                "worst_hold_pnl": -1.193
+              },
+              {
+                "filled_legs": [
+                  "tc-temp-miahigh-2026-11-10-gte85lt86f",
+                  "tc-temp-miahigh-2026-11-10-gte87f"
+                ],
+                "unwind_pnl": -1.15,
+                "worst_hold_pnl": -2.578
+              },
+              {
+                "filled_legs": [
+                  "tc-temp-miahigh-2026-11-10-gte83lt84f",
+                  "tc-temp-miahigh-2026-11-10-gte87f"
+                ],
+                "unwind_pnl": -0.441,
+                "worst_hold_pnl": -5.669
+              }
+            ]
+          }
+        }
+      },
+      "api_rebate_best_given_gross_margin_at_least_25c": {
+        "at": "2026-11-10T08:41:22.288734358Z",
+        "floor_margin": 0.28,
+        "legs": [
+          {
+            "slug": "tc-temp-miahigh-2026-11-10-gte85lt86f",
+            "limit": 0.4,
+            "entry_cost": 4.051
+          },
+          {
+            "slug": "tc-temp-miahigh-2026-11-10-gte83lt84f",
+            "limit": 0.71,
+            "entry_cost": 7.142
+          },
+          {
+            "slug": "tc-temp-miahigh-2026-11-10-gte87f",
+            "limit": 0.85,
+            "entry_cost": 8.527
+          }
+        ],
+        "oldest_book_seconds": 247.796990555,
+        "after_one_second": {
+          "at": "2026-11-10T08:41:23.288734358Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": 0.28,
+          "oldest_book_seconds": 0.319821259,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-10-gte85lt86f"
+              ],
+              "unwind_pnl": -0.996,
+              "worst_hold_pnl": -4.051
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-10-gte83lt84f"
+              ],
+              "unwind_pnl": -0.287,
+              "worst_hold_pnl": -7.142
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-10-gte87f"
+              ],
+              "unwind_pnl": -0.154,
+              "worst_hold_pnl": -8.527
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-10-gte85lt86f",
+                "tc-temp-miahigh-2026-11-10-gte83lt84f"
+              ],
+              "unwind_pnl": -1.283,
+              "worst_hold_pnl": -1.193
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-10-gte85lt86f",
+                "tc-temp-miahigh-2026-11-10-gte87f"
+              ],
+              "unwind_pnl": -1.15,
+              "worst_hold_pnl": -2.578
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-10-gte83lt84f",
+                "tc-temp-miahigh-2026-11-10-gte87f"
+              ],
+              "unwind_pnl": -0.441,
+              "worst_hold_pnl": -5.669
+            }
+          ]
+        }
+      }
+    },
+    "temp-miahigh-2026-11-11": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-miahigh-2026-11-11-lt80f": 828,
+        "tc-temp-miahigh-2026-11-11-gte80lt81f": 640,
+        "tc-temp-miahigh-2026-11-11-gte82lt83f": 2419,
+        "tc-temp-miahigh-2026-11-11-gte84lt85f": 4509,
+        "tc-temp-miahigh-2026-11-11-gte86lt87f": 2838,
+        "tc-temp-miahigh-2026-11-11-gte88f": 1620
+      },
+      "evaluation_window_utc": [
+        "2026-11-11T00:05:28.182253318Z",
+        "2026-11-11T23:46:12.782644009Z"
+      ],
+      "counts": {
+        "overlap_updates": 11925,
+        "priceable_updates": 9723,
+        "fresh_priceable_updates": 4687,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-11T07:13:09.677273133Z",
+        "floor_margin": -0.59,
+        "legs": [
+          {
+            "slug": "tc-temp-miahigh-2026-11-11-gte86lt87f",
+            "limit": 0.47,
+            "entry_cost": 4.87
+          },
+          {
+            "slug": "tc-temp-miahigh-2026-11-11-gte84lt85f",
+            "limit": 0.65,
+            "entry_cost": 6.66
+          },
+          {
+            "slug": "tc-temp-miahigh-2026-11-11-gte82lt83f",
+            "limit": 0.9,
+            "entry_cost": 9.06
+          }
+        ],
+        "oldest_book_seconds": 0.005733606,
+        "after_one_second": {
+          "at": "2026-11-11T07:13:10.677273133Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": -0.59,
+          "oldest_book_seconds": 0.798749366,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-11-gte86lt87f"
+              ],
+              "unwind_pnl": -0.8798,
+              "worst_hold_pnl": -4.87
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-11-gte84lt85f"
+              ],
+              "unwind_pnl": -0.62,
+              "worst_hold_pnl": -6.66
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-11-gte82lt83f"
+              ],
+              "unwind_pnl": -0.23,
+              "worst_hold_pnl": -9.06
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-11-gte86lt87f",
+                "tc-temp-miahigh-2026-11-11-gte84lt85f"
+              ],
+              "unwind_pnl": -1.4998,
+              "worst_hold_pnl": -1.53
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-11-gte86lt87f",
+                "tc-temp-miahigh-2026-11-11-gte82lt83f"
+              ],
+              "unwind_pnl": -1.1098,
+              "worst_hold_pnl": -3.93
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-11-gte84lt85f",
+                "tc-temp-miahigh-2026-11-11-gte82lt83f"
+              ],
+              "unwind_pnl": -0.85,
+              "worst_hold_pnl": -5.72
+            }
+          ]
+        }
+      },
+      "best_before_fees": -0.2,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    },
+    "temp-miahigh-2026-11-12": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-miahigh-2026-11-12-lt79f": 983,
+        "tc-temp-miahigh-2026-11-12-gte79lt80f": 2661,
+        "tc-temp-miahigh-2026-11-12-gte81lt82f": 4440,
+        "tc-temp-miahigh-2026-11-12-gte83lt84f": 20619,
+        "tc-temp-miahigh-2026-11-12-gte85lt86f": 23941,
+        "tc-temp-miahigh-2026-11-12-gte87f": 8206
+      },
+      "evaluation_window_utc": [
+        "2026-11-12T00:00:16.260202653Z",
+        "2026-11-12T23:59:15.451556372Z"
+      ],
+      "counts": {
+        "overlap_updates": 55369,
+        "priceable_updates": 46798,
+        "fresh_priceable_updates": 42176,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-12T16:33:10.777989005Z",
+        "floor_margin": -0.6198,
+        "legs": [
+          {
+            "slug": "tc-temp-miahigh-2026-11-12-gte85lt86f",
+            "limit": 0.34,
+            "entry_cost": 3.56
+          },
+          {
+            "slug": "tc-temp-miahigh-2026-11-12-gte87f",
+            "limit": 0.72,
+            "entry_cost": 7.34
+          },
+          {
+            "slug": "tc-temp-miahigh-2026-11-12-gte83lt84f",
+            "limit": 0.97,
+            "entry_cost": 9.7198
+          }
+        ],
+        "oldest_book_seconds": 24.595414417,
+        "after_one_second": {
+          "at": "2026-11-12T16:33:11.777989005Z",
+          "limit_depth_available": [
+            true,
+            false,
+            true
+          ],
+          "repriced_margin": -0.6397,
+          "oldest_book_seconds": 0.59829101,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-12-gte85lt86f"
+              ],
+              "unwind_pnl": -0.5997,
+              "worst_hold_pnl": -3.56
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-12-gte87f"
+              ],
+              "unwind_pnl": -1.0107,
+              "worst_hold_pnl": -7.34
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-12-gte83lt84f"
+              ],
+              "unwind_pnl": -0.3597,
+              "worst_hold_pnl": -9.7198
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-12-gte85lt86f",
+                "tc-temp-miahigh-2026-11-12-gte87f"
+              ],
+              "unwind_pnl": -1.6104,
+              "worst_hold_pnl": -0.9
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-12-gte85lt86f",
+                "tc-temp-miahigh-2026-11-12-gte83lt84f"
+              ],
+              "unwind_pnl": -0.9594,
+              "worst_hold_pnl": -3.2798
+            },
+            {
+              "filled_legs": [
+                "tc-temp-miahigh-2026-11-12-gte87f",
+                "tc-temp-miahigh-2026-11-12-gte83lt84f"
+              ],
+              "unwind_pnl": -1.3704,
+              "worst_hold_pnl": -7.0598
+            }
+          ]
+        }
+      },
+      "best_before_fees": -0.2998,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    },
+    "temp-nychigh-2026-11-08": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-nychigh-2026-11-08-lt58f": 3184,
+        "tc-temp-nychigh-2026-11-08-gte58lt59f": 2674,
+        "tc-temp-nychigh-2026-11-08-gte60lt61f": 2427,
+        "tc-temp-nychigh-2026-11-08-gte62lt63f": 5229,
+        "tc-temp-nychigh-2026-11-08-gte64lt65f": 3319,
+        "tc-temp-nychigh-2026-11-08-gte66f": 654
+      },
+      "evaluation_window_utc": [
+        "2026-11-08T00:01:26.269216404Z",
+        "2026-11-08T23:58:51.703406716Z"
+      ],
+      "counts": {
+        "overlap_updates": 17431,
+        "priceable_updates": 17248,
+        "fresh_priceable_updates": 8434,
+        "positive_after_fee_updates": 40
+      },
+      "best": {
+        "at": "2026-11-08T19:27:50.924460453Z",
+        "floor_margin": 0.0558,
+        "legs": [
+          {
+            "slug": "tc-temp-nychigh-2026-11-08-gte60lt61f",
+            "limit": 0.23,
+            "entry_cost": 2.4143
+          },
+          {
+            "slug": "tc-temp-nychigh-2026-11-08-gte58lt59f",
+            "limit": 0.76,
+            "entry_cost": 7.7199
+          },
+          {
+            "slug": "tc-temp-nychigh-2026-11-08-gte62lt63f",
+            "limit": 0.98,
+            "entry_cost": 9.81
+          }
+        ],
+        "oldest_book_seconds": 11.842585347,
+        "after_one_second": {
+          "at": "2026-11-08T19:27:51.924460453Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": 0.0558,
+          "oldest_book_seconds": 0.897881334,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-08-gte60lt61f"
+              ],
+              "unwind_pnl": -0.4343,
+              "worst_hold_pnl": -2.4143
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-08-gte58lt59f"
+              ],
+              "unwind_pnl": -0.5599,
+              "worst_hold_pnl": -7.7199
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-08-gte62lt63f"
+              ],
+              "unwind_pnl": -0.24,
+              "worst_hold_pnl": -9.81
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-08-gte60lt61f",
+                "tc-temp-nychigh-2026-11-08-gte58lt59f"
+              ],
+              "unwind_pnl": -0.9942,
+              "worst_hold_pnl": -0.1342
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-08-gte60lt61f",
+                "tc-temp-nychigh-2026-11-08-gte62lt63f"
+              ],
+              "unwind_pnl": -0.6743,
+              "worst_hold_pnl": -2.2243
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-08-gte58lt59f",
+                "tc-temp-nychigh-2026-11-08-gte62lt63f"
+              ],
+              "unwind_pnl": -0.7999,
+              "worst_hold_pnl": -7.5299
+            }
+          ]
+        }
+      },
+      "best_before_fees": 0.3158,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": {
+        "at": "2026-11-08T19:27:50.924460453Z",
+        "floor_margin": 0.2378,
+        "legs": [
+          {
+            "slug": "tc-temp-nychigh-2026-11-08-gte60lt61f",
+            "limit": 0.23,
+            "entry_cost": 2.3303
+          },
+          {
+            "slug": "tc-temp-nychigh-2026-11-08-gte58lt59f",
+            "limit": 0.76,
+            "entry_cost": 7.6289
+          },
+          {
+            "slug": "tc-temp-nychigh-2026-11-08-gte62lt63f",
+            "limit": 0.98,
+            "entry_cost": 9.803
+          }
+        ],
+        "oldest_book_seconds": 11.842585347,
+        "after_one_second": {
+          "at": "2026-11-08T19:27:51.924460453Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": 0.2378,
+          "oldest_book_seconds": 0.897881334,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-08-gte60lt61f"
+              ],
+              "unwind_pnl": -0.2663,
+              "worst_hold_pnl": -2.3303
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-08-gte58lt59f"
+              ],
+              "unwind_pnl": -0.3709,
+              "worst_hold_pnl": -7.6289
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-08-gte62lt63f"
+              ],
+              "unwind_pnl": -0.212,
+              "worst_hold_pnl": -9.803
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-08-gte60lt61f",
+                "tc-temp-nychigh-2026-11-08-gte58lt59f"
+              ],
+              "unwind_pnl": -0.6372,
+              "worst_hold_pnl": 0.0408
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-08-gte60lt61f",
+                "tc-temp-nychigh-2026-11-08-gte62lt63f"
+              ],
+              "unwind_pnl": -0.4783,
+              "worst_hold_pnl": -2.1333
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-08-gte58lt59f",
+                "tc-temp-nychigh-2026-11-08-gte62lt63f"
+              ],
+              "unwind_pnl": -0.5829,
+              "worst_hold_pnl": -7.4319
+            }
+          ]
+        }
+      }
+    },
+    "temp-nychigh-2026-11-09": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-nychigh-2026-11-09-lt56f": 2452,
+        "tc-temp-nychigh-2026-11-09-gte56lt57f": 3550,
+        "tc-temp-nychigh-2026-11-09-gte58lt59f": 10351,
+        "tc-temp-nychigh-2026-11-09-gte60lt61f": 5329,
+        "tc-temp-nychigh-2026-11-09-gte62lt63f": 22610,
+        "tc-temp-nychigh-2026-11-09-gte64f": 2461
+      },
+      "evaluation_window_utc": [
+        "2026-11-09T00:00:55.909510535Z",
+        "2026-11-09T23:59:49.085683282Z"
+      ],
+      "counts": {
+        "overlap_updates": 46711,
+        "priceable_updates": 23418,
+        "fresh_priceable_updates": 9428,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-09T13:01:19.271475047Z",
+        "floor_margin": -0.8396,
+        "legs": [
+          {
+            "slug": "tc-temp-nychigh-2026-11-09-gte56lt57f",
+            "limit": 0.52,
+            "entry_cost": 5.3599
+          },
+          {
+            "slug": "tc-temp-nychigh-2026-11-09-gte58lt59f",
+            "limit": 0.55,
+            "entry_cost": 5.6698
+          },
+          {
+            "slug": "tc-temp-nychigh-2026-11-09-gte60lt61f",
+            "limit": 0.98,
+            "entry_cost": 9.8099
+          }
+        ],
+        "oldest_book_seconds": 2.321535055,
+        "after_one_second": {
+          "at": "2026-11-09T13:01:20.271475047Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": -0.8396,
+          "oldest_book_seconds": 3.321535055,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-09-gte56lt57f"
+              ],
+              "unwind_pnl": -1.4299,
+              "worst_hold_pnl": -5.3599
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-09-gte58lt59f"
+              ],
+              "unwind_pnl": -1.1398,
+              "worst_hold_pnl": -5.6698
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-09-gte60lt61f"
+              ],
+              "unwind_pnl": -2.494,
+              "worst_hold_pnl": -9.8099
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-09-gte56lt57f",
+                "tc-temp-nychigh-2026-11-09-gte58lt59f"
+              ],
+              "unwind_pnl": -2.5697,
+              "worst_hold_pnl": -1.0297
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-09-gte56lt57f",
+                "tc-temp-nychigh-2026-11-09-gte60lt61f"
+              ],
+              "unwind_pnl": -3.9239,
+              "worst_hold_pnl": -5.1698
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-09-gte58lt59f",
+                "tc-temp-nychigh-2026-11-09-gte60lt61f"
+              ],
+              "unwind_pnl": -3.6338,
+              "worst_hold_pnl": -5.4797
+            }
+          ]
+        }
+      },
+      "best_before_fees": -0.4896,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    },
+    "temp-nychigh-2026-11-10": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-nychigh-2026-11-10-lt58f": 2880,
+        "tc-temp-nychigh-2026-11-10-gte58lt59f": 5561,
+        "tc-temp-nychigh-2026-11-10-gte60lt61f": 7203,
+        "tc-temp-nychigh-2026-11-10-gte62lt63f": 8792,
+        "tc-temp-nychigh-2026-11-10-gte64lt65f": 15453,
+        "tc-temp-nychigh-2026-11-10-gte66f": 2245
+      },
+      "evaluation_window_utc": [
+        "2026-11-10T00:00:12.309004706Z",
+        "2026-11-10T23:49:59.181508959Z"
+      ],
+      "counts": {
+        "overlap_updates": 42078,
+        "priceable_updates": 39397,
+        "fresh_priceable_updates": 33302,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-10T05:22:38.958312577Z",
+        "floor_margin": -1.8507,
+        "legs": [
+          {
+            "slug": "tc-temp-nychigh-2026-11-10-gte60lt61f",
+            "limit": 0.55,
+            "entry_cost": 5.67
+          },
+          {
+            "slug": "tc-temp-nychigh-2026-11-10-lt58f",
+            "limit": 0.8,
+            "entry_cost": 7.87
+          },
+          {
+            "slug": "tc-temp-nychigh-2026-11-10-gte62lt63f",
+            "limit": 0.86,
+            "entry_cost": 8.3107
+          }
+        ],
+        "oldest_book_seconds": 0.561410051,
+        "after_one_second": {
+          "at": "2026-11-10T05:22:39.958312577Z",
+          "limit_depth_available": [
+            true,
+            false,
+            true
+          ],
+          "repriced_margin": -2.8006,
+          "oldest_book_seconds": 0.356684304,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-10-gte60lt61f"
+              ],
+              "unwind_pnl": -3.4,
+              "worst_hold_pnl": -5.67
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-10-lt58f"
+              ],
+              "unwind_pnl": -1.63,
+              "worst_hold_pnl": -7.87
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-10-gte62lt63f"
+              ],
+              "unwind_pnl": -3.7807,
+              "worst_hold_pnl": -8.3107
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-10-gte60lt61f",
+                "tc-temp-nychigh-2026-11-10-lt58f"
+              ],
+              "unwind_pnl": -5.03,
+              "worst_hold_pnl": -3.54
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-10-gte60lt61f",
+                "tc-temp-nychigh-2026-11-10-gte62lt63f"
+              ],
+              "unwind_pnl": -7.1807,
+              "worst_hold_pnl": -3.9807
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-10-lt58f",
+                "tc-temp-nychigh-2026-11-10-gte62lt63f"
+              ],
+              "unwind_pnl": -5.4107,
+              "worst_hold_pnl": -6.1807
+            }
+          ]
+        }
+      },
+      "best_before_fees": -1.4607,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    },
+    "temp-nychigh-2026-11-11": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-nychigh-2026-11-11-lt59f": 1699,
+        "tc-temp-nychigh-2026-11-11-gte59lt60f": 10609,
+        "tc-temp-nychigh-2026-11-11-gte61lt62f": 41508,
+        "tc-temp-nychigh-2026-11-11-gte63lt64f": 40008,
+        "tc-temp-nychigh-2026-11-11-gte65lt66f": 12111,
+        "tc-temp-nychigh-2026-11-11-gte67f": 4580
+      },
+      "evaluation_window_utc": [
+        "2026-11-11T00:00:06.124710893Z",
+        "2026-11-11T23:55:50.688923149Z"
+      ],
+      "counts": {
+        "overlap_updates": 103474,
+        "priceable_updates": 89951,
+        "fresh_priceable_updates": 89120,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-11T18:53:43.974124900Z",
+        "floor_margin": -0.05,
+        "legs": [
+          {
+            "slug": "tc-temp-nychigh-2026-11-11-gte63lt64f",
+            "limit": 0.22,
+            "entry_cost": 2.32
+          },
+          {
+            "slug": "tc-temp-nychigh-2026-11-11-gte61lt62f",
+            "limit": 0.77,
+            "entry_cost": 7.82
+          },
+          {
+            "slug": "tc-temp-nychigh-2026-11-11-gte65lt66f",
+            "limit": 0.99,
+            "entry_cost": 9.91
+          }
+        ],
+        "oldest_book_seconds": 0.060648806,
+        "after_one_second": {
+          "at": "2026-11-11T18:53:44.974124900Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": -0.05,
+          "oldest_book_seconds": 0.257601809,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-11-gte63lt64f"
+              ],
+              "unwind_pnl": -0.34,
+              "worst_hold_pnl": -2.32
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-11-gte61lt62f"
+              ],
+              "unwind_pnl": -0.35,
+              "worst_hold_pnl": -7.82
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-11-gte65lt66f"
+              ],
+              "unwind_pnl": -0.2299,
+              "worst_hold_pnl": -9.91
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-11-gte63lt64f",
+                "tc-temp-nychigh-2026-11-11-gte61lt62f"
+              ],
+              "unwind_pnl": -0.69,
+              "worst_hold_pnl": -0.14
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-11-gte63lt64f",
+                "tc-temp-nychigh-2026-11-11-gte65lt66f"
+              ],
+              "unwind_pnl": -0.5699,
+              "worst_hold_pnl": -2.23
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-11-gte61lt62f",
+                "tc-temp-nychigh-2026-11-11-gte65lt66f"
+              ],
+              "unwind_pnl": -0.5799,
+              "worst_hold_pnl": -7.73
+            }
+          ]
+        }
+      },
+      "best_before_fees": 0.2,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    },
+    "temp-nychigh-2026-11-12": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-nychigh-2026-11-12-lt56f": 3376,
+        "tc-temp-nychigh-2026-11-12-gte56lt57f": 2919,
+        "tc-temp-nychigh-2026-11-12-gte58lt59f": 2661,
+        "tc-temp-nychigh-2026-11-12-gte60lt61f": 2761,
+        "tc-temp-nychigh-2026-11-12-gte62lt63f": 1186,
+        "tc-temp-nychigh-2026-11-12-gte64f": 1333
+      },
+      "evaluation_window_utc": [
+        "2026-11-12T00:00:46.006136604Z",
+        "2026-11-12T23:47:05.621436092Z"
+      ],
+      "counts": {
+        "overlap_updates": 12670,
+        "priceable_updates": 11633,
+        "fresh_priceable_updates": 7326,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-12T16:33:59.874244173Z",
+        "floor_margin": -0.5799,
+        "legs": [
+          {
+            "slug": "tc-temp-nychigh-2026-11-12-gte60lt61f",
+            "limit": 0.1,
+            "entry_cost": 1.05
+          },
+          {
+            "slug": "tc-temp-nychigh-2026-11-12-gte64f",
+            "limit": 0.96,
+            "entry_cost": 9.63
+          },
+          {
+            "slug": "tc-temp-nychigh-2026-11-12-gte62lt63f",
+            "limit": 0.99,
+            "entry_cost": 9.8999
+          }
+        ],
+        "oldest_book_seconds": 663.882487834,
+        "after_one_second": {
+          "at": "2026-11-12T16:34:00.874244173Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": -0.5799,
+          "oldest_book_seconds": 664.882487834,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-12-gte60lt61f"
+              ],
+              "unwind_pnl": -0.77,
+              "worst_hold_pnl": -1.05
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-12-gte64f"
+              ],
+              "unwind_pnl": -0.5389,
+              "worst_hold_pnl": -9.63
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-12-gte62lt63f"
+              ],
+              "unwind_pnl": -0.7399,
+              "worst_hold_pnl": -9.8999
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-12-gte60lt61f",
+                "tc-temp-nychigh-2026-11-12-gte64f"
+              ],
+              "unwind_pnl": -1.3089,
+              "worst_hold_pnl": -0.68
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-12-gte60lt61f",
+                "tc-temp-nychigh-2026-11-12-gte62lt63f"
+              ],
+              "unwind_pnl": -1.5099,
+              "worst_hold_pnl": -0.9499
+            },
+            {
+              "filled_legs": [
+                "tc-temp-nychigh-2026-11-12-gte64f",
+                "tc-temp-nychigh-2026-11-12-gte62lt63f"
+              ],
+              "unwind_pnl": -1.2788,
+              "worst_hold_pnl": -9.5299
+            }
+          ]
+        }
+      },
+      "best_before_fees": -0.4799,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    },
+    "temp-sfohigh-2026-11-08": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-sfohigh-2026-11-08-lt66f": 488,
+        "tc-temp-sfohigh-2026-11-08-gte66lt67f": 2609,
+        "tc-temp-sfohigh-2026-11-08-gte68lt69f": 3163,
+        "tc-temp-sfohigh-2026-11-08-gte70lt71f": 4036,
+        "tc-temp-sfohigh-2026-11-08-gte72lt73f": 2799,
+        "tc-temp-sfohigh-2026-11-08-gte74f": 1048
+      },
+      "evaluation_window_utc": [
+        "2026-11-08T00:00:39.012350300Z",
+        "2026-11-08T23:59:42.125883704Z"
+      ],
+      "counts": {
+        "overlap_updates": 14113,
+        "priceable_updates": 14113,
+        "fresh_priceable_updates": 9172,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-08T11:27:42.406953192Z",
+        "floor_margin": -4.4799,
+        "legs": [
+          {
+            "slug": "tc-temp-sfohigh-2026-11-08-gte68lt69f",
+            "limit": 0.7,
+            "entry_cost": 7.15
+          },
+          {
+            "slug": "tc-temp-sfohigh-2026-11-08-gte70lt71f",
+            "limit": 0.74,
+            "entry_cost": 7.53
+          },
+          {
+            "slug": "tc-temp-sfohigh-2026-11-08-gte72lt73f",
+            "limit": 0.98,
+            "entry_cost": 9.7999
+          }
+        ],
+        "oldest_book_seconds": 48.000330418,
+        "after_one_second": {
+          "at": "2026-11-08T11:27:43.406953192Z",
+          "limit_depth_available": [
+            true,
+            true,
+            true
+          ],
+          "repriced_margin": -4.4799,
+          "oldest_book_seconds": 49.000330418,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-08-gte68lt69f"
+              ],
+              "unwind_pnl": -2.9687,
+              "worst_hold_pnl": -7.15
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-08-gte70lt71f"
+              ],
+              "unwind_pnl": -3.4778,
+              "worst_hold_pnl": -7.53
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-08-gte72lt73f"
+              ],
+              "unwind_pnl": -2.5299,
+              "worst_hold_pnl": -9.7999
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-08-gte68lt69f",
+                "tc-temp-sfohigh-2026-11-08-gte70lt71f"
+              ],
+              "unwind_pnl": -6.4465,
+              "worst_hold_pnl": -4.68
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-08-gte68lt69f",
+                "tc-temp-sfohigh-2026-11-08-gte72lt73f"
+              ],
+              "unwind_pnl": -5.4986,
+              "worst_hold_pnl": -6.9499
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-08-gte70lt71f",
+                "tc-temp-sfohigh-2026-11-08-gte72lt73f"
+              ],
+              "unwind_pnl": -6.0077,
+              "worst_hold_pnl": -7.3299
+            }
+          ]
+        }
+      },
+      "best_before_fees": -4.1899,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    },
+    "temp-sfohigh-2026-11-09": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-sfohigh-2026-11-09-lt66f": 11699,
+        "tc-temp-sfohigh-2026-11-09-gte66lt67f": 6912,
+        "tc-temp-sfohigh-2026-11-09-gte68lt69f": 36861,
+        "tc-temp-sfohigh-2026-11-09-gte70lt71f": 66849,
+        "tc-temp-sfohigh-2026-11-09-gte72lt73f": 47480,
+        "tc-temp-sfohigh-2026-11-09-gte74f": 5847
+      },
+      "evaluation_window_utc": [
+        "2026-11-09T00:01:29.167885098Z",
+        "2026-11-09T23:59:28.220957249Z"
+      ],
+      "counts": {
+        "overlap_updates": 175422,
+        "priceable_updates": 143959,
+        "fresh_priceable_updates": 142328,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-09T22:35:04.082731486Z",
+        "floor_margin": -0.35,
+        "legs": [
+          {
+            "slug": "tc-temp-sfohigh-2026-11-09-gte72lt73f",
+            "limit": 0.42,
+            "entry_cost": 4.37
+          },
+          {
+            "slug": "tc-temp-sfohigh-2026-11-09-gte70lt71f",
+            "limit": 0.59,
+            "entry_cost": 6.07
+          },
+          {
+            "slug": "tc-temp-sfohigh-2026-11-09-gte74f",
+            "limit": 0.99,
+            "entry_cost": 9.91
+          }
+        ],
+        "oldest_book_seconds": 5.480586459,
+        "after_one_second": {
+          "at": "2026-11-09T22:35:05.082731486Z",
+          "limit_depth_available": [
+            true,
+            false,
+            true
+          ],
+          "repriced_margin": -1.2889,
+          "oldest_book_seconds": 6.480586459,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-09-gte72lt73f"
+              ],
+              "unwind_pnl": -0.5399,
+              "worst_hold_pnl": -4.37
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-09-gte70lt71f"
+              ],
+              "unwind_pnl": -0.54,
+              "worst_hold_pnl": -6.07
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-09-gte74f"
+              ],
+              "unwind_pnl": -0.1398,
+              "worst_hold_pnl": -9.91
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-09-gte72lt73f",
+                "tc-temp-sfohigh-2026-11-09-gte70lt71f"
+              ],
+              "unwind_pnl": -1.0799,
+              "worst_hold_pnl": -0.44
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-09-gte72lt73f",
+                "tc-temp-sfohigh-2026-11-09-gte74f"
+              ],
+              "unwind_pnl": -0.6797,
+              "worst_hold_pnl": -4.28
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-09-gte70lt71f",
+                "tc-temp-sfohigh-2026-11-09-gte74f"
+              ],
+              "unwind_pnl": -0.6798,
+              "worst_hold_pnl": -5.98
+            }
+          ]
+        }
+      },
+      "best_before_fees": 0.0,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    },
+    "temp-sfohigh-2026-11-10": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-sfohigh-2026-11-10-lt69f": 12766,
+        "tc-temp-sfohigh-2026-11-10-gte69lt70f": 23126,
+        "tc-temp-sfohigh-2026-11-10-gte71lt72f": 44713,
+        "tc-temp-sfohigh-2026-11-10-gte73lt74f": 50307,
+        "tc-temp-sfohigh-2026-11-10-gte75lt76f": 56249,
+        "tc-temp-sfohigh-2026-11-10-gte77f": 16617
+      },
+      "evaluation_window_utc": [
+        "2026-11-10T00:00:21.125222203Z",
+        "2026-11-10T23:59:46.174429307Z"
+      ],
+      "counts": {
+        "overlap_updates": 191025,
+        "priceable_updates": 186117,
+        "fresh_priceable_updates": 186008,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-10T22:56:29.291162114Z",
+        "floor_margin": -0.06,
+        "legs": [
+          {
+            "slug": "tc-temp-sfohigh-2026-11-10-gte73lt74f",
+            "limit": 0.05,
+            "entry_cost": 0.53
+          },
+          {
+            "slug": "tc-temp-sfohigh-2026-11-10-gte77f",
+            "limit": 0.97,
+            "entry_cost": 9.72
+          },
+          {
+            "slug": "tc-temp-sfohigh-2026-11-10-gte75lt76f",
+            "limit": 0.98,
+            "entry_cost": 9.81
+          }
+        ],
+        "oldest_book_seconds": 3.63523963,
+        "after_one_second": {
+          "at": "2026-11-10T22:56:30.291162114Z",
+          "limit_depth_available": [
+            false,
+            false,
+            true
+          ],
+          "repriced_margin": -0.4698,
+          "oldest_book_seconds": 0.093789231,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-10-gte73lt74f"
+              ],
+              "unwind_pnl": -0.34,
+              "worst_hold_pnl": -0.53
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-10-gte77f"
+              ],
+              "unwind_pnl": -0.36,
+              "worst_hold_pnl": -9.72
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-10-gte75lt76f"
+              ],
+              "unwind_pnl": -0.34,
+              "worst_hold_pnl": -9.81
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-10-gte73lt74f",
+                "tc-temp-sfohigh-2026-11-10-gte77f"
+              ],
+              "unwind_pnl": -0.7,
+              "worst_hold_pnl": -0.25
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-10-gte73lt74f",
+                "tc-temp-sfohigh-2026-11-10-gte75lt76f"
+              ],
+              "unwind_pnl": -0.68,
+              "worst_hold_pnl": -0.34
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-10-gte77f",
+                "tc-temp-sfohigh-2026-11-10-gte75lt76f"
+              ],
+              "unwind_pnl": -0.7,
+              "worst_hold_pnl": -9.53
+            }
+          ]
+        }
+      },
+      "best_before_fees": 0.0,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    },
+    "temp-sfohigh-2026-11-11": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-sfohigh-2026-11-11-lt71f": 12614,
+        "tc-temp-sfohigh-2026-11-11-gte71lt72f": 5486,
+        "tc-temp-sfohigh-2026-11-11-gte73lt74f": 27333,
+        "tc-temp-sfohigh-2026-11-11-gte75lt76f": 881,
+        "tc-temp-sfohigh-2026-11-11-gte77lt78f": 1137,
+        "tc-temp-sfohigh-2026-11-11-gte79f": 1023
+      },
+      "evaluation_window_utc": [
+        "2026-11-11T00:03:01.968177105Z",
+        "2026-11-11T23:59:56.153990589Z"
+      ],
+      "counts": {
+        "overlap_updates": 47125,
+        "priceable_updates": 37648,
+        "fresh_priceable_updates": 20387,
+        "positive_after_fee_updates": 2
+      },
+      "best": {
+        "at": "2026-11-11T21:48:29.802564919Z",
+        "floor_margin": 0.0703,
+        "legs": [
+          {
+            "slug": "tc-temp-sfohigh-2026-11-11-lt71f",
+            "limit": 0.5,
+            "entry_cost": 5.17
+          },
+          {
+            "slug": "tc-temp-sfohigh-2026-11-11-gte71lt72f",
+            "limit": 0.6,
+            "entry_cost": 6.1699
+          },
+          {
+            "slug": "tc-temp-sfohigh-2026-11-11-gte73lt74f",
+            "limit": 0.85,
+            "entry_cost": 8.5898
+          }
+        ],
+        "oldest_book_seconds": 3.116260113,
+        "after_one_second": {
+          "at": "2026-11-11T21:48:30.802564919Z",
+          "limit_depth_available": [
+            false,
+            true,
+            false
+          ],
+          "repriced_margin": null,
+          "oldest_book_seconds": 0.196159565,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-11-lt71f"
+              ],
+              "unwind_pnl": -1.34,
+              "worst_hold_pnl": -5.17
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-11-gte71lt72f"
+              ],
+              "unwind_pnl": -2.2793,
+              "worst_hold_pnl": -6.1699
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-11-gte73lt74f"
+              ],
+              "unwind_pnl": -2.7497,
+              "worst_hold_pnl": -8.5898
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-11-lt71f",
+                "tc-temp-sfohigh-2026-11-11-gte71lt72f"
+              ],
+              "unwind_pnl": -3.6193,
+              "worst_hold_pnl": -1.3399
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-11-lt71f",
+                "tc-temp-sfohigh-2026-11-11-gte73lt74f"
+              ],
+              "unwind_pnl": -4.0897,
+              "worst_hold_pnl": -3.7598
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-11-gte71lt72f",
+                "tc-temp-sfohigh-2026-11-11-gte73lt74f"
+              ],
+              "unwind_pnl": -5.029,
+              "worst_hold_pnl": -4.7597
+            }
+          ]
+        }
+      },
+      "best_before_fees": 0.5003,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {
+        "25": {
+          "at": "2026-11-11T21:48:29.802564919Z",
+          "floor_margin": 0.3713,
+          "legs": [
+            {
+              "slug": "tc-temp-sfohigh-2026-11-11-lt71f",
+              "limit": 0.5,
+              "entry_cost": 5.051
+            },
+            {
+              "slug": "tc-temp-sfohigh-2026-11-11-gte71lt72f",
+              "limit": 0.6,
+              "entry_cost": 6.0509
+            },
+            {
+              "slug": "tc-temp-sfohigh-2026-11-11-gte73lt74f",
+              "limit": 0.85,
+              "entry_cost": 8.5268
+            }
+          ],
+          "oldest_book_seconds": 3.116260113,
+          "after_one_second": {
+            "at": "2026-11-11T21:48:30.802564919Z",
+            "limit_depth_available": [
+              false,
+              true,
+              false
+            ],
+            "repriced_margin": null,
+            "oldest_book_seconds": 0.196159565,
+            "incomplete_fill_scenarios": [
+              {
+                "filled_legs": [
+                  "tc-temp-sfohigh-2026-11-11-lt71f"
+                ],
+                "unwind_pnl": -1.102,
+                "worst_hold_pnl": -5.051
+              },
+              {
+                "filled_legs": [
+                  "tc-temp-sfohigh-2026-11-11-gte71lt72f"
+                ],
+                "unwind_pnl": -2.0413,
+                "worst_hold_pnl": -6.0509
+              },
+              {
+                "filled_legs": [
+                  "tc-temp-sfohigh-2026-11-11-gte73lt74f"
+                ],
+                "unwind_pnl": -2.5677,
+                "worst_hold_pnl": -8.5268
+              },
+              {
+                "filled_legs": [
+                  "tc-temp-sfohigh-2026-11-11-lt71f",
+                  "tc-temp-sfohigh-2026-11-11-gte71lt72f"
+                ],
+                "unwind_pnl": -3.1433,
+                "worst_hold_pnl": -1.1019
+              },
+              {
+                "filled_legs": [
+                  "tc-temp-sfohigh-2026-11-11-lt71f",
+                  "tc-temp-sfohigh-2026-11-11-gte73lt74f"
+                ],
+                "unwind_pnl": -3.6697,
+                "worst_hold_pnl": -3.5778
+              },
+              {
+                "filled_legs": [
+                  "tc-temp-sfohigh-2026-11-11-gte71lt72f",
+                  "tc-temp-sfohigh-2026-11-11-gte73lt74f"
+                ],
+                "unwind_pnl": -4.609,
+                "worst_hold_pnl": -4.5777
+              }
+            ]
+          }
+        }
+      },
+      "api_rebate_best_given_gross_margin_at_least_25c": {
+        "at": "2026-11-11T21:48:29.802564919Z",
+        "floor_margin": 0.3713,
+        "legs": [
+          {
+            "slug": "tc-temp-sfohigh-2026-11-11-lt71f",
+            "limit": 0.5,
+            "entry_cost": 5.051
+          },
+          {
+            "slug": "tc-temp-sfohigh-2026-11-11-gte71lt72f",
+            "limit": 0.6,
+            "entry_cost": 6.0509
+          },
+          {
+            "slug": "tc-temp-sfohigh-2026-11-11-gte73lt74f",
+            "limit": 0.85,
+            "entry_cost": 8.5268
+          }
+        ],
+        "oldest_book_seconds": 3.116260113,
+        "after_one_second": {
+          "at": "2026-11-11T21:48:30.802564919Z",
+          "limit_depth_available": [
+            false,
+            true,
+            false
+          ],
+          "repriced_margin": null,
+          "oldest_book_seconds": 0.196159565,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-11-lt71f"
+              ],
+              "unwind_pnl": -1.102,
+              "worst_hold_pnl": -5.051
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-11-gte71lt72f"
+              ],
+              "unwind_pnl": -2.0413,
+              "worst_hold_pnl": -6.0509
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-11-gte73lt74f"
+              ],
+              "unwind_pnl": -2.5677,
+              "worst_hold_pnl": -8.5268
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-11-lt71f",
+                "tc-temp-sfohigh-2026-11-11-gte71lt72f"
+              ],
+              "unwind_pnl": -3.1433,
+              "worst_hold_pnl": -1.1019
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-11-lt71f",
+                "tc-temp-sfohigh-2026-11-11-gte73lt74f"
+              ],
+              "unwind_pnl": -3.6697,
+              "worst_hold_pnl": -3.5778
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-11-gte71lt72f",
+                "tc-temp-sfohigh-2026-11-11-gte73lt74f"
+              ],
+              "unwind_pnl": -4.609,
+              "worst_hold_pnl": -4.5777
+            }
+          ]
+        }
+      }
+    },
+    "temp-sfohigh-2026-11-12": {
+      "status": "replayed",
+      "file_rows": {
+        "tc-temp-sfohigh-2026-11-12-lt67f": 1398,
+        "tc-temp-sfohigh-2026-11-12-gte67lt68f": 57003,
+        "tc-temp-sfohigh-2026-11-12-gte69lt70f": 3673,
+        "tc-temp-sfohigh-2026-11-12-gte71lt72f": 13393,
+        "tc-temp-sfohigh-2026-11-12-gte73lt74f": 2321,
+        "tc-temp-sfohigh-2026-11-12-gte75f": 992
+      },
+      "evaluation_window_utc": [
+        "2026-11-12T00:01:48.586924962Z",
+        "2026-11-12T23:55:22.381734752Z"
+      ],
+      "counts": {
+        "overlap_updates": 74859,
+        "priceable_updates": 74564,
+        "fresh_priceable_updates": 39966,
+        "positive_after_fee_updates": 0
+      },
+      "best": {
+        "at": "2026-11-12T15:28:13.022598131Z",
+        "floor_margin": -1.5697,
+        "legs": [
+          {
+            "slug": "tc-temp-sfohigh-2026-11-12-gte71lt72f",
+            "limit": 0.5,
+            "entry_cost": 5.17
+          },
+          {
+            "slug": "tc-temp-sfohigh-2026-11-12-gte67lt68f",
+            "limit": 0.79,
+            "entry_cost": 7.9998
+          },
+          {
+            "slug": "tc-temp-sfohigh-2026-11-12-gte69lt70f",
+            "limit": 0.83,
+            "entry_cost": 8.3999
+          }
+        ],
+        "oldest_book_seconds": 14.861427273,
+        "after_one_second": {
+          "at": "2026-11-12T15:28:14.022598131Z",
+          "limit_depth_available": [
+            false,
+            true,
+            true
+          ],
+          "repriced_margin": -4.8797,
+          "oldest_book_seconds": 0.495446955,
+          "incomplete_fill_scenarios": [
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-12-gte71lt72f"
+              ],
+              "unwind_pnl": -1.24,
+              "worst_hold_pnl": -5.17
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-12-gte67lt68f"
+              ],
+              "unwind_pnl": -1.3739,
+              "worst_hold_pnl": -7.9998
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-12-gte69lt70f"
+              ],
+              "unwind_pnl": -3.6698,
+              "worst_hold_pnl": -8.3999
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-12-gte71lt72f",
+                "tc-temp-sfohigh-2026-11-12-gte67lt68f"
+              ],
+              "unwind_pnl": -2.6139,
+              "worst_hold_pnl": -3.1698
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-12-gte71lt72f",
+                "tc-temp-sfohigh-2026-11-12-gte69lt70f"
+              ],
+              "unwind_pnl": -4.9098,
+              "worst_hold_pnl": -3.5699
+            },
+            {
+              "filled_legs": [
+                "tc-temp-sfohigh-2026-11-12-gte67lt68f",
+                "tc-temp-sfohigh-2026-11-12-gte69lt70f"
+              ],
+              "unwind_pnl": -5.0437,
+              "worst_hold_pnl": -6.3997
+            }
+          ]
+        }
+      },
+      "best_before_fees": -1.1797,
+      "first": {},
+      "first_with_books_updated_within_60_seconds": {},
+      "api_rebate_first": {},
+      "api_rebate_best_given_gross_margin_at_least_25c": null
+    }
+  }
+}

@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+
+# Downloaded market data and caches are not published
+*.parquet
+*.zst
+*.duckdb
+*.duckdb_extension
+work/lib/
+work/duck_ext/
+work/**/cache/
+work/**/event-cache/
+work/intraday/pmdata-*/
+pipeline/example/recomputed-report.json

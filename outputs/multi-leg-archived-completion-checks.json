@@ -1,0 +1,284 @@
+{
+  "nba": {
+    "games_screened": 5,
+    "signals": {
+      "nba-ind-chi-2026-11-28": {
+        "5": {
+          "initial_floor_margin": 0.025425,
+          "fixed_limit_results": {
+            "parallel": {
+              "25": "complete",
+              "50": "complete",
+              "100": "incomplete",
+              "250": "incomplete",
+              "1000": "incomplete"
+            },
+            "moneyline_first": {
+              "25": "complete",
+              "50": "incomplete",
+              "100": "incomplete",
+              "250": "incomplete",
+              "1000": "incomplete"
+            },
+            "spread_first": {
+              "25": "complete",
+              "50": "complete",
+              "100": "incomplete",
+              "250": "incomplete",
+              "1000": "incomplete"
+            }
+          }
+        },
+        "58": {
+          "initial_floor_margin": 0.29493,
+          "fixed_limit_results": {
+            "parallel": {
+              "25": "complete",
+              "50": "complete",
+              "100": "incomplete",
+              "250": "incomplete",
+              "1000": "incomplete"
+            },
+            "moneyline_first": {
+              "25": "complete",
+              "50": "incomplete",
+              "100": "incomplete",
+              "250": "incomplete",
+              "1000": "incomplete"
+            },
+            "spread_first": {
+              "25": "complete",
+              "50": "complete",
+              "100": "incomplete",
+              "250": "incomplete",
+              "1000": "incomplete"
+            }
+          }
+        }
+      }
+    }
+  },
+  "coarse_international": {
+    "fed": [
+      {
+        "delay_seconds": 7.15483,
+        "status": "complete",
+        "leg_limits": [
+          0.001,
+          0.001,
+          0.01,
+          0.009,
+          0.017,
+          0.37,
+          0.39,
+          0.99,
+          0.28,
+          0.93,
+          0.996
+        ],
+        "legs_covered": 11,
+        "leg_count": 11,
+        "repriced_floor_margin": 4.75354
+      },
+      {
+        "delay_seconds": 14.497113,
+        "status": "complete",
+        "leg_limits": [
+          0.001,
+          0.001,
+          0.01,
+          0.009,
+          0.017,
+          0.37,
+          0.39,
+          0.99,
+          0.28,
+          0.93,
+          0.996
+        ],
+        "legs_covered": 11,
+        "leg_count": 11,
+        "repriced_floor_margin": 6.87505
+      }
+    ],
+    "eth": [
+      {
+        "delay_seconds": 7.203589,
+        "status": "complete",
+        "leg_limits": [
+          0.981,
+          0.018
+        ],
+        "legs_covered": 2,
+        "leg_count": 2,
+        "repriced_floor_margin": 0.06368
+      },
+      {
+        "delay_seconds": 14.68776,
+        "status": "complete",
+        "leg_limits": [
+          0.981,
+          0.018
+        ],
+        "legs_covered": 2,
+        "leg_count": 2,
+        "repriced_floor_margin": 0.06368
+      },
+      {
+        "delay_seconds": 21.853575,
+        "status": "complete",
+        "leg_limits": [
+          0.981,
+          0.018
+        ],
+        "legs_covered": 2,
+        "leg_count": 2,
+        "repriced_floor_margin": 0.06368
+      }
+    ],
+    "complete_outcome_baskets": {
+      "eurozone-annual-gdp-growth-2026/yes/5": {
+        "passes_saved_minimum_order_filter": false,
+        "delay_seconds": 16.42731285095215,
+        "status": "complete",
+        "leg_limits": [
+          0.002,
+          0.145,
+          0.84,
+          0.002,
+          0.001,
+          0.002,
+          0.001,
+          0.002,
+          0.002
+        ],
+        "legs_covered": 9,
+        "leg_count": 9,
+        "repriced_floor_margin": 0.00148
+      },
+      "eurozone-annual-gdp-growth-2026/yes/10": {
+        "passes_saved_minimum_order_filter": false,
+        "delay_seconds": 16.42731285095215,
+        "status": "complete",
+        "leg_limits": [
+          0.002,
+          0.145,
+          0.84,
+          0.002,
+          0.001,
+          0.002,
+          0.001,
+          0.002,
+          0.002
+        ],
+        "legs_covered": 9,
+        "leg_count": 9,
+        "repriced_floor_margin": 0.00296
+      },
+      "which-of-these-people-will-be-impeached-first-by-the-end-of-2027/yes/5": {
+        "passes_saved_minimum_order_filter": false,
+        "delay_seconds": 17.139837980270386,
+        "status": "incomplete",
+        "leg_limits": [
+          0.16,
+          0.02,
+          0.29,
+          0.011,
+          0.002,
+          0.002,
+          0.012,
+          0.035,
+          0.46
+        ],
+        "legs_covered": 8,
+        "leg_count": 9,
+        "repriced_floor_margin": -0.06409
+      },
+      "which-of-these-people-will-be-impeached-first-by-the-end-of-2027/yes/10": {
+        "passes_saved_minimum_order_filter": false,
+        "delay_seconds": 17.139837980270386,
+        "status": "incomplete",
+        "leg_limits": [
+          0.16,
+          0.02,
+          0.29,
+          0.011,
+          0.002,
+          0.002,
+          0.012,
+          0.035,
+          0.46
+        ],
+        "legs_covered": 8,
+        "leg_count": 9,
+        "repriced_floor_margin": -0.12821
+      }
+    }
+  },
+  "historical_temperature_price_only": {
+    "all_yes": {
+      "0.01": {
+        "signals": 13,
+        "usable_later_prices": 13,
+        "all_prices_at_original_limits": 4,
+        "tape_covered": 13,
+        "tape_supports_all": 0
+      },
+      "0.25": {
+        "signals": 4,
+        "usable_later_prices": 4,
+        "all_prices_at_original_limits": 0,
+        "tape_covered": 4,
+        "tape_supports_all": 0
+      }
+    },
+    "all_no": {
+      "0.01": {
+        "signals": 24,
+        "usable_later_prices": 23,
+        "all_prices_at_original_limits": 10,
+        "tape_covered": 24,
+        "tape_supports_all": 0
+      },
+      "0.25": {
+        "signals": 9,
+        "usable_later_prices": 9,
+        "all_prices_at_original_limits": 2,
+        "tape_covered": 9,
+        "tape_supports_all": 0
+      }
+    },
+    "two_no": {
+      "0.01": {
+        "signals": 33,
+        "usable_later_prices": 32,
+        "all_prices_at_original_limits": 10,
+        "tape_covered": 32,
+        "tape_supports_all": 5
+      },
+      "0.25": {
+        "signals": 2,
+        "usable_later_prices": 2,
+        "all_prices_at_original_limits": 1,
+        "tape_covered": 2,
+        "tape_supports_all": 0
+      }
+    },
+    "three_no": {
+      "0.01": {
+        "signals": 49,
+        "usable_later_prices": 46,
+        "all_prices_at_original_limits": 17,
+        "tape_covered": 48,
+        "tape_supports_all": 2
+      },
+      "0.25": {
+        "signals": 7,
+        "usable_later_prices": 7,
+        "all_prices_at_original_limits": 4,
+        "tape_covered": 7,
+        "tape_supports_all": 0
+      }
+    }
+  }
+}

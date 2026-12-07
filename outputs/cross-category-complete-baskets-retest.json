@@ -1,0 +1,979 @@
+{
+  "venue": "Polymarket International",
+  "sampled_events": 64,
+  "discovery": {
+    "politics": {
+      "augmented_group": 13,
+      "missing_negative_risk": 36,
+      "incomplete_or_nontrading_group": 3,
+      "eligible": 8
+    },
+    "economy": {
+      "eligible": 37,
+      "missing_negative_risk": 20,
+      "augmented_group": 1,
+      "incomplete_or_nontrading_group": 2
+    },
+    "crypto": {
+      "missing_negative_risk": 50,
+      "eligible": 8,
+      "augmented_group": 2
+    },
+    "sports": {
+      "missing_negative_risk": 45,
+      "eligible": 6,
+      "augmented_group": 8,
+      "group_size": 1
+    },
+    "esports": {
+      "missing_negative_risk": 54,
+      "augmented_group": 6
+    },
+    "weather": {
+      "augmented_group": 59,
+      "eligible": 1
+    },
+    "tech": {
+      "missing_negative_risk": 51,
+      "augmented_group": 5,
+      "incomplete_or_nontrading_group": 1,
+      "eligible": 3
+    },
+    "culture": {},
+    "finance": {
+      "missing_negative_risk": 50,
+      "augmented_group": 4,
+      "incomplete_or_nontrading_group": 1,
+      "eligible": 5
+    },
+    "geopolitics": {
+      "augmented_group": 11,
+      "missing_negative_risk": 46,
+      "eligible": 3
+    }
+  },
+  "event_universe": [
+    {
+      "slug": "next-leader-out-of-power-before-2027-no-starmer-or-petro-20260630194619406",
+      "title": "Next leader out of power before 2027?",
+      "categories": [
+        "politics",
+        "geopolitics"
+      ]
+    },
+    {
+      "slug": "elon-musk-of-tweets-december-4-december-11-2026",
+      "title": "Elon Musk # tweets December 4 - December 11, 2026?",
+      "categories": [
+        "politics"
+      ]
+    },
+    {
+      "slug": "elon-musk-of-tweets-december-3-december-5-2026",
+      "title": "Elon Musk # tweets December 3 - December 5, 2026?",
+      "categories": [
+        "politics"
+      ]
+    },
+    {
+      "slug": "where-will-the-next-us-iran-senior-diplomatic-meeting-take-placeptptpt",
+      "title": "Where will the next US-Iran senior diplomatic meeting take place...?",
+      "categories": [
+        "politics",
+        "geopolitics"
+      ]
+    },
+    {
+      "slug": "what-will-the-fed-rate-be-at-the-end-of-2026",
+      "title": "What will the Fed rate be at the end of 2026?",
+      "categories": [
+        "politics"
+      ]
+    },
+    {
+      "slug": "section-232-rate-on-canadian-primary-aluminum",
+      "title": "Canadian unwrought aluminum duty rate on December 31, 2027?",
+      "categories": [
+        "politics",
+        "economy"
+      ]
+    },
+    {
+      "slug": "next-israeli-government-coalition",
+      "title": "Which coalition will form the next Israeli government?",
+      "categories": [
+        "politics",
+        "geopolitics"
+      ]
+    },
+    {
+      "slug": "democratic-nomination-odds-leader-on-december-31",
+      "title": "Democratic nomination odds leader on December 31?",
+      "categories": [
+        "politics"
+      ]
+    },
+    {
+      "slug": "fed-decision-in-december-20260729232808632",
+      "title": "Fed Decision in December?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "fed-decision-in-january-20260729233815502",
+      "title": "Fed Decision in January?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "how-many-fed-rate-cuts-in-2026",
+      "title": "How many Fed rate cuts in 2026?",
+      "categories": [
+        "economy",
+        "finance"
+      ]
+    },
+    {
+      "slug": "bank-of-canada-decision-in-december-20260908230600011",
+      "title": "Bank of Canada Decision in December?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "swiss-national-bank-decision-in-december-2026",
+      "title": "Swiss National Bank decision in December?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "fed-decision-in-march-2027",
+      "title": "Fed Decision in March?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "japan-core-cpi-yoy-in-2026-20260617224131789",
+      "title": "Japan Core CPI YoY in 2026",
+      "categories": [
+        "economy",
+        "finance"
+      ]
+    },
+    {
+      "slug": "november-unemployment-rate-2026",
+      "title": "November Unemployment Rate",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "reserve-bank-of-australia-decision-in-december-2026",
+      "title": "Reserve Bank of Australia Decision in December",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "bank-of-brazil-decision-in-december-20260918",
+      "title": "Bank of Brazil decision in December?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "usd-x-iranian-rials-end-of-december",
+      "title": "USD x Iranian rials End of December?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "november-inflation-us-monthly",
+      "title": "November Inflation US - Monthly",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "november-inflation-china-annual-20261209",
+      "title": "November Inflation China - Annual",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "november-inflation-us-annual",
+      "title": "November Inflation US - Annual",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "bank-of-japan-decision-in-december-20260918",
+      "title": "Bank of Japan Decision in December?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "germany-gdp-growth-in-q4-2026",
+      "title": "Germany GDP growth in Q4 2026?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "south-african-reserve-bank-decision-in-march-2027",
+      "title": "South African Reserve Bank Decision in March?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "central-bank-of-chile-decision-in-march-2027",
+      "title": "Central Bank of Chile Decision in March?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "south-korea-annual-inflation-2026",
+      "title": "South Korea Annual Inflation 2026",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "mexico-gdp-growth-in-q4-2026",
+      "title": "Mexico GDP growth in Q4 2026?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "bank-of-brazil-decision-in-march-2027",
+      "title": "Bank of Brazil Decision in March?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "bank-of-korea-decision-in-february-2027",
+      "title": "Bank of Korea Decision in February?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "bank-of-russia-decision-in-december",
+      "title": "Bank of Russia decision in December?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "japan-gdp-growth-in-q4-2026-qoq-annualized",
+      "title": "Japan GDP growth in Q4 2026 (QoQ Annualized)?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "bank-of-russia-decision-in-april-2027",
+      "title": "Bank of Russia Decision in April?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "us-economic-state-at-the-end-of-2026",
+      "title": "US economic state at the end of 2026?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "bank-of-israel-decision-in-february-2027",
+      "title": "Bank of Israel Decision in February?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "fed-decision-in-april-2027",
+      "title": "Fed Decision in April?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "china-annual-inflation-2026",
+      "title": "China Annual Inflation 2026",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "us-gdp-growth-in-q4-2026",
+      "title": "US GDP growth in Q4 2026?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "eurozone-annual-gdp-growth-2026",
+      "title": "Eurozone Annual GDP Growth 2026",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "bank-of-korea-decision-in-april-2027",
+      "title": "Bank of Korea Decision in April?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "brazil-annual-inflation-2026",
+      "title": "Brazil Annual Inflation 2026",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "bank-of-russia-decision-in-february-2027",
+      "title": "Bank of Russia Decision in February?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "bank-of-england-decision-in-december-2026",
+      "title": "Bank of England decision in December?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "bank-of-japan-decision-in-april-2027",
+      "title": "Bank of Japan Decision in April?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "bitcoin-price-on-december-4-2026",
+      "title": "Bitcoin price on December 4?",
+      "categories": [
+        "crypto"
+      ]
+    },
+    {
+      "slug": "bitcoin-price-on-december-5-2026",
+      "title": "Bitcoin price on December 5?",
+      "categories": [
+        "crypto"
+      ]
+    },
+    {
+      "slug": "bitcoin-price-on-december-7-2026",
+      "title": "Bitcoin price on December 7?",
+      "categories": [
+        "crypto"
+      ]
+    },
+    {
+      "slug": "ethereum-price-on-december-4-2026",
+      "title": "Ethereum price on December 4?",
+      "categories": [
+        "crypto"
+      ]
+    },
+    {
+      "slug": "bitcoin-price-on-december-6-2026",
+      "title": "Bitcoin price on December 6?",
+      "categories": [
+        "crypto"
+      ]
+    },
+    {
+      "slug": "ethereum-price-on-december-7-2026",
+      "title": "Ethereum price on December 7?",
+      "categories": [
+        "crypto"
+      ]
+    },
+    {
+      "slug": "ethereum-price-on-december-5-2026",
+      "title": "Ethereum price on December 5?",
+      "categories": [
+        "crypto"
+      ]
+    },
+    {
+      "slug": "xrp-price-on-december-4-2026",
+      "title": "XRP price on December 4?",
+      "categories": [
+        "crypto"
+      ]
+    },
+    {
+      "slug": "epl-tot-ful-2026-12-03",
+      "title": "Tottenham Hotspur FC vs. Fulham FC",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "slug": "spl-hil-dir-2026-12-03",
+      "title": "Al Hilal Saudi Club vs. Al Diraiyah Saudi Club",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "slug": "cdr-rea-get-2026-12-03",
+      "title": "Real \u00c1vila CF vs. Getafe CF",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "slug": "hr1-rij-din-2026-12-03",
+      "title": "HNK Rijeka vs. GNK Dinamo Zagreb",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "slug": "hun-ftc-hon-2026-12-03",
+      "title": "Ferencvarosi Budapest vs. Budapest Honved FC",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "slug": "cdr-cd1-sev-2026-12-03",
+      "title": "CD Atl\u00e9tico Paso vs. Sevilla FC",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "slug": "how-many-5pt5-or-above-earthquakes-worldwide-november-30-december-6",
+      "title": "How many 5.5 or above earthquakes worldwide November 30 - December 6?",
+      "categories": [
+        "weather"
+      ]
+    },
+    {
+      "slug": "p-vs-np-proven-equal-or-unequal-by-end-of-2027",
+      "title": "P vs NP proven equal or unequal by end of 2027?",
+      "categories": [
+        "tech"
+      ]
+    },
+    {
+      "slug": "discord-ipo-closing-market-cap-20260626185933220",
+      "title": "Discord IPO Closing Market Cap",
+      "categories": [
+        "tech",
+        "finance"
+      ]
+    },
+    {
+      "slug": "how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
+      "title": "How many Millennium solutions will AI labs announce in 2026?",
+      "categories": [
+        "tech"
+      ]
+    },
+    {
+      "slug": "what-will-openais-ipo-valuation-be",
+      "title": "What will OpenAI's IPO valuation be?",
+      "categories": [
+        "finance"
+      ]
+    },
+    {
+      "slug": "nvidias-market-cap-end-of-2026",
+      "title": "Nvidia\u2019s Market Cap end of 2026?",
+      "categories": [
+        "finance"
+      ]
+    }
+  ],
+  "frame_times_utc": [
+    "2026-12-03T20:07:53.799831+00:00",
+    "2026-12-03T20:08:10.227144+00:00",
+    "2026-12-03T20:08:25.507835+00:00",
+    "2026-12-03T20:08:38.758528+00:00",
+    "2026-12-03T20:08:55.004362+00:00"
+  ],
+  "summary": {
+    "5": {
+      "by_tag": {
+        "politics": {
+          "priced": 50,
+          "insufficient_displayed_depth": 30
+        },
+        "economy": {
+          "priced": 315,
+          "insufficient_displayed_depth": 55,
+          "positive": 5,
+          "positive_next": 4,
+          "positive_stressed": 0,
+          "positive_with_one_dollar_each": 0
+        },
+        "crypto": {
+          "priced": 55,
+          "insufficient_displayed_depth": 25
+        },
+        "sports": {
+          "priced": 10,
+          "insufficient_displayed_depth": 50
+        },
+        "esports": {},
+        "weather": {
+          "priced": 10
+        },
+        "tech": {
+          "priced": 30
+        },
+        "culture": {},
+        "finance": {
+          "priced": 40,
+          "insufficient_displayed_depth": 10
+        },
+        "geopolitics": {
+          "priced": 15,
+          "insufficient_displayed_depth": 15
+        },
+        "all_unique": {
+          "priced": 480,
+          "insufficient_displayed_depth": 160,
+          "positive": 5,
+          "positive_next": 4,
+          "positive_stressed": 0,
+          "positive_with_one_dollar_each": 0
+        }
+      },
+      "priced_events": 59,
+      "best": {
+        "event": "eurozone-annual-gdp-growth-2026",
+        "side": "yes",
+        "frame": 0,
+        "status": "priced",
+        "pnl": 0.00148,
+        "capital": 4.99852,
+        "stressed_pnl": -0.45196,
+        "one_missing_worst_hold_pnl": -4.99347,
+        "gross_at_least_one_each": false,
+        "next_quote_lag_seconds": 16.43,
+        "next_pnl": 0.00148,
+        "worst_buy_missing_leg_next_pnl": 0.00148,
+        "worst_unwind_only_filled_leg_next_pnl": null
+      }
+    },
+    "10": {
+      "by_tag": {
+        "politics": {
+          "priced": 50,
+          "insufficient_displayed_depth": 30
+        },
+        "economy": {
+          "priced": 315,
+          "insufficient_displayed_depth": 55,
+          "positive": 5,
+          "positive_next": 4,
+          "positive_stressed": 0,
+          "positive_with_one_dollar_each": 0
+        },
+        "crypto": {
+          "priced": 55,
+          "insufficient_displayed_depth": 25
+        },
+        "sports": {
+          "priced": 10,
+          "insufficient_displayed_depth": 50
+        },
+        "esports": {},
+        "weather": {
+          "priced": 10
+        },
+        "tech": {
+          "priced": 30
+        },
+        "culture": {},
+        "finance": {
+          "priced": 40,
+          "insufficient_displayed_depth": 10
+        },
+        "geopolitics": {
+          "priced": 15,
+          "insufficient_displayed_depth": 15
+        },
+        "all_unique": {
+          "priced": 480,
+          "insufficient_displayed_depth": 160,
+          "positive": 5,
+          "positive_next": 4,
+          "positive_stressed": 0,
+          "positive_with_one_dollar_each": 0
+        }
+      },
+      "priced_events": 59,
+      "best": {
+        "event": "eurozone-annual-gdp-growth-2026",
+        "side": "yes",
+        "frame": 0,
+        "status": "priced",
+        "pnl": 0.00296,
+        "capital": 9.99704,
+        "stressed_pnl": -0.90398,
+        "one_missing_worst_hold_pnl": -9.98694,
+        "gross_at_least_one_each": false,
+        "next_quote_lag_seconds": 16.43,
+        "next_pnl": 0.00296,
+        "worst_buy_missing_leg_next_pnl": 0.00296,
+        "worst_unwind_only_filled_leg_next_pnl": null
+      }
+    },
+    "25": {
+      "by_tag": {
+        "politics": {
+          "priced": 50,
+          "insufficient_displayed_depth": 30
+        },
+        "economy": {
+          "priced": 315,
+          "insufficient_displayed_depth": 55
+        },
+        "crypto": {
+          "priced": 55,
+          "insufficient_displayed_depth": 25
+        },
+        "sports": {
+          "priced": 10,
+          "insufficient_displayed_depth": 50
+        },
+        "esports": {},
+        "weather": {
+          "priced": 10
+        },
+        "tech": {
+          "priced": 30
+        },
+        "culture": {},
+        "finance": {
+          "priced": 40,
+          "insufficient_displayed_depth": 10
+        },
+        "geopolitics": {
+          "priced": 15,
+          "insufficient_displayed_depth": 15
+        },
+        "all_unique": {
+          "priced": 480,
+          "insufficient_displayed_depth": 160
+        }
+      },
+      "priced_events": 59,
+      "best": {
+        "event": "democratic-nomination-odds-leader-on-december-31",
+        "side": "yes",
+        "frame": 0,
+        "status": "priced",
+        "pnl": -0.04689
+      }
+    },
+    "50": {
+      "by_tag": {
+        "politics": {
+          "priced": 50,
+          "insufficient_displayed_depth": 30
+        },
+        "economy": {
+          "priced": 315,
+          "insufficient_displayed_depth": 55
+        },
+        "crypto": {
+          "priced": 55,
+          "insufficient_displayed_depth": 25
+        },
+        "sports": {
+          "priced": 10,
+          "insufficient_displayed_depth": 50
+        },
+        "esports": {},
+        "weather": {
+          "priced": 10
+        },
+        "tech": {
+          "priced": 30
+        },
+        "culture": {},
+        "finance": {
+          "priced": 40,
+          "insufficient_displayed_depth": 10
+        },
+        "geopolitics": {
+          "priced": 15,
+          "insufficient_displayed_depth": 15
+        },
+        "all_unique": {
+          "priced": 480,
+          "insufficient_displayed_depth": 160
+        }
+      },
+      "priced_events": 59,
+      "best": {
+        "event": "fed-decision-in-december-20260729232808632",
+        "side": "no",
+        "frame": 0,
+        "status": "priced",
+        "pnl": -0.09574
+      }
+    },
+    "100": {
+      "by_tag": {
+        "politics": {
+          "priced": 50,
+          "insufficient_displayed_depth": 30
+        },
+        "economy": {
+          "priced": 310,
+          "insufficient_displayed_depth": 60
+        },
+        "crypto": {
+          "priced": 55,
+          "insufficient_displayed_depth": 25
+        },
+        "sports": {
+          "priced": 10,
+          "insufficient_displayed_depth": 50
+        },
+        "esports": {},
+        "weather": {
+          "priced": 10
+        },
+        "tech": {
+          "priced": 30
+        },
+        "culture": {},
+        "finance": {
+          "priced": 40,
+          "insufficient_displayed_depth": 10
+        },
+        "geopolitics": {
+          "priced": 15,
+          "insufficient_displayed_depth": 15
+        },
+        "all_unique": {
+          "priced": 475,
+          "insufficient_displayed_depth": 165
+        }
+      },
+      "priced_events": 59,
+      "best": {
+        "event": "fed-decision-in-december-20260729232808632",
+        "side": "no",
+        "frame": 0,
+        "status": "priced",
+        "pnl": -0.19147
+      }
+    }
+  },
+  "hits": [
+    {
+      "event": "eurozone-annual-gdp-growth-2026",
+      "categories": [
+        "economy"
+      ],
+      "side": "yes",
+      "shares": 5,
+      "frame": 0,
+      "status": "priced",
+      "pnl": 0.00148,
+      "capital": 4.99852,
+      "stressed_pnl": -0.45196,
+      "one_missing_worst_hold_pnl": -4.99347,
+      "gross_at_least_one_each": false,
+      "next_quote_lag_seconds": 16.43,
+      "next_pnl": 0.00148,
+      "worst_buy_missing_leg_next_pnl": 0.00148,
+      "worst_unwind_only_filled_leg_next_pnl": null
+    },
+    {
+      "event": "eurozone-annual-gdp-growth-2026",
+      "categories": [
+        "economy"
+      ],
+      "side": "yes",
+      "shares": 5,
+      "frame": 1,
+      "status": "priced",
+      "pnl": 0.00148,
+      "capital": 4.99852,
+      "stressed_pnl": -0.45196,
+      "one_missing_worst_hold_pnl": -4.99347,
+      "gross_at_least_one_each": false,
+      "next_quote_lag_seconds": 15.28,
+      "next_pnl": 0.00148,
+      "worst_buy_missing_leg_next_pnl": 0.00148,
+      "worst_unwind_only_filled_leg_next_pnl": null
+    },
+    {
+      "event": "eurozone-annual-gdp-growth-2026",
+      "categories": [
+        "economy"
+      ],
+      "side": "yes",
+      "shares": 5,
+      "frame": 2,
+      "status": "priced",
+      "pnl": 0.00148,
+      "capital": 4.99852,
+      "stressed_pnl": -0.45196,
+      "one_missing_worst_hold_pnl": -4.99347,
+      "gross_at_least_one_each": false,
+      "next_quote_lag_seconds": 13.25,
+      "next_pnl": 0.00148,
+      "worst_buy_missing_leg_next_pnl": 0.00148,
+      "worst_unwind_only_filled_leg_next_pnl": null
+    },
+    {
+      "event": "eurozone-annual-gdp-growth-2026",
+      "categories": [
+        "economy"
+      ],
+      "side": "yes",
+      "shares": 5,
+      "frame": 3,
+      "status": "priced",
+      "pnl": 0.00148,
+      "capital": 4.99852,
+      "stressed_pnl": -0.45196,
+      "one_missing_worst_hold_pnl": -4.99347,
+      "gross_at_least_one_each": false,
+      "next_quote_lag_seconds": 16.25,
+      "next_pnl": 0.00148,
+      "worst_buy_missing_leg_next_pnl": 0.00148,
+      "worst_unwind_only_filled_leg_next_pnl": null
+    },
+    {
+      "event": "eurozone-annual-gdp-growth-2026",
+      "categories": [
+        "economy"
+      ],
+      "side": "yes",
+      "shares": 5,
+      "frame": 4,
+      "status": "priced",
+      "pnl": 0.00148,
+      "capital": 4.99852,
+      "stressed_pnl": -0.45196,
+      "one_missing_worst_hold_pnl": -4.99347,
+      "gross_at_least_one_each": false
+    },
+    {
+      "event": "eurozone-annual-gdp-growth-2026",
+      "categories": [
+        "economy"
+      ],
+      "side": "yes",
+      "shares": 10,
+      "frame": 0,
+      "status": "priced",
+      "pnl": 0.00296,
+      "capital": 9.99704,
+      "stressed_pnl": -0.90398,
+      "one_missing_worst_hold_pnl": -9.98694,
+      "gross_at_least_one_each": false,
+      "next_quote_lag_seconds": 16.43,
+      "next_pnl": 0.00296,
+      "worst_buy_missing_leg_next_pnl": 0.00296,
+      "worst_unwind_only_filled_leg_next_pnl": null
+    },
+    {
+      "event": "eurozone-annual-gdp-growth-2026",
+      "categories": [
+        "economy"
+      ],
+      "side": "yes",
+      "shares": 10,
+      "frame": 1,
+      "status": "priced",
+      "pnl": 0.00296,
+      "capital": 9.99704,
+      "stressed_pnl": -0.90398,
+      "one_missing_worst_hold_pnl": -9.98694,
+      "gross_at_least_one_each": false,
+      "next_quote_lag_seconds": 15.28,
+      "next_pnl": 0.00296,
+      "worst_buy_missing_leg_next_pnl": 0.00296,
+      "worst_unwind_only_filled_leg_next_pnl": null
+    },
+    {
+      "event": "eurozone-annual-gdp-growth-2026",
+      "categories": [
+        "economy"
+      ],
+      "side": "yes",
+      "shares": 10,
+      "frame": 2,
+      "status": "priced",
+      "pnl": 0.00296,
+      "capital": 9.99704,
+      "stressed_pnl": -0.90398,
+      "one_missing_worst_hold_pnl": -9.98694,
+      "gross_at_least_one_each": false,
+      "next_quote_lag_seconds": 13.25,
+      "next_pnl": 0.00296,
+      "worst_buy_missing_leg_next_pnl": 0.00296,
+      "worst_unwind_only_filled_leg_next_pnl": null
+    },
+    {
+      "event": "eurozone-annual-gdp-growth-2026",
+      "categories": [
+        "economy"
+      ],
+      "side": "yes",
+      "shares": 10,
+      "frame": 3,
+      "status": "priced",
+      "pnl": 0.00296,
+      "capital": 9.99704,
+      "stressed_pnl": -0.90398,
+      "one_missing_worst_hold_pnl": -9.98694,
+      "gross_at_least_one_each": false,
+      "next_quote_lag_seconds": 16.25,
+      "next_pnl": 0.00296,
+      "worst_buy_missing_leg_next_pnl": 0.00296,
+      "worst_unwind_only_filled_leg_next_pnl": null
+    },
+    {
+      "event": "eurozone-annual-gdp-growth-2026",
+      "categories": [
+        "economy"
+      ],
+      "side": "yes",
+      "shares": 10,
+      "frame": 4,
+      "status": "priced",
+      "pnl": 0.00296,
+      "capital": 9.99704,
+      "stressed_pnl": -0.90398,
+      "one_missing_worst_hold_pnl": -9.98694,
+      "gross_at_least_one_each": false
+    }
+  ],
+  "discovery_limit_per_tag": 60,
+  "discovery_offset_per_tag": 0
+}

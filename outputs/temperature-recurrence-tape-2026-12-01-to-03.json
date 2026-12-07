@@ -1,0 +1,331 @@
+{
+  "source": "https://www.polymarketexchange.com/files/time-and-sales/",
+  "start_eastern": "16:20:00",
+  "end_eastern": "16:40:00",
+  "rolling_window_seconds": [
+    1,
+    10,
+    60
+  ],
+  "shares_per_leg": 10,
+  "results": [
+    {
+      "day": "2026-12-01",
+      "all_exchange_prints": 114945,
+      "results": {
+        "temp-nychigh-2026-12-01": {
+          "prints": 0,
+          "windows": {
+            "1": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "10": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "60": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            }
+          }
+        },
+        "temp-mdwhigh-2026-12-01": {
+          "prints": 11,
+          "windows": {
+            "1": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "10": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "60": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            }
+          }
+        },
+        "temp-miahigh-2026-12-01": {
+          "prints": 0,
+          "windows": {
+            "1": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "10": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "60": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            }
+          }
+        },
+        "temp-laxhigh-2026-12-01": {
+          "prints": 0,
+          "windows": {
+            "1": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "10": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "60": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            }
+          }
+        },
+        "temp-sfohigh-2026-12-01": {
+          "prints": 36,
+          "windows": {
+            "1": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "10": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "60": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "day": "2026-12-02",
+      "all_exchange_prints": 110633,
+      "results": {
+        "temp-nychigh-2026-12-02": {
+          "prints": 0,
+          "windows": {
+            "1": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "10": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "60": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            }
+          }
+        },
+        "temp-mdwhigh-2026-12-02": {
+          "prints": 0,
+          "windows": {
+            "1": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "10": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "60": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            }
+          }
+        },
+        "temp-miahigh-2026-12-02": {
+          "prints": 0,
+          "windows": {
+            "1": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "10": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "60": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            }
+          }
+        },
+        "temp-laxhigh-2026-12-02": {
+          "prints": 2,
+          "windows": {
+            "1": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "10": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "60": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            }
+          }
+        },
+        "temp-sfohigh-2026-12-02": {
+          "prints": 2,
+          "windows": {
+            "1": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "10": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "60": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "day": "2026-12-03",
+      "all_exchange_prints": 95004,
+      "results": {
+        "temp-nychigh-2026-12-03": {
+          "prints": 0,
+          "windows": {
+            "1": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "10": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "60": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            }
+          }
+        },
+        "temp-mdwhigh-2026-12-03": {
+          "prints": 0,
+          "windows": {
+            "1": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "10": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "60": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            }
+          }
+        },
+        "temp-miahigh-2026-12-03": {
+          "prints": 6,
+          "windows": {
+            "1": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "10": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "60": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            }
+          }
+        },
+        "temp-laxhigh-2026-12-03": {
+          "prints": 10,
+          "windows": {
+            "1": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "10": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "60": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            }
+          }
+        },
+        "temp-sfohigh-2026-12-03": {
+          "prints": 24,
+          "windows": {
+            "1": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "10": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            },
+            "60": {
+              "priced_rolling_baskets": 0,
+              "best": null,
+              "first": {}
+            }
+          }
+        }
+      }
+    }
+  ]
+}

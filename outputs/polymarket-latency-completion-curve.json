@@ -1,0 +1,1134 @@
+{
+  "delays_ms": [
+    0,
+    5,
+    10,
+    20,
+    25,
+    35,
+    50,
+    75,
+    100,
+    150,
+    250,
+    500,
+    750,
+    1000
+  ],
+  "temperature_cases": [
+    {
+      "sample": "discovery",
+      "event": "temp-laxhigh-2026-11-08",
+      "signal": "2026-11-08T19:04:37.377793430Z",
+      "by_clock": {
+        "receive": {
+          "0": {
+            "legs": 6,
+            "floor_margin": 1.1699
+          },
+          "5": {
+            "legs": 6,
+            "floor_margin": 1.1699
+          },
+          "10": {
+            "legs": 6,
+            "floor_margin": 1.1699
+          },
+          "20": {
+            "legs": 6,
+            "floor_margin": 1.1699
+          },
+          "25": {
+            "legs": 6,
+            "floor_margin": 1.1699
+          },
+          "35": {
+            "legs": 6,
+            "floor_margin": 1.1499
+          },
+          "50": {
+            "legs": 6,
+            "floor_margin": 1.1499
+          },
+          "75": {
+            "legs": 6,
+            "floor_margin": 1.1499
+          },
+          "100": {
+            "legs": 6,
+            "floor_margin": 1.1499
+          },
+          "150": {
+            "legs": 6,
+            "floor_margin": 1.1499
+          },
+          "250": {
+            "legs": 6,
+            "floor_margin": 1.17
+          },
+          "500": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "750": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "1000": {
+            "legs": 5,
+            "floor_margin": null
+          }
+        },
+        "exchange": {
+          "0": {
+            "legs": 6,
+            "floor_margin": 1.1499
+          },
+          "5": {
+            "legs": 6,
+            "floor_margin": 1.1499
+          },
+          "10": {
+            "legs": 6,
+            "floor_margin": 1.1499
+          },
+          "20": {
+            "legs": 6,
+            "floor_margin": 1.1499
+          },
+          "25": {
+            "legs": 6,
+            "floor_margin": 1.1499
+          },
+          "35": {
+            "legs": 6,
+            "floor_margin": 1.1499
+          },
+          "50": {
+            "legs": 6,
+            "floor_margin": 1.1499
+          },
+          "75": {
+            "legs": 6,
+            "floor_margin": 1.1499
+          },
+          "100": {
+            "legs": 6,
+            "floor_margin": 1.1499
+          },
+          "150": {
+            "legs": 6,
+            "floor_margin": 1.1499
+          },
+          "250": {
+            "legs": 6,
+            "floor_margin": 1.1499
+          },
+          "500": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "750": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "1000": {
+            "legs": 5,
+            "floor_margin": null
+          }
+        }
+      }
+    },
+    {
+      "sample": "discovery",
+      "event": "temp-mdwhigh-2026-11-09",
+      "signal": "2026-11-09T19:07:01.044678903Z",
+      "by_clock": {
+        "receive": {
+          "0": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "5": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "10": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "20": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "25": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "35": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "50": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "75": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "100": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "150": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "250": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "500": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "750": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "1000": {
+            "legs": 5,
+            "floor_margin": null
+          }
+        },
+        "exchange": {
+          "0": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "5": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "10": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "20": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "25": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "35": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "50": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "75": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "100": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "150": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "250": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "500": {
+            "legs": 6,
+            "floor_margin": 0.59
+          },
+          "750": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "1000": {
+            "legs": 5,
+            "floor_margin": null
+          }
+        }
+      }
+    },
+    {
+      "sample": "discovery",
+      "event": "temp-nychigh-2026-11-08",
+      "signal": "2026-11-08T20:17:04.220341125Z",
+      "by_clock": {
+        "receive": {
+          "0": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "5": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "10": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "20": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "25": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "35": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "50": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "75": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "100": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "150": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "250": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "500": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "750": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "1000": {
+            "legs": 6,
+            "floor_margin": 1.1
+          }
+        },
+        "exchange": {
+          "0": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "5": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "10": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "20": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "25": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "35": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "50": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "75": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "100": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "150": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "250": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "500": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "750": {
+            "legs": 6,
+            "floor_margin": 1.1
+          },
+          "1000": {
+            "legs": 6,
+            "floor_margin": 1.1
+          }
+        }
+      }
+    },
+    {
+      "sample": "holdout",
+      "event": "temp-mdwhigh-2026-11-13",
+      "signal": "2026-11-13T20:19:01.156128735Z",
+      "by_clock": {
+        "receive": {
+          "0": {
+            "legs": 6,
+            "floor_margin": 3.2997
+          },
+          "5": {
+            "legs": 6,
+            "floor_margin": 3.2997
+          },
+          "10": {
+            "legs": 6,
+            "floor_margin": 3.2997
+          },
+          "20": {
+            "legs": 6,
+            "floor_margin": 3.2997
+          },
+          "25": {
+            "legs": 6,
+            "floor_margin": 3.2997
+          },
+          "35": {
+            "legs": 6,
+            "floor_margin": 3.2997
+          },
+          "50": {
+            "legs": 6,
+            "floor_margin": 3.2997
+          },
+          "75": {
+            "legs": 6,
+            "floor_margin": 3.2997
+          },
+          "100": {
+            "legs": 6,
+            "floor_margin": 3.2997
+          },
+          "150": {
+            "legs": 6,
+            "floor_margin": 3.29
+          },
+          "250": {
+            "legs": 6,
+            "floor_margin": 3.29
+          },
+          "500": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "750": {
+            "legs": 3,
+            "floor_margin": null
+          },
+          "1000": {
+            "legs": 3,
+            "floor_margin": null
+          }
+        },
+        "exchange": {
+          "0": {
+            "legs": 6,
+            "floor_margin": 3.2997
+          },
+          "5": {
+            "legs": 6,
+            "floor_margin": 3.2997
+          },
+          "10": {
+            "legs": 6,
+            "floor_margin": 3.2997
+          },
+          "20": {
+            "legs": 6,
+            "floor_margin": 3.2997
+          },
+          "25": {
+            "legs": 6,
+            "floor_margin": 3.2997
+          },
+          "35": {
+            "legs": 6,
+            "floor_margin": 3.29
+          },
+          "50": {
+            "legs": 6,
+            "floor_margin": 3.29
+          },
+          "75": {
+            "legs": 6,
+            "floor_margin": 3.29
+          },
+          "100": {
+            "legs": 6,
+            "floor_margin": 3.29
+          },
+          "150": {
+            "legs": 6,
+            "floor_margin": 3.29
+          },
+          "250": {
+            "legs": 6,
+            "floor_margin": 3.29
+          },
+          "500": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "750": {
+            "legs": 3,
+            "floor_margin": null
+          },
+          "1000": {
+            "legs": 3,
+            "floor_margin": null
+          }
+        }
+      }
+    },
+    {
+      "sample": "holdout",
+      "event": "temp-mdwhigh-2026-11-04",
+      "signal": "2026-11-04T06:05:07.421975454Z",
+      "by_clock": {
+        "receive": {
+          "0": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "5": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "10": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "20": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "25": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "35": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "50": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "75": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "100": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "150": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "250": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "500": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "750": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "1000": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          }
+        },
+        "exchange": {
+          "0": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "5": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "10": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "20": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "25": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "35": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "50": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "75": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "100": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "150": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "250": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "500": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "750": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          },
+          "1000": {
+            "legs": 6,
+            "floor_margin": 0.5525
+          }
+        }
+      }
+    },
+    {
+      "sample": "holdout",
+      "event": "temp-nychigh-2026-11-06",
+      "signal": "2026-11-06T11:53:04.560683260Z",
+      "by_clock": {
+        "receive": {
+          "0": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "5": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "10": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "20": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "25": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "35": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "50": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "75": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "100": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "150": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "250": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "500": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "750": {
+            "legs": 4,
+            "floor_margin": null
+          },
+          "1000": {
+            "legs": 4,
+            "floor_margin": null
+          }
+        },
+        "exchange": {
+          "0": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "5": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "10": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "20": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "25": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "35": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "50": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "75": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "100": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "150": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "250": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "500": {
+            "legs": 6,
+            "floor_margin": 1.35
+          },
+          "750": {
+            "legs": 4,
+            "floor_margin": null
+          },
+          "1000": {
+            "legs": 4,
+            "floor_margin": null
+          }
+        }
+      }
+    },
+    {
+      "sample": "holdout",
+      "event": "temp-sfohigh-2026-11-05",
+      "signal": "2026-11-05T22:43:26.606893695Z",
+      "by_clock": {
+        "receive": {
+          "0": {
+            "legs": 6,
+            "floor_margin": 0.25
+          },
+          "5": {
+            "legs": 6,
+            "floor_margin": 0.25
+          },
+          "10": {
+            "legs": 6,
+            "floor_margin": 0.25
+          },
+          "20": {
+            "legs": 6,
+            "floor_margin": 0.25
+          },
+          "25": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "35": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "50": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "75": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "100": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "150": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "250": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "500": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "750": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "1000": {
+            "legs": 5,
+            "floor_margin": null
+          }
+        },
+        "exchange": {
+          "0": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "5": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "10": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "20": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "25": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "35": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "50": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "75": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "100": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "150": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "250": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "500": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "750": {
+            "legs": 5,
+            "floor_margin": null
+          },
+          "1000": {
+            "legs": 5,
+            "floor_margin": null
+          }
+        }
+      }
+    }
+  ],
+  "temperature_counts": {
+    "discovery": {
+      "receive": {
+        "signals": 3,
+        "passes": {
+          "0": 3,
+          "5": 3,
+          "10": 3,
+          "20": 3,
+          "25": 3,
+          "35": 3,
+          "50": 3,
+          "75": 3,
+          "100": 3,
+          "150": 3,
+          "250": 3,
+          "500": 2,
+          "750": 1,
+          "1000": 1
+        }
+      },
+      "exchange": {
+        "signals": 3,
+        "passes": {
+          "0": 3,
+          "5": 3,
+          "10": 3,
+          "20": 3,
+          "25": 3,
+          "35": 3,
+          "50": 3,
+          "75": 3,
+          "100": 3,
+          "150": 3,
+          "250": 3,
+          "500": 2,
+          "750": 1,
+          "1000": 1
+        }
+      }
+    },
+    "holdout": {
+      "receive": {
+        "signals": 4,
+        "passes": {
+          "0": 4,
+          "5": 4,
+          "10": 4,
+          "20": 4,
+          "25": 3,
+          "35": 3,
+          "50": 3,
+          "75": 3,
+          "100": 3,
+          "150": 3,
+          "250": 3,
+          "500": 2,
+          "750": 1,
+          "1000": 1
+        }
+      },
+      "exchange": {
+        "signals": 4,
+        "passes": {
+          "0": 3,
+          "5": 3,
+          "10": 3,
+          "20": 3,
+          "25": 3,
+          "35": 3,
+          "50": 3,
+          "75": 3,
+          "100": 3,
+          "150": 3,
+          "250": 3,
+          "500": 2,
+          "750": 1,
+          "1000": 1
+        }
+      }
+    },
+    "combined": {
+      "receive": {
+        "signals": 7,
+        "passes": {
+          "0": 7,
+          "5": 7,
+          "10": 7,
+          "20": 7,
+          "25": 6,
+          "35": 6,
+          "50": 6,
+          "75": 6,
+          "100": 6,
+          "150": 6,
+          "250": 6,
+          "500": 4,
+          "750": 2,
+          "1000": 2
+        }
+      },
+      "exchange": {
+        "signals": 7,
+        "passes": {
+          "0": 6,
+          "5": 6,
+          "10": 6,
+          "20": 6,
+          "25": 6,
+          "35": 6,
+          "50": 6,
+          "75": 6,
+          "100": 6,
+          "150": 6,
+          "250": 6,
+          "500": 4,
+          "750": 2,
+          "1000": 2
+        }
+      }
+    }
+  },
+  "temperature_local_decision_ms": {
+    "n": 3500,
+    "min": 0.026,
+    "max": 0.062,
+    "p50": 0.033,
+    "p90": 0.048,
+    "p95": 0.049,
+    "p99": 0.051
+  },
+  "nba": {
+    "game": "nba-ind-chi-2026-11-28",
+    "shares": 58,
+    "by_clock": {
+      "receive": {
+        "0": {
+          "legs": 2,
+          "margin": 0.2949299999999937
+        },
+        "5": {
+          "legs": 2,
+          "margin": 0.2949299999999937
+        },
+        "10": {
+          "legs": 2,
+          "margin": 0.2949299999999937
+        },
+        "20": {
+          "legs": 2,
+          "margin": 0.2949299999999937
+        },
+        "25": {
+          "legs": 2,
+          "margin": 0.2949299999999937
+        },
+        "35": {
+          "legs": 2,
+          "margin": 0.2949299999999937
+        },
+        "50": {
+          "legs": 2,
+          "margin": 0.2949299999999937
+        },
+        "75": {
+          "legs": 1,
+          "margin": null
+        },
+        "100": {
+          "legs": 1,
+          "margin": null
+        },
+        "150": {
+          "legs": 1,
+          "margin": null
+        },
+        "250": {
+          "legs": 1,
+          "margin": null
+        },
+        "500": {
+          "legs": 1,
+          "margin": null
+        },
+        "750": {
+          "legs": 1,
+          "margin": null
+        },
+        "1000": {
+          "legs": 1,
+          "margin": null
+        }
+      },
+      "exchange": {
+        "0": {
+          "legs": 2,
+          "margin": 0.2949299999999937
+        },
+        "5": {
+          "legs": 2,
+          "margin": 0.2949299999999937
+        },
+        "10": {
+          "legs": 2,
+          "margin": 0.2949299999999937
+        },
+        "20": {
+          "legs": 2,
+          "margin": 0.2949299999999937
+        },
+        "25": {
+          "legs": 2,
+          "margin": 0.2949299999999937
+        },
+        "35": {
+          "legs": 1,
+          "margin": null
+        },
+        "50": {
+          "legs": 1,
+          "margin": null
+        },
+        "75": {
+          "legs": 1,
+          "margin": null
+        },
+        "100": {
+          "legs": 1,
+          "margin": null
+        },
+        "150": {
+          "legs": 1,
+          "margin": null
+        },
+        "250": {
+          "legs": 1,
+          "margin": null
+        },
+        "500": {
+          "legs": 1,
+          "margin": null
+        },
+        "750": {
+          "legs": 1,
+          "margin": null
+        },
+        "1000": {
+          "legs": 1,
+          "margin": null
+        }
+      }
+    }
+  }
+}

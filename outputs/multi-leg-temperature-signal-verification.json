@@ -1,0 +1,461 @@
+[
+  {
+    "event": "temp-laxhigh-2026-11-08",
+    "rule": "all_yes/standard/updated_within_60s/0.25",
+    "signal": "2026-11-08T19:04:37.377793430Z",
+    "legs": [
+      {
+        "slug": "tc-temp-laxhigh-2026-11-08-gte81lt82f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": null
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-11-08-lt81f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": null
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-11-08-gte83lt84f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.12
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-11-08-gte85lt86f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.2801
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-11-08-gte89f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": false,
+        "unwind_pnl": -0.26
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-11-08-gte87lt88f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.64
+      }
+    ],
+    "worst_priced_proper_subset_unwind": -1.3001
+  },
+  {
+    "event": "temp-laxhigh-2026-11-10",
+    "rule": "all_no/rebate_sensitivity/updated_within_60s/0.25",
+    "signal": "2026-11-10T11:45:05.587644506Z",
+    "legs": [
+      {
+        "slug": "tc-temp-laxhigh-2026-11-10-gte84lt85f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.3019
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-11-10-gte86lt87f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.493
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-11-10-gte82lt83f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.16
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-11-10-gte88f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.224
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-11-10-gte80lt81f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.109
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-11-10-lt80f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.1094
+      }
+    ],
+    "worst_priced_proper_subset_unwind": -1.2883
+  },
+  {
+    "event": "temp-mdwhigh-2026-11-08",
+    "rule": "all_no/rebate_sensitivity/updated_within_60s/0.25",
+    "signal": "2026-11-08T16:23:12.401797841Z",
+    "legs": [
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-08-gte61lt62f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.202
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-08-gte59lt60f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": false,
+        "unwind_pnl": -0.296
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-08-gte57lt58f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.133
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-08-gte63lt64f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.109
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-08-gte65f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.106
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-08-lt57f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.106
+      }
+    ],
+    "worst_priced_proper_subset_unwind": -0.846
+  },
+  {
+    "event": "temp-mdwhigh-2026-11-08",
+    "rule": "two_no/standard/updated_within_60s/0.25",
+    "signal": "2026-11-08T22:17:04.784201727Z",
+    "legs": [
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-08-gte59lt60f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.38
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-08-gte61lt62f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": false,
+        "unwind_pnl": 0.75
+      }
+    ],
+    "worst_priced_proper_subset_unwind": -0.38
+  },
+  {
+    "event": "temp-mdwhigh-2026-11-09",
+    "rule": "three_no/rebate_sensitivity/updated_within_60s/0.25",
+    "signal": "2026-11-09T11:42:46.109778193Z",
+    "legs": [
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-09-gte60lt61f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.202
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-09-gte62lt63f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.19
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-09-gte58lt59f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.157
+      }
+    ],
+    "worst_priced_proper_subset_unwind": -0.392
+  },
+  {
+    "event": "temp-mdwhigh-2026-11-09",
+    "rule": "all_yes/standard/updated_within_60s/0.25",
+    "signal": "2026-11-09T19:07:01.044678903Z",
+    "legs": [
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-09-gte66f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": null
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-09-lt58f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": null
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-09-gte58lt59f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.12
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-09-gte64lt65f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": null
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-09-gte62lt63f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": false,
+        "unwind_pnl": null
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-09-gte60lt61f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.62
+      }
+    ],
+    "worst_priced_proper_subset_unwind": -0.74
+  },
+  {
+    "event": "temp-mdwhigh-2026-11-10",
+    "rule": "all_no/rebate_sensitivity/updated_within_60s/0.25",
+    "signal": "2026-11-10T08:01:43.151479818Z",
+    "legs": [
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-10-gte63lt64f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.196
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-10-gte67f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.19
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-10-gte65lt66f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.184
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-10-gte61lt62f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.836
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-10-gte59lt60f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.324
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-10-lt59f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.5149
+      }
+    ],
+    "worst_priced_proper_subset_unwind": -2.0609
+  },
+  {
+    "event": "temp-miahigh-2026-11-10",
+    "rule": "three_no/rebate_sensitivity/updated_within_60s/0.25",
+    "signal": "2026-11-10T08:41:22.634769970Z",
+    "legs": [
+      {
+        "slug": "tc-temp-miahigh-2026-11-10-gte85lt86f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.896
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-11-10-gte83lt84f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.287
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-11-10-gte87f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.154
+      }
+    ],
+    "worst_priced_proper_subset_unwind": -1.183
+  },
+  {
+    "event": "temp-nychigh-2026-11-08",
+    "rule": "all_yes/standard/updated_within_60s/0.25",
+    "signal": "2026-11-08T20:17:04.220341125Z",
+    "legs": [
+      {
+        "slug": "tc-temp-nychigh-2026-11-08-gte58lt59f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": null
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-11-08-gte64lt65f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": null
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-11-08-gte66f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": null
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-11-08-lt58f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": null
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-11-08-gte62lt63f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.45
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-11-08-gte60lt61f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -2.08
+      }
+    ],
+    "worst_priced_proper_subset_unwind": -2.5300000000000002
+  },
+  {
+    "event": "temp-sfohigh-2026-11-10",
+    "rule": "all_no/rebate_sensitivity/updated_within_60s/0.25",
+    "signal": "2026-11-10T20:18:34.182695389Z",
+    "legs": [
+      {
+        "slug": "tc-temp-sfohigh-2026-11-10-gte73lt74f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.302
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-11-10-gte71lt72f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.302
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-11-10-gte69lt70f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.4267
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-11-10-gte75lt76f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.121
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-11-10-lt69f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.109
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-11-10-gte77f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -0.106
+      }
+    ],
+    "worst_priced_proper_subset_unwind": -1.2607
+  },
+  {
+    "event": "temp-sfohigh-2026-11-11",
+    "rule": "three_no/rebate_sensitivity/updated_within_60s/0.25",
+    "signal": "2026-11-11T21:48:29.802564919Z",
+    "legs": [
+      {
+        "slug": "tc-temp-sfohigh-2026-11-11-lt71f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": false,
+        "unwind_pnl": -1.102
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-11-11-gte71lt72f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": true,
+        "unwind_pnl": -2.0413
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-11-11-gte73lt74f",
+        "crossed_initial": false,
+        "crossed_after_one_second": false,
+        "one_second_entry_depth": false,
+        "unwind_pnl": -2.5677
+      }
+    ],
+    "worst_priced_proper_subset_unwind": -4.609
+  }
+]

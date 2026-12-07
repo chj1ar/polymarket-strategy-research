@@ -1,0 +1,5189 @@
+[
+ {
+  "game": "nba-orl-was-2026-11-28",
+  "pairs": [
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-4pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-5pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-3pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-6pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-2pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-7pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-1pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-8pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-9pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-10pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-home-1pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-12pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-home-3pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-14pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-home-5pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-16pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-home-7pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-18pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-home-9pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-20pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-home-11pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-22pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-home-13pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-24pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-home-15pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-26pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-home-17pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-28pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-home-19pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-30pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-home-21pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-away-32pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-orl-was-2026-11-28-spread-home-23pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   }
+  ]
+ },
+ {
+  "game": "nba-bkn-cha-2026-11-28",
+  "pairs": [
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-6pt5",
+    "time_ms": {
+     "missing_ask": 426875,
+     "covered": 162928,
+     "missing_depth": 146,
+     "small_top": 51
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-5pt5",
+    "time_ms": {
+     "missing_ask": 457284,
+     "covered": 132628,
+     "missing_depth": 88
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-7pt5",
+    "time_ms": {
+     "missing_ask": 559877,
+     "covered": 30123
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-4pt5",
+    "time_ms": {
+     "missing_ask": 432528,
+     "covered": 157275,
+     "missing_depth": 81,
+     "small_top": 116
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-8pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-3pt5",
+    "time_ms": {
+     "missing_ask": 466666,
+     "covered": 123280,
+     "missing_depth": 54
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-9pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-2pt5",
+    "time_ms": {
+     "missing_ask": 131425,
+     "covered": 452483,
+     "missing_depth": 142,
+     "small_top": 5950
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-10pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-1pt5",
+    "time_ms": {
+     "missing_ask": 439642,
+     "covered": 150249,
+     "missing_depth": 109
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-11pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-12pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-away-1pt5",
+    "time_ms": {
+     "covered": 587300,
+     "small_top": 2258,
+     "missing_depth": 442
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-14pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-away-3pt5",
+    "time_ms": {
+     "covered": 553844,
+     "small_top": 2258,
+     "missing_depth": 415,
+     "missing_ask": 33483
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-16pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-away-5pt5",
+    "time_ms": {
+     "covered": 359707,
+     "missing_depth": 187,
+     "small_top": 2217,
+     "missing_ask": 227889
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-18pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-away-7pt5",
+    "time_ms": {
+     "small_top": 313464,
+     "missing_depth": 110,
+     "covered": 32515,
+     "missing_ask": 243911
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-20pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-away-9pt5",
+    "time_ms": {
+     "covered": 204108,
+     "small_top": 2217,
+     "missing_ask": 383631,
+     "missing_depth": 44
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-22pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-away-11pt5",
+    "time_ms": {
+     "covered": 58860,
+     "small_top": 2217,
+     "missing_depth": 29,
+     "missing_ask": 528894
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-24pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-away-13pt5",
+    "time_ms": {
+     "covered": 8315,
+     "small_top": 2217,
+     "missing_depth": 3,
+     "missing_ask": 579465
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-26pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-away-15pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-28pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-away-17pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-30pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-away-19pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-32pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-away-21pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-bkn-cha-2026-11-28-spread-home-34pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   }
+  ]
+ },
+ {
+  "game": "nba-ind-chi-2026-11-28",
+  "pairs": [
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-2pt5",
+    "time_ms": {
+     "covered": 589570,
+     "missing_depth": 260,
+     "small_top": 170
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-1pt5",
+    "time_ms": {
+     "covered": 589569,
+     "missing_depth": 261,
+     "small_top": 170
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-3pt5",
+    "time_ms": {
+     "covered": 589583,
+     "missing_depth": 239,
+     "small_top": 178
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-4pt5",
+    "time_ms": {
+     "covered": 589639,
+     "missing_depth": 191,
+     "small_top": 170
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-5pt5",
+    "time_ms": {
+     "covered": 589658,
+     "missing_depth": 185,
+     "small_top": 157
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-away-1pt5",
+    "time_ms": {
+     "covered": 588951,
+     "missing_depth": 323,
+     "small_top": 726
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {
+     "top": [
+      {
+       "start": 1795922294597,
+       "end": 1795922294653,
+       "entry": [
+        0.46,
+        0.51,
+        1769.57,
+        58.0,
+        0.025425000000000128
+       ],
+       "peak": [
+        0.46,
+        0.51,
+        1769.57,
+        58.0,
+        0.025425000000000128
+       ]
+      }
+     ],
+     "cash_top": [
+      {
+       "start": 1795922294597,
+       "end": 1795922294653,
+       "entry": [
+        0.46,
+        0.51,
+        1769.57,
+        58.0,
+        0.025425000000000128
+       ],
+       "peak": [
+        0.46,
+        0.51,
+        1769.57,
+        58.0,
+        0.025425000000000128
+       ]
+      }
+     ],
+     "sweep": [
+      {
+       "start": 1795922294597,
+       "end": 1795922294653,
+       "entry": [
+        0.46,
+        0.51,
+        0.2949299999999937,
+        58.0,
+        58.0
+       ],
+       "peak": [
+        0.46,
+        0.51,
+        0.2949299999999937,
+        58.0,
+        58.0
+       ]
+      }
+     ],
+     "cash_only": [
+      {
+       "start": 1795922294597,
+       "end": 1795922294684,
+       "entry": [
+        0.46,
+        0.51,
+        0.2949299999999937,
+        58.0,
+        58.0
+       ],
+       "peak": [
+        0.46,
+        0.51,
+        0.2949299999999937,
+        58.0,
+        58.0
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-6pt5",
+    "time_ms": {
+     "covered": 450057,
+     "missing_depth": 158,
+     "small_top": 121,
+     "missing_ask": 139664
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-away-2pt5",
+    "time_ms": {
+     "covered": 589040,
+     "missing_depth": 298,
+     "small_top": 662
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-7pt5",
+    "time_ms": {
+     "covered": 402903,
+     "missing_depth": 70,
+     "small_top": 121,
+     "missing_ask": 186906
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-away-3pt5",
+    "time_ms": {
+     "covered": 589060,
+     "missing_depth": 278,
+     "small_top": 662
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-8pt5",
+    "time_ms": {
+     "covered": 347994,
+     "missing_depth": 61,
+     "missing_ask": 241830,
+     "small_top": 115
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-away-5pt5",
+    "time_ms": {
+     "covered": 587446,
+     "missing_depth": 309,
+     "small_top": 662,
+     "missing_ask": 1583
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-10pt5",
+    "time_ms": {
+     "missing_ask": 534444,
+     "covered": 55512,
+     "small_top": 6,
+     "missing_depth": 38
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-away-7pt5",
+    "time_ms": {
+     "covered": 589110,
+     "missing_depth": 228,
+     "small_top": 662
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-12pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-away-9pt5",
+    "time_ms": {
+     "covered": 477195,
+     "missing_depth": 170,
+     "small_top": 97,
+     "missing_ask": 112538
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-14pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-away-11pt5",
+    "time_ms": {
+     "covered": 55683,
+     "missing_depth": 8,
+     "missing_ask": 534309
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-16pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-away-13pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-18pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-away-15pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-20pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-away-17pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-22pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-away-19pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-24pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-away-21pt5",
+    "time_ms": {
+     "missing_ask": 587486,
+     "covered": 2513,
+     "missing_depth": 1
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-26pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-away-23pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-28pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-away-25pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-ind-chi-2026-11-28-spread-home-30pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   }
+  ]
+ },
+ {
+  "game": "nba-okc-mil-2026-11-28",
+  "pairs": [
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-11pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-12pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-10pt5",
+    "time_ms": {
+     "missing_ask": 484674,
+     "covered": 105291,
+     "missing_depth": 35
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-13pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-9pt5",
+    "time_ms": {
+     "small_top": 23077,
+     "covered": 195733,
+     "missing_depth": 29,
+     "missing_ask": 371161
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-14pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-8pt5",
+    "time_ms": {
+     "covered": 378497,
+     "missing_depth": 45,
+     "missing_ask": 211458
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-15pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-7pt5",
+    "time_ms": {
+     "covered": 184345,
+     "missing_depth": 21,
+     "missing_ask": 405634
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-16pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-6pt5",
+    "time_ms": {
+     "covered": 341775,
+     "missing_depth": 62,
+     "missing_ask": 248163
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {
+     "top": [
+      {
+       "start": 1795922215836,
+       "end": 1795922255000,
+       "entry": [
+        0.001,
+        0.998,
+        171133.18,
+        20.0,
+        0.004251250000000003
+       ],
+       "peak": [
+        0.001,
+        0.998,
+        171133.18,
+        20.0,
+        0.004251250000000003
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-17pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-5pt5",
+    "time_ms": {
+     "covered": 240956,
+     "missing_depth": 41,
+     "small_top": 443,
+     "missing_ask": 348560
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-19pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-3pt5",
+    "time_ms": {
+     "covered": 509645,
+     "missing_depth": 96,
+     "missing_ask": 80259
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {
+     "top": [
+      {
+       "start": 1795922055399,
+       "end": 1795922056240,
+       "entry": [
+        0.009,
+        0.99,
+        1356.95,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        1356.95,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922056240,
+       "end": 1795922056447,
+       "entry": [
+        0.008,
+        0.99,
+        1206.95,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        1206.95,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922056447,
+       "end": 1795922056630,
+       "entry": [
+        0.007,
+        0.99,
+        1056.95,
+        9.59,
+        0.010787250000000009
+       ],
+       "peak": [
+        0.007,
+        0.99,
+        1056.95,
+        9.59,
+        0.010787250000000009
+       ]
+      },
+      {
+       "start": 1795922056630,
+       "end": 1795922056848,
+       "entry": [
+        0.008,
+        0.99,
+        5.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        5.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922056848,
+       "end": 1795922058328,
+       "entry": [
+        0.007,
+        0.99,
+        1056.95,
+        9.59,
+        0.010787250000000009
+       ],
+       "peak": [
+        0.007,
+        0.99,
+        1056.95,
+        9.59,
+        0.010787250000000009
+       ]
+      },
+      {
+       "start": 1795922058328,
+       "end": 1795922058337,
+       "entry": [
+        0.008,
+        0.99,
+        5.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        5.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922058337,
+       "end": 1795922060209,
+       "entry": [
+        0.006,
+        0.99,
+        893.95,
+        9.59,
+        0.016034000000000014
+       ],
+       "peak": [
+        0.006,
+        0.99,
+        893.95,
+        9.59,
+        0.016034000000000014
+       ]
+      },
+      {
+       "start": 1795922060272,
+       "end": 1795922060398,
+       "entry": [
+        0.009,
+        0.99,
+        847.28,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        847.28,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922060629,
+       "end": 1795922060777,
+       "entry": [
+        0.009,
+        0.99,
+        450.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        450.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922060808,
+       "end": 1795922061324,
+       "entry": [
+        0.008,
+        0.99,
+        300.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        300.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922061522,
+       "end": 1795922061650,
+       "entry": [
+        0.009,
+        0.99,
+        450.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        450.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922061786,
+       "end": 1795922061978,
+       "entry": [
+        0.009,
+        0.99,
+        338.89,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        338.89,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922061987,
+       "end": 1795922062156,
+       "entry": [
+        0.008,
+        0.99,
+        188.89,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        188.89,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922062156,
+       "end": 1795922062894,
+       "entry": [
+        0.007,
+        0.99,
+        38.89,
+        9.59,
+        0.010787250000000009
+       ],
+       "peak": [
+        0.007,
+        0.99,
+        38.89,
+        9.59,
+        0.010787250000000009
+       ]
+      },
+      {
+       "start": 1795922063081,
+       "end": 1795922063231,
+       "entry": [
+        0.009,
+        0.99,
+        338.89,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        338.89,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922063392,
+       "end": 1795922063592,
+       "entry": [
+        0.009,
+        0.99,
+        300.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        300.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922063602,
+       "end": 1795922063746,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922063886,
+       "end": 1795922065915,
+       "entry": [
+        0.009,
+        0.99,
+        300.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        300.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922066168,
+       "end": 1795922066338,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922066481,
+       "end": 1795922066608,
+       "entry": [
+        0.009,
+        0.99,
+        300.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        300.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922066620,
+       "end": 1795922066759,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922067111,
+       "end": 1795922067241,
+       "entry": [
+        0.009,
+        0.99,
+        300.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        300.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922067273,
+       "end": 1795922067499,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922067669,
+       "end": 1795922067799,
+       "entry": [
+        0.009,
+        0.99,
+        300.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        300.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922067799,
+       "end": 1795922067941,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922068119,
+       "end": 1795922068248,
+       "entry": [
+        0.009,
+        0.99,
+        300.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        300.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922068261,
+       "end": 1795922068407,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922068551,
+       "end": 1795922068804,
+       "entry": [
+        0.009,
+        0.99,
+        300.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        300.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922068814,
+       "end": 1795922070921,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922070921,
+       "end": 1795922071394,
+       "entry": [
+        0.009,
+        0.99,
+        100.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        100.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922071394,
+       "end": 1795922071541,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922071541,
+       "end": 1795922071676,
+       "entry": [
+        0.009,
+        0.99,
+        100.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        100.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922071677,
+       "end": 1795922071842,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922071842,
+       "end": 1795922072032,
+       "entry": [
+        0.009,
+        0.99,
+        120.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        120.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922072032,
+       "end": 1795922072206,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922072206,
+       "end": 1795922072381,
+       "entry": [
+        0.009,
+        0.99,
+        120.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        120.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922072381,
+       "end": 1795922072604,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922072604,
+       "end": 1795922072928,
+       "entry": [
+        0.009,
+        0.99,
+        120.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        120.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922072928,
+       "end": 1795922073117,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922073117,
+       "end": 1795922073289,
+       "entry": [
+        0.009,
+        0.99,
+        120.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        120.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922073289,
+       "end": 1795922073562,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922073562,
+       "end": 1795922073874,
+       "entry": [
+        0.009,
+        0.99,
+        120.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        120.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922073878,
+       "end": 1795922074020,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922074020,
+       "end": 1795922074334,
+       "entry": [
+        0.009,
+        0.99,
+        2120.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2120.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922074334,
+       "end": 1795922074478,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922074478,
+       "end": 1795922074604,
+       "entry": [
+        0.009,
+        0.99,
+        2120.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2120.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922074604,
+       "end": 1795922074740,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922074740,
+       "end": 1795922074923,
+       "entry": [
+        0.009,
+        0.99,
+        2120.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2120.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922074923,
+       "end": 1795922075120,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922075120,
+       "end": 1795922075319,
+       "entry": [
+        0.009,
+        0.99,
+        2120.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2120.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922075319,
+       "end": 1795922075542,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922075542,
+       "end": 1795922075626,
+       "entry": [
+        0.009,
+        0.99,
+        2120.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2120.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922075626,
+       "end": 1795922083229,
+       "entry": [
+        0.007,
+        0.99,
+        6.0,
+        9.59,
+        0.010787250000000009
+       ],
+       "peak": [
+        0.007,
+        0.99,
+        6.0,
+        9.59,
+        0.010787250000000009
+       ]
+      },
+      {
+       "start": 1795922083229,
+       "end": 1795922083285,
+       "entry": [
+        0.009,
+        0.99,
+        2026.84,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2026.84,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922083286,
+       "end": 1795922083431,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922083431,
+       "end": 1795922083572,
+       "entry": [
+        0.009,
+        0.99,
+        2026.84,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2026.84,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922083572,
+       "end": 1795922083734,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922083734,
+       "end": 1795922083764,
+       "entry": [
+        0.009,
+        0.99,
+        2026.84,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2026.84,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922083764,
+       "end": 1795922084585,
+       "entry": [
+        0.005,
+        0.99,
+        20.0,
+        9.59,
+        0.02128125000000002
+       ],
+       "peak": [
+        0.005,
+        0.99,
+        20.0,
+        9.59,
+        0.02128125000000002
+       ]
+      },
+      {
+       "start": 1795922084585,
+       "end": 1795922084624,
+       "entry": [
+        0.009,
+        0.99,
+        2026.84,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2026.84,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922084625,
+       "end": 1795922084783,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922084783,
+       "end": 1795922084930,
+       "entry": [
+        0.009,
+        0.99,
+        2006.84,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2006.84,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922084930,
+       "end": 1795922085076,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922085076,
+       "end": 1795922085270,
+       "entry": [
+        0.009,
+        0.99,
+        2006.84,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2006.84,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922085270,
+       "end": 1795922085433,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922085433,
+       "end": 1795922085605,
+       "entry": [
+        0.009,
+        0.99,
+        2006.84,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2006.84,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922085605,
+       "end": 1795922098795,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922098795,
+       "end": 1795922099628,
+       "entry": [
+        0.007,
+        0.99,
+        1439.39,
+        9.59,
+        0.010787250000000009
+       ],
+       "peak": [
+        0.007,
+        0.99,
+        1439.39,
+        9.59,
+        0.010787250000000009
+       ]
+      },
+      {
+       "start": 1795922099628,
+       "end": 1795922099652,
+       "entry": [
+        0.009,
+        0.99,
+        4001.84,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        4001.84,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922099652,
+       "end": 1795922099665,
+       "entry": [
+        0.008,
+        0.99,
+        69.86,
+        9.59,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        69.86,
+        9.59,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922099665,
+       "end": 1795922099847,
+       "entry": [
+        0.009,
+        0.99,
+        3063.93,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        3063.93,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922109966,
+       "end": 1795922113659,
+       "entry": [
+        0.006,
+        0.99,
+        12598.23,
+        9.59,
+        0.016034000000000014
+       ],
+       "peak": [
+        0.006,
+        0.99,
+        12598.23,
+        9.59,
+        0.016034000000000014
+       ]
+      },
+      {
+       "start": 1795922116205,
+       "end": 1795922116351,
+       "entry": [
+        0.009,
+        0.99,
+        80.0,
+        9.59,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        80.0,
+        9.59,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922118160,
+       "end": 1795922121662,
+       "entry": [
+        0.007,
+        0.99,
+        10.0,
+        9.59,
+        0.010787250000000009
+       ],
+       "peak": [
+        0.007,
+        0.99,
+        10.0,
+        9.59,
+        0.010787250000000009
+       ]
+      },
+      {
+       "start": 1795922121662,
+       "end": 1795922129049,
+       "entry": [
+        0.006,
+        0.99,
+        6.0,
+        9.59,
+        0.016034000000000014
+       ],
+       "peak": [
+        0.006,
+        0.99,
+        6.0,
+        9.59,
+        0.016034000000000014
+       ]
+      },
+      {
+       "start": 1795922129049,
+       "end": 1795922129399,
+       "entry": [
+        0.007,
+        0.99,
+        4934.67,
+        9.59,
+        0.010787250000000009
+       ],
+       "peak": [
+        0.007,
+        0.99,
+        4934.67,
+        9.59,
+        0.010787250000000009
+       ]
+      },
+      {
+       "start": 1795922129399,
+       "end": 1795922137613,
+       "entry": [
+        0.006,
+        0.99,
+        125.0,
+        9.59,
+        0.016034000000000014
+       ],
+       "peak": [
+        0.006,
+        0.99,
+        125.0,
+        9.59,
+        0.016034000000000014
+       ]
+      },
+      {
+       "start": 1795922137614,
+       "end": 1795922147965,
+       "entry": [
+        0.005,
+        0.99,
+        170.0,
+        9.59,
+        0.02128125000000002
+       ],
+       "peak": [
+        0.005,
+        0.99,
+        170.0,
+        9.59,
+        0.02128125000000002
+       ]
+      },
+      {
+       "start": 1795922147965,
+       "end": 1795922150326,
+       "entry": [
+        0.004,
+        0.99,
+        28.0,
+        9.59,
+        0.026529000000000025
+       ],
+       "peak": [
+        0.004,
+        0.99,
+        28.0,
+        9.59,
+        0.026529000000000025
+       ]
+      },
+      {
+       "start": 1795922150326,
+       "end": 1795922153209,
+       "entry": [
+        0.005,
+        0.99,
+        184.9,
+        9.59,
+        0.02128125000000002
+       ],
+       "peak": [
+        0.005,
+        0.99,
+        184.9,
+        9.59,
+        0.02128125000000002
+       ]
+      },
+      {
+       "start": 1795922153216,
+       "end": 1795922157552,
+       "entry": [
+        0.004,
+        0.99,
+        15000.0,
+        9.59,
+        0.026529000000000025
+       ],
+       "peak": [
+        0.004,
+        0.99,
+        15000.0,
+        9.59,
+        0.026529000000000025
+       ]
+      },
+      {
+       "start": 1795922157552,
+       "end": 1795922166201,
+       "entry": [
+        0.003,
+        0.99,
+        1881.22,
+        9.59,
+        0.03177725000000003
+       ],
+       "peak": [
+        0.003,
+        0.99,
+        1881.22,
+        9.59,
+        0.03177725000000003
+       ]
+      },
+      {
+       "start": 1795922166201,
+       "end": 1795922173383,
+       "entry": [
+        0.002,
+        0.99,
+        31974.28,
+        9.59,
+        0.03702600000000003
+       ],
+       "peak": [
+        0.002,
+        0.99,
+        31974.28,
+        9.59,
+        0.03702600000000003
+       ]
+      },
+      {
+       "start": 1795922173383,
+       "end": 1795922173512,
+       "entry": [
+        0.005,
+        0.99,
+        1537.5,
+        9.59,
+        0.02128125000000002
+       ],
+       "peak": [
+        0.005,
+        0.99,
+        1537.5,
+        9.59,
+        0.02128125000000002
+       ]
+      },
+      {
+       "start": 1795922173512,
+       "end": 1795922174741,
+       "entry": [
+        0.004,
+        0.99,
+        80.0,
+        9.59,
+        0.026529000000000025
+       ],
+       "peak": [
+        0.004,
+        0.99,
+        80.0,
+        9.59,
+        0.026529000000000025
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-21pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-1pt5",
+    "time_ms": {
+     "covered": 515647,
+     "missing_depth": 119,
+     "missing_ask": 74234
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {
+     "top": [
+      {
+       "start": 1795922055399,
+       "end": 1795922056240,
+       "entry": [
+        0.009,
+        0.99,
+        1356.95,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        1356.95,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922056240,
+       "end": 1795922056447,
+       "entry": [
+        0.008,
+        0.99,
+        1206.95,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        1206.95,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922056447,
+       "end": 1795922056630,
+       "entry": [
+        0.007,
+        0.99,
+        1056.95,
+        5.0,
+        0.010787250000000009
+       ],
+       "peak": [
+        0.007,
+        0.99,
+        1056.95,
+        5.0,
+        0.010787250000000009
+       ]
+      },
+      {
+       "start": 1795922056630,
+       "end": 1795922056848,
+       "entry": [
+        0.008,
+        0.99,
+        5.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        5.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922056848,
+       "end": 1795922058328,
+       "entry": [
+        0.007,
+        0.99,
+        1056.95,
+        5.0,
+        0.010787250000000009
+       ],
+       "peak": [
+        0.007,
+        0.99,
+        1056.95,
+        5.0,
+        0.010787250000000009
+       ]
+      },
+      {
+       "start": 1795922058328,
+       "end": 1795922058337,
+       "entry": [
+        0.008,
+        0.99,
+        5.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        5.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922058337,
+       "end": 1795922060209,
+       "entry": [
+        0.006,
+        0.99,
+        893.95,
+        5.0,
+        0.016034000000000014
+       ],
+       "peak": [
+        0.006,
+        0.99,
+        893.95,
+        5.0,
+        0.016034000000000014
+       ]
+      },
+      {
+       "start": 1795922060272,
+       "end": 1795922060398,
+       "entry": [
+        0.009,
+        0.99,
+        847.28,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        847.28,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922060629,
+       "end": 1795922060777,
+       "entry": [
+        0.009,
+        0.99,
+        450.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        450.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922060808,
+       "end": 1795922061324,
+       "entry": [
+        0.008,
+        0.99,
+        300.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        300.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922061522,
+       "end": 1795922061650,
+       "entry": [
+        0.009,
+        0.99,
+        450.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        450.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922061786,
+       "end": 1795922061978,
+       "entry": [
+        0.009,
+        0.99,
+        338.89,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        338.89,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922061987,
+       "end": 1795922062156,
+       "entry": [
+        0.008,
+        0.99,
+        188.89,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        188.89,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922062156,
+       "end": 1795922062894,
+       "entry": [
+        0.007,
+        0.99,
+        38.89,
+        5.0,
+        0.010787250000000009
+       ],
+       "peak": [
+        0.007,
+        0.99,
+        38.89,
+        5.0,
+        0.010787250000000009
+       ]
+      },
+      {
+       "start": 1795922063081,
+       "end": 1795922063231,
+       "entry": [
+        0.009,
+        0.99,
+        338.89,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        338.89,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922063392,
+       "end": 1795922063592,
+       "entry": [
+        0.009,
+        0.99,
+        300.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        300.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922063602,
+       "end": 1795922063746,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922063886,
+       "end": 1795922065915,
+       "entry": [
+        0.009,
+        0.99,
+        300.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        300.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922066168,
+       "end": 1795922066338,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922066481,
+       "end": 1795922066608,
+       "entry": [
+        0.009,
+        0.99,
+        300.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        300.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922066620,
+       "end": 1795922066759,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922067111,
+       "end": 1795922067241,
+       "entry": [
+        0.009,
+        0.99,
+        300.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        300.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922067273,
+       "end": 1795922067499,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922067669,
+       "end": 1795922067799,
+       "entry": [
+        0.009,
+        0.99,
+        300.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        300.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922067799,
+       "end": 1795922067941,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922068119,
+       "end": 1795922068248,
+       "entry": [
+        0.009,
+        0.99,
+        300.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        300.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922068261,
+       "end": 1795922068407,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922068551,
+       "end": 1795922068804,
+       "entry": [
+        0.009,
+        0.99,
+        300.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        300.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922068814,
+       "end": 1795922070921,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922070921,
+       "end": 1795922071394,
+       "entry": [
+        0.009,
+        0.99,
+        100.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        100.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922071394,
+       "end": 1795922071541,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922071541,
+       "end": 1795922071676,
+       "entry": [
+        0.009,
+        0.99,
+        100.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        100.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922071677,
+       "end": 1795922071842,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922071842,
+       "end": 1795922072032,
+       "entry": [
+        0.009,
+        0.99,
+        120.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        120.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922072032,
+       "end": 1795922072206,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922072206,
+       "end": 1795922072381,
+       "entry": [
+        0.009,
+        0.99,
+        120.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        120.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922072381,
+       "end": 1795922072604,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922072604,
+       "end": 1795922072928,
+       "entry": [
+        0.009,
+        0.99,
+        120.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        120.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922072928,
+       "end": 1795922073117,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922073117,
+       "end": 1795922073289,
+       "entry": [
+        0.009,
+        0.99,
+        120.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        120.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922073289,
+       "end": 1795922073562,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922073562,
+       "end": 1795922073874,
+       "entry": [
+        0.009,
+        0.99,
+        120.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        120.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922073878,
+       "end": 1795922074020,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922074020,
+       "end": 1795922074334,
+       "entry": [
+        0.009,
+        0.99,
+        2120.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2120.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922074334,
+       "end": 1795922074478,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922074478,
+       "end": 1795922074604,
+       "entry": [
+        0.009,
+        0.99,
+        2120.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2120.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922074604,
+       "end": 1795922074740,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922074740,
+       "end": 1795922074923,
+       "entry": [
+        0.009,
+        0.99,
+        2120.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2120.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922074923,
+       "end": 1795922075120,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922075120,
+       "end": 1795922075319,
+       "entry": [
+        0.009,
+        0.99,
+        2120.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2120.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922075319,
+       "end": 1795922075542,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922075542,
+       "end": 1795922075626,
+       "entry": [
+        0.009,
+        0.99,
+        2120.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2120.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922075626,
+       "end": 1795922083229,
+       "entry": [
+        0.007,
+        0.99,
+        6.0,
+        5.0,
+        0.010787250000000009
+       ],
+       "peak": [
+        0.007,
+        0.99,
+        6.0,
+        5.0,
+        0.010787250000000009
+       ]
+      },
+      {
+       "start": 1795922083229,
+       "end": 1795922083285,
+       "entry": [
+        0.009,
+        0.99,
+        2026.84,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2026.84,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922083286,
+       "end": 1795922083431,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922083431,
+       "end": 1795922083572,
+       "entry": [
+        0.009,
+        0.99,
+        2026.84,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2026.84,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922083572,
+       "end": 1795922083734,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922083734,
+       "end": 1795922083764,
+       "entry": [
+        0.009,
+        0.99,
+        2026.84,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2026.84,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922083764,
+       "end": 1795922084585,
+       "entry": [
+        0.005,
+        0.99,
+        20.0,
+        5.0,
+        0.02128125000000002
+       ],
+       "peak": [
+        0.005,
+        0.99,
+        20.0,
+        5.0,
+        0.02128125000000002
+       ]
+      },
+      {
+       "start": 1795922084585,
+       "end": 1795922084624,
+       "entry": [
+        0.009,
+        0.99,
+        2026.84,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2026.84,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922084625,
+       "end": 1795922084783,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922084783,
+       "end": 1795922084930,
+       "entry": [
+        0.009,
+        0.99,
+        2006.84,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2006.84,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922084930,
+       "end": 1795922085076,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922085076,
+       "end": 1795922085270,
+       "entry": [
+        0.009,
+        0.99,
+        2006.84,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2006.84,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922085270,
+       "end": 1795922085433,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922085433,
+       "end": 1795922085605,
+       "entry": [
+        0.009,
+        0.99,
+        2006.84,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        2006.84,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922085605,
+       "end": 1795922098795,
+       "entry": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        150.0,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922098795,
+       "end": 1795922099628,
+       "entry": [
+        0.007,
+        0.99,
+        1439.39,
+        5.0,
+        0.010787250000000009
+       ],
+       "peak": [
+        0.007,
+        0.99,
+        1439.39,
+        5.0,
+        0.010787250000000009
+       ]
+      },
+      {
+       "start": 1795922099628,
+       "end": 1795922099652,
+       "entry": [
+        0.009,
+        0.99,
+        4001.84,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        4001.84,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922099652,
+       "end": 1795922099665,
+       "entry": [
+        0.008,
+        0.99,
+        69.86,
+        5.0,
+        0.005541000000000006
+       ],
+       "peak": [
+        0.008,
+        0.99,
+        69.86,
+        5.0,
+        0.005541000000000006
+       ]
+      },
+      {
+       "start": 1795922099665,
+       "end": 1795922099847,
+       "entry": [
+        0.009,
+        0.99,
+        3063.93,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        3063.93,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922109966,
+       "end": 1795922113659,
+       "entry": [
+        0.006,
+        0.99,
+        12598.23,
+        5.0,
+        0.016034000000000014
+       ],
+       "peak": [
+        0.006,
+        0.99,
+        12598.23,
+        5.0,
+        0.016034000000000014
+       ]
+      },
+      {
+       "start": 1795922116205,
+       "end": 1795922116351,
+       "entry": [
+        0.009,
+        0.99,
+        80.0,
+        5.0,
+        0.00029525000000000243
+       ],
+       "peak": [
+        0.009,
+        0.99,
+        80.0,
+        5.0,
+        0.00029525000000000243
+       ]
+      },
+      {
+       "start": 1795922118160,
+       "end": 1795922121662,
+       "entry": [
+        0.007,
+        0.99,
+        10.0,
+        5.0,
+        0.010787250000000009
+       ],
+       "peak": [
+        0.007,
+        0.99,
+        10.0,
+        5.0,
+        0.010787250000000009
+       ]
+      },
+      {
+       "start": 1795922121662,
+       "end": 1795922129049,
+       "entry": [
+        0.006,
+        0.99,
+        6.0,
+        5.0,
+        0.016034000000000014
+       ],
+       "peak": [
+        0.006,
+        0.99,
+        6.0,
+        5.0,
+        0.016034000000000014
+       ]
+      },
+      {
+       "start": 1795922129049,
+       "end": 1795922129399,
+       "entry": [
+        0.007,
+        0.99,
+        4934.67,
+        5.0,
+        0.010787250000000009
+       ],
+       "peak": [
+        0.007,
+        0.99,
+        4934.67,
+        5.0,
+        0.010787250000000009
+       ]
+      },
+      {
+       "start": 1795922129399,
+       "end": 1795922137613,
+       "entry": [
+        0.006,
+        0.99,
+        125.0,
+        5.0,
+        0.016034000000000014
+       ],
+       "peak": [
+        0.006,
+        0.99,
+        125.0,
+        5.0,
+        0.016034000000000014
+       ]
+      },
+      {
+       "start": 1795922137614,
+       "end": 1795922147965,
+       "entry": [
+        0.005,
+        0.99,
+        170.0,
+        5.0,
+        0.02128125000000002
+       ],
+       "peak": [
+        0.005,
+        0.99,
+        170.0,
+        5.0,
+        0.02128125000000002
+       ]
+      },
+      {
+       "start": 1795922147965,
+       "end": 1795922150326,
+       "entry": [
+        0.004,
+        0.99,
+        28.0,
+        5.0,
+        0.026529000000000025
+       ],
+       "peak": [
+        0.004,
+        0.99,
+        28.0,
+        5.0,
+        0.026529000000000025
+       ]
+      },
+      {
+       "start": 1795922150326,
+       "end": 1795922153209,
+       "entry": [
+        0.005,
+        0.99,
+        184.9,
+        5.0,
+        0.02128125000000002
+       ],
+       "peak": [
+        0.005,
+        0.99,
+        184.9,
+        5.0,
+        0.02128125000000002
+       ]
+      },
+      {
+       "start": 1795922153216,
+       "end": 1795922157552,
+       "entry": [
+        0.004,
+        0.99,
+        15000.0,
+        5.0,
+        0.026529000000000025
+       ],
+       "peak": [
+        0.004,
+        0.99,
+        15000.0,
+        5.0,
+        0.026529000000000025
+       ]
+      },
+      {
+       "start": 1795922157552,
+       "end": 1795922166201,
+       "entry": [
+        0.003,
+        0.99,
+        1881.22,
+        5.0,
+        0.03177725000000003
+       ],
+       "peak": [
+        0.003,
+        0.99,
+        1881.22,
+        5.0,
+        0.03177725000000003
+       ]
+      },
+      {
+       "start": 1795922166201,
+       "end": 1795922173383,
+       "entry": [
+        0.002,
+        0.99,
+        31974.28,
+        5.0,
+        0.03702600000000003
+       ],
+       "peak": [
+        0.002,
+        0.99,
+        31974.28,
+        5.0,
+        0.03702600000000003
+       ]
+      },
+      {
+       "start": 1795922173383,
+       "end": 1795922173512,
+       "entry": [
+        0.005,
+        0.99,
+        1537.5,
+        5.0,
+        0.02128125000000002
+       ],
+       "peak": [
+        0.005,
+        0.99,
+        1537.5,
+        5.0,
+        0.02128125000000002
+       ]
+      },
+      {
+       "start": 1795922173512,
+       "end": 1795922174987,
+       "entry": [
+        0.004,
+        0.99,
+        80.0,
+        5.0,
+        0.026529000000000025
+       ],
+       "peak": [
+        0.004,
+        0.99,
+        80.0,
+        5.0,
+        0.026529000000000025
+       ]
+      },
+      {
+       "start": 1795922174987,
+       "end": 1795922176144,
+       "entry": [
+        0.003,
+        0.99,
+        20.0,
+        5.0,
+        0.03177725000000003
+       ],
+       "peak": [
+        0.003,
+        0.99,
+        20.0,
+        5.0,
+        0.03177725000000003
+       ]
+      },
+      {
+       "start": 1795922176145,
+       "end": 1795922180766,
+       "entry": [
+        0.001,
+        0.99,
+        66578.04,
+        5.0,
+        0.042275250000000035
+       ],
+       "peak": [
+        0.001,
+        0.99,
+        66578.04,
+        5.0,
+        0.042275250000000035
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-23pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-25pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-home-2pt5",
+    "time_ms": {
+     "covered": 494385,
+     "missing_depth": 279,
+     "small_top": 42,
+     "missing_ask": 95294
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-27pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-home-4pt5",
+    "time_ms": {
+     "covered": 494393,
+     "missing_depth": 271,
+     "small_top": 42,
+     "missing_ask": 95294
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-29pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-home-6pt5",
+    "time_ms": {
+     "covered": 494263,
+     "missing_depth": 393,
+     "small_top": 50,
+     "missing_ask": 95294
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-31pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-home-8pt5",
+    "time_ms": {
+     "covered": 483384,
+     "missing_depth": 250,
+     "missing_ask": 106324,
+     "small_top": 42
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-33pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-home-10pt5",
+    "time_ms": {
+     "covered": 263267,
+     "missing_ask": 326660,
+     "missing_depth": 39,
+     "small_top": 34
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-35pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-home-12pt5",
+    "time_ms": {
+     "covered": 60347,
+     "missing_ask": 529653
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-37pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-home-14pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-away-39pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-okc-mil-2026-11-28-spread-home-16pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   }
+  ]
+ },
+ {
+  "game": "nba-phi-hou-2026-11-28",
+  "pairs": [
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-12pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-11pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-13pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-10pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-14pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-9pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-15pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-8pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-16pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-7pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-17pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-6pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-18pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-4pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-20pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-2pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-22pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-24pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-away-1pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-26pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-away-3pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-28pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-away-5pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-30pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-away-7pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-32pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-away-9pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-34pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-away-11pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-36pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-away-13pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-38pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-away-15pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   },
+   {
+    "market": "nba-phi-hou-2026-11-28-spread-home-40pt5",
+    "time_ms": {
+     "missing_ask": 590000
+    },
+    "seen_in_hour": [
+     true,
+     true
+    ],
+    "runs": {}
+   }
+  ]
+ }
+]

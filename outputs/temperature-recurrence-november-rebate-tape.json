@@ -1,0 +1,101 @@
+{
+  "temp-mdwhigh-2026-11-09": {
+    "at": "2026-11-09T11:42:46.109778193Z",
+    "file": "20261109-time-and-sales.csv",
+    "legs": [
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-09-gte60lt61f",
+        "all_prints_within_60_seconds": 1,
+        "compatible_quantity": {
+          "1": 0.01,
+          "10": 0.01,
+          "60": 0.01
+        }
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-09-gte62lt63f",
+        "all_prints_within_60_seconds": 1,
+        "compatible_quantity": {
+          "1": 0.01,
+          "10": 0.01,
+          "60": 0.01
+        }
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-11-09-gte58lt59f",
+        "all_prints_within_60_seconds": 1,
+        "compatible_quantity": {
+          "1": 0.01,
+          "10": 0.01,
+          "60": 0.01
+        }
+      }
+    ]
+  },
+  "temp-miahigh-2026-11-10": {
+    "at": "2026-11-10T08:41:22.288734358Z",
+    "file": "20261110-time-and-sales.csv",
+    "legs": [
+      {
+        "slug": "tc-temp-miahigh-2026-11-10-gte85lt86f",
+        "all_prints_within_60_seconds": 1,
+        "compatible_quantity": {
+          "1": 0.0,
+          "10": 0.0,
+          "60": 6.66
+        }
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-11-10-gte83lt84f",
+        "all_prints_within_60_seconds": 8,
+        "compatible_quantity": {
+          "1": 0.0,
+          "10": 0.0,
+          "60": 6.66
+        }
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-11-10-gte87f",
+        "all_prints_within_60_seconds": 4,
+        "compatible_quantity": {
+          "1": 0.0,
+          "10": 0.0,
+          "60": 3.8
+        }
+      }
+    ]
+  },
+  "temp-sfohigh-2026-11-11": {
+    "at": "2026-11-11T21:48:29.802564919Z",
+    "file": "20261111-time-and-sales.csv",
+    "legs": [
+      {
+        "slug": "tc-temp-sfohigh-2026-11-11-lt71f",
+        "all_prints_within_60_seconds": 0,
+        "compatible_quantity": {
+          "1": 0.0,
+          "10": 0.0,
+          "60": 0.0
+        }
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-11-11-gte71lt72f",
+        "all_prints_within_60_seconds": 1,
+        "compatible_quantity": {
+          "1": 10.99,
+          "10": 10.99,
+          "60": 10.99
+        }
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-11-11-gte73lt74f",
+        "all_prints_within_60_seconds": 1,
+        "compatible_quantity": {
+          "1": 0.0,
+          "10": 0.0,
+          "60": 0.0
+        }
+      }
+    ]
+  }
+}

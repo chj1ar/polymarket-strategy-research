@@ -1,0 +1,374 @@
+{
+  "games_scanned": 5,
+  "pairs_screened": 168,
+  "signals": [
+    {
+      "game": "nba-ind-chi-2026-11-28",
+      "market": "nba-ind-chi-2026-11-28-spread-away-1pt5",
+      "start_ms": 1795922294597,
+      "quoted_window_ms": 56,
+      "results": [
+        {
+          "shares": 5,
+          "delay_per_leg_ms": 0,
+          "first": "moneyline",
+          "quoted_floor_pnl": 0.025425,
+          "hedge_floor_pnl": 0.025425,
+          "unwind_pnl": -0.2237,
+          "hold_pnl_at_settlement": -2.3621,
+          "hold_worst_pnl": -2.3621,
+          "status": "profitable_hedge_displayed"
+        },
+        {
+          "shares": 5,
+          "delay_per_leg_ms": 25,
+          "first": "moneyline",
+          "quoted_floor_pnl": 0.025425,
+          "hedge_floor_pnl": 0.025425,
+          "unwind_pnl": -0.2237,
+          "hold_pnl_at_settlement": -2.3621,
+          "hold_worst_pnl": -2.3621,
+          "status": "profitable_hedge_displayed"
+        },
+        {
+          "shares": 5,
+          "delay_per_leg_ms": 50,
+          "first": "moneyline",
+          "quoted_floor_pnl": 0.025425,
+          "hedge_floor_pnl": -0.8165,
+          "unwind_pnl": -0.2237,
+          "hold_pnl_at_settlement": -2.3621,
+          "hold_worst_pnl": -2.3621,
+          "status": "second_leg_misses_profit_limit"
+        },
+        {
+          "shares": 5,
+          "delay_per_leg_ms": 100,
+          "first": "moneyline",
+          "quoted_floor_pnl": 0.025425,
+          "hedge_floor_pnl": -0.668975,
+          "unwind_pnl": -0.273375,
+          "hold_pnl_at_settlement": -2.3621,
+          "hold_worst_pnl": -2.3621,
+          "status": "second_leg_misses_profit_limit"
+        },
+        {
+          "shares": 5,
+          "delay_per_leg_ms": 250,
+          "first": "moneyline",
+          "quoted_floor_pnl": 0.025425,
+          "hedge_floor_pnl": -0.7182,
+          "unwind_pnl": -0.273375,
+          "hold_pnl_at_settlement": -2.3621,
+          "hold_worst_pnl": -2.3621,
+          "status": "second_leg_misses_profit_limit"
+        },
+        {
+          "shares": 5,
+          "delay_per_leg_ms": 1000,
+          "first": "moneyline",
+          "quoted_floor_pnl": 0.025425,
+          "hedge_floor_pnl": -0.765075,
+          "unwind_pnl": -0.1232,
+          "hold_pnl_at_settlement": -2.2616,
+          "hold_worst_pnl": -2.2616,
+          "status": "second_leg_misses_profit_limit"
+        },
+        {
+          "shares": 5,
+          "delay_per_leg_ms": 0,
+          "first": "spread",
+          "quoted_floor_pnl": 0.025425,
+          "hedge_floor_pnl": 0.025425,
+          "unwind_pnl": -0.573375,
+          "hold_pnl_at_settlement": 2.387525,
+          "hold_worst_pnl": -2.612475,
+          "status": "profitable_hedge_displayed"
+        },
+        {
+          "shares": 5,
+          "delay_per_leg_ms": 25,
+          "first": "spread",
+          "quoted_floor_pnl": 0.025425,
+          "hedge_floor_pnl": 0.025425,
+          "unwind_pnl": -0.573375,
+          "hold_pnl_at_settlement": 2.387525,
+          "hold_worst_pnl": -2.612475,
+          "status": "profitable_hedge_displayed"
+        },
+        {
+          "shares": 5,
+          "delay_per_leg_ms": 50,
+          "first": "spread",
+          "quoted_floor_pnl": 0.025425,
+          "hedge_floor_pnl": 0.025425,
+          "unwind_pnl": 0.125925,
+          "hold_pnl_at_settlement": 2.387525,
+          "hold_worst_pnl": -2.612475,
+          "status": "profitable_hedge_displayed"
+        },
+        {
+          "shares": 5,
+          "delay_per_leg_ms": 100,
+          "first": "spread",
+          "quoted_floor_pnl": 0.025425,
+          "status": "entry_misses"
+        },
+        {
+          "shares": 5,
+          "delay_per_leg_ms": 250,
+          "first": "spread",
+          "quoted_floor_pnl": 0.025425,
+          "status": "entry_misses"
+        },
+        {
+          "shares": 5,
+          "delay_per_leg_ms": 1000,
+          "first": "spread",
+          "quoted_floor_pnl": 0.025425,
+          "status": "entry_misses"
+        },
+        {
+          "shares": 25,
+          "delay_per_leg_ms": 0,
+          "first": "moneyline",
+          "quoted_floor_pnl": 0.127125,
+          "hedge_floor_pnl": 0.127125,
+          "unwind_pnl": -1.1185,
+          "hold_pnl_at_settlement": -11.8105,
+          "hold_worst_pnl": -11.8105,
+          "status": "profitable_hedge_displayed"
+        },
+        {
+          "shares": 25,
+          "delay_per_leg_ms": 25,
+          "first": "moneyline",
+          "quoted_floor_pnl": 0.127125,
+          "hedge_floor_pnl": 0.127125,
+          "unwind_pnl": -1.1185,
+          "hold_pnl_at_settlement": -11.8105,
+          "hold_worst_pnl": -11.8105,
+          "status": "profitable_hedge_displayed"
+        },
+        {
+          "shares": 25,
+          "delay_per_leg_ms": 50,
+          "first": "moneyline",
+          "quoted_floor_pnl": 0.127125,
+          "hedge_floor_pnl": -4.0825,
+          "unwind_pnl": -1.1185,
+          "hold_pnl_at_settlement": -11.8105,
+          "hold_worst_pnl": -11.8105,
+          "status": "second_leg_misses_profit_limit"
+        },
+        {
+          "shares": 25,
+          "delay_per_leg_ms": 100,
+          "first": "moneyline",
+          "quoted_floor_pnl": 0.127125,
+          "hedge_floor_pnl": -3.934975,
+          "unwind_pnl": -1.366875,
+          "hold_pnl_at_settlement": -11.8105,
+          "hold_worst_pnl": -11.8105,
+          "status": "second_leg_misses_profit_limit"
+        },
+        {
+          "shares": 25,
+          "delay_per_leg_ms": 250,
+          "first": "moneyline",
+          "quoted_floor_pnl": 0.127125,
+          "hedge_floor_pnl": -4.3766,
+          "unwind_pnl": -1.366875,
+          "hold_pnl_at_settlement": -11.8105,
+          "hold_worst_pnl": -11.8105,
+          "status": "second_leg_misses_profit_limit"
+        },
+        {
+          "shares": 25,
+          "delay_per_leg_ms": 1000,
+          "first": "moneyline",
+          "quoted_floor_pnl": 0.127125,
+          "hedge_floor_pnl": -3.825375,
+          "unwind_pnl": -0.616,
+          "hold_pnl_at_settlement": -11.308,
+          "hold_worst_pnl": -11.308,
+          "status": "second_leg_misses_profit_limit"
+        },
+        {
+          "shares": 25,
+          "delay_per_leg_ms": 0,
+          "first": "spread",
+          "quoted_floor_pnl": 0.127125,
+          "hedge_floor_pnl": 0.127125,
+          "unwind_pnl": -2.866875,
+          "hold_pnl_at_settlement": 11.937625,
+          "hold_worst_pnl": -13.062375,
+          "status": "profitable_hedge_displayed"
+        },
+        {
+          "shares": 25,
+          "delay_per_leg_ms": 25,
+          "first": "spread",
+          "quoted_floor_pnl": 0.127125,
+          "hedge_floor_pnl": 0.127125,
+          "unwind_pnl": -2.866875,
+          "hold_pnl_at_settlement": 11.937625,
+          "hold_worst_pnl": -13.062375,
+          "status": "profitable_hedge_displayed"
+        },
+        {
+          "shares": 25,
+          "delay_per_leg_ms": 50,
+          "first": "spread",
+          "quoted_floor_pnl": 0.127125,
+          "hedge_floor_pnl": 0.127125,
+          "unwind_pnl": -1.170375,
+          "hold_pnl_at_settlement": 11.937625,
+          "hold_worst_pnl": -13.062375,
+          "status": "profitable_hedge_displayed"
+        },
+        {
+          "shares": 25,
+          "delay_per_leg_ms": 100,
+          "first": "spread",
+          "quoted_floor_pnl": 0.127125,
+          "status": "entry_misses"
+        },
+        {
+          "shares": 25,
+          "delay_per_leg_ms": 250,
+          "first": "spread",
+          "quoted_floor_pnl": 0.127125,
+          "status": "entry_misses"
+        },
+        {
+          "shares": 25,
+          "delay_per_leg_ms": 1000,
+          "first": "spread",
+          "quoted_floor_pnl": 0.127125,
+          "status": "entry_misses"
+        },
+        {
+          "shares": 58,
+          "delay_per_leg_ms": 0,
+          "first": "moneyline",
+          "quoted_floor_pnl": 0.29493,
+          "hedge_floor_pnl": 0.29493,
+          "unwind_pnl": -2.59492,
+          "hold_pnl_at_settlement": -27.40036,
+          "hold_worst_pnl": -27.40036,
+          "status": "profitable_hedge_displayed"
+        },
+        {
+          "shares": 58,
+          "delay_per_leg_ms": 25,
+          "first": "moneyline",
+          "quoted_floor_pnl": 0.29493,
+          "hedge_floor_pnl": 0.29493,
+          "unwind_pnl": -2.59492,
+          "hold_pnl_at_settlement": -27.40036,
+          "hold_worst_pnl": -27.40036,
+          "status": "profitable_hedge_displayed"
+        },
+        {
+          "shares": 58,
+          "delay_per_leg_ms": 50,
+          "first": "moneyline",
+          "quoted_floor_pnl": 0.29493,
+          "hedge_floor_pnl": -9.4714,
+          "unwind_pnl": -2.59492,
+          "hold_pnl_at_settlement": -27.40036,
+          "hold_worst_pnl": -27.40036,
+          "status": "second_leg_misses_profit_limit"
+        },
+        {
+          "shares": 58,
+          "delay_per_leg_ms": 100,
+          "first": "moneyline",
+          "quoted_floor_pnl": 0.29493,
+          "hedge_floor_pnl": -9.323875,
+          "unwind_pnl": -3.17115,
+          "hold_pnl_at_settlement": -27.40036,
+          "hold_worst_pnl": -27.40036,
+          "status": "second_leg_misses_profit_limit"
+        },
+        {
+          "shares": 58,
+          "delay_per_leg_ms": 250,
+          "first": "moneyline",
+          "quoted_floor_pnl": 0.29493,
+          "hedge_floor_pnl": -10.41296,
+          "unwind_pnl": -3.17115,
+          "hold_pnl_at_settlement": -27.40036,
+          "hold_worst_pnl": -27.40036,
+          "status": "second_leg_misses_profit_limit"
+        },
+        {
+          "shares": 58,
+          "delay_per_leg_ms": 1000,
+          "first": "moneyline",
+          "quoted_floor_pnl": 0.29493,
+          "hedge_floor_pnl": -8.87487,
+          "unwind_pnl": -1.573972,
+          "hold_pnl_at_settlement": -26.23456,
+          "hold_worst_pnl": -26.23456,
+          "status": "second_leg_misses_profit_limit"
+        },
+        {
+          "shares": 58,
+          "delay_per_leg_ms": 0,
+          "first": "spread",
+          "quoted_floor_pnl": 0.29493,
+          "hedge_floor_pnl": 0.29493,
+          "unwind_pnl": -10.38275,
+          "hold_pnl_at_settlement": 27.69529,
+          "hold_worst_pnl": -30.30471,
+          "status": "profitable_hedge_displayed"
+        },
+        {
+          "shares": 58,
+          "delay_per_leg_ms": 25,
+          "first": "spread",
+          "quoted_floor_pnl": 0.29493,
+          "hedge_floor_pnl": 0.29493,
+          "unwind_pnl": -10.197975,
+          "hold_pnl_at_settlement": 27.69529,
+          "hold_worst_pnl": -30.30471,
+          "status": "profitable_hedge_displayed"
+        },
+        {
+          "shares": 58,
+          "delay_per_leg_ms": 50,
+          "first": "spread",
+          "quoted_floor_pnl": 0.29493,
+          "hedge_floor_pnl": 0.29493,
+          "unwind_pnl": -4.29927,
+          "hold_pnl_at_settlement": 27.69529,
+          "hold_worst_pnl": -30.30471,
+          "status": "profitable_hedge_displayed"
+        },
+        {
+          "shares": 58,
+          "delay_per_leg_ms": 100,
+          "first": "spread",
+          "quoted_floor_pnl": 0.29493,
+          "status": "entry_misses"
+        },
+        {
+          "shares": 58,
+          "delay_per_leg_ms": 250,
+          "first": "spread",
+          "quoted_floor_pnl": 0.29493,
+          "status": "entry_misses"
+        },
+        {
+          "shares": 58,
+          "delay_per_leg_ms": 1000,
+          "first": "spread",
+          "quoted_floor_pnl": 0.29493,
+          "status": "entry_misses"
+        }
+      ]
+    }
+  ]
+}

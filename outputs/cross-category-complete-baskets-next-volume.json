@@ -1,0 +1,1039 @@
+{
+  "venue": "Polymarket International",
+  "sampled_events": 93,
+  "discovery": {
+    "politics": {
+      "augmented_group": 21,
+      "eligible": 11,
+      "missing_negative_risk": 46,
+      "incomplete_or_nontrading_group": 1,
+      "group_size": 1
+    },
+    "economy": {
+      "eligible": 45,
+      "augmented_group": 6,
+      "missing_negative_risk": 29
+    },
+    "crypto": {
+      "augmented_group": 3,
+      "missing_negative_risk": 68,
+      "eligible": 9
+    },
+    "sports": {
+      "missing_negative_risk": 60,
+      "eligible": 12,
+      "augmented_group": 3,
+      "group_size": 5
+    },
+    "esports": {
+      "missing_negative_risk": 55,
+      "augmented_group": 25
+    },
+    "weather": {
+      "augmented_group": 72,
+      "missing_negative_risk": 4,
+      "incomplete_or_nontrading_group": 1,
+      "eligible": 3
+    },
+    "tech": {
+      "augmented_group": 27,
+      "missing_negative_risk": 43,
+      "eligible": 5,
+      "incomplete_or_nontrading_group": 4,
+      "group_size": 1
+    },
+    "culture": {},
+    "finance": {
+      "missing_negative_risk": 65,
+      "eligible": 10,
+      "augmented_group": 4,
+      "incomplete_or_nontrading_group": 1
+    },
+    "geopolitics": {
+      "missing_negative_risk": 73,
+      "augmented_group": 4,
+      "eligible": 2,
+      "incomplete_or_nontrading_group": 1
+    }
+  },
+  "event_universe": [
+    {
+      "slug": "andy-beshear-2028-election-exact-outcome",
+      "title": "Andy Beshear 2028 election exact outcome?",
+      "categories": [
+        "politics"
+      ]
+    },
+    {
+      "slug": "donald-trump-of-truth-social-posts-december-1-december-8-2026",
+      "title": "Donald Trump # Truth Social posts December 1 - December 8, 2026?",
+      "categories": [
+        "politics"
+      ]
+    },
+    {
+      "slug": "which-coalition-will-form-the-next-swedish-government",
+      "title": "Which coalition will form the next Swedish government?",
+      "categories": [
+        "politics"
+      ]
+    },
+    {
+      "slug": "republican-nomination-odds-runner-up-on-december-31",
+      "title": "Republican nomination odds runner-up on December 31?",
+      "categories": [
+        "politics"
+      ]
+    },
+    {
+      "slug": "which-of-these-people-will-be-impeached-first-by-the-end-of-2027",
+      "title": "Which of these people will be impeached first by the end of 2027?",
+      "categories": [
+        "politics"
+      ]
+    },
+    {
+      "slug": "democratic-2028-presidential-odds-on-december-4",
+      "title": "Democratic 2028 presidential odds on December 4?",
+      "categories": [
+        "politics"
+      ]
+    },
+    {
+      "slug": "donald-trump-of-truth-social-posts-december-4-december-11-2026",
+      "title": "Donald Trump # Truth Social posts December 4 - December 11, 2026?",
+      "categories": [
+        "politics"
+      ]
+    },
+    {
+      "slug": "how-many-of-the-6-canadian-federal-by-elections-on-december-7-will-the-liberals-win",
+      "title": "How many of the 6 Canadian federal by-elections on December 7 will the Liberals win?",
+      "categories": [
+        "politics"
+      ]
+    },
+    {
+      "slug": "serbia-presidential-election-first-round-radomir-saicic-vote-share",
+      "title": "Serbia Presidential Election First Round: Sai\u010di\u0107 Vote Share?",
+      "categories": [
+        "politics"
+      ]
+    },
+    {
+      "slug": "next-israeli-government-of-seats",
+      "title": "Next Israeli government # of seats?",
+      "categories": [
+        "politics",
+        "geopolitics"
+      ]
+    },
+    {
+      "slug": "2027-french-presidential-election-attal-vs-philippe",
+      "title": "2027 French Presidential Election: Attal vs Philippe",
+      "categories": [
+        "politics"
+      ]
+    },
+    {
+      "slug": "how-many-us-births-in-2026-20261026033533965",
+      "title": "How many US births in 2026?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "fed-decisions-dec-mar",
+      "title": "Fed decisions December 2026 to March 2027?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "ecb-interest-rates-march-2027",
+      "title": "ECB Interest Rates: March 2027",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "bank-of-england-decision-in-february-2027",
+      "title": "Bank of England Decision in February?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "what-will-the-median-home-value-in-the-us-be-on-december-31",
+      "title": "What will the median home value in the US be on December 31?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "argentina-official-usd-exchange-rate-end-of-2026",
+      "title": "Argentina Official USD Exchange Rate end of 2026?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "reserve-bank-of-india-decision-in-december-2026",
+      "title": "Reserve Bank of India decision in December",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "south-african-reserve-bank-decision-in-january-2027",
+      "title": "South African Reserve Bank Decision in January?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "argentina-annual-inflation-2026",
+      "title": "Argentina Annual Inflation 2026",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "central-bank-of-chile-decision-in-april-2027",
+      "title": "Central Bank of Chile Decision in April?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "november-inflation-china-monthly-20261209",
+      "title": "November Inflation China - Monthly",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "november-2026-unemployment-rate-canada",
+      "title": "November 2026 Unemployment Rate - Canada",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "avgpt-of-ships-transiting-bab-el-mandeb-strait-end-of-november",
+      "title": "Avg. # of ships transiting Bab el-Mandeb Strait end of November?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "university-of-michigan-consumer-sentiment-december-2026",
+      "title": "University of Michigan Consumer Sentiment - December 2026",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "elon-musk-net-worth-on-december-31-2026",
+      "title": "Elon Musk Net Worth on December 31, 2026?",
+      "categories": [
+        "economy",
+        "tech"
+      ]
+    },
+    {
+      "slug": "what-will-the-median-home-value-in-the-san-francisco-metro-area-be-on-december-31",
+      "title": "What will the median home value in the SF Metro area be on December 31?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "central-bank-of-chile-decision-in-december-2026",
+      "title": "Central Bank of Chile decision in December",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "core-pce-yoy-november-2026",
+      "title": "Core PCE YoY - November 2026",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "reserve-bank-of-new-zealand-decision-in-february-2027",
+      "title": "Reserve Bank of New Zealand Decision in February?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "reserve-bank-of-australia-decision-in-february-2027",
+      "title": "Reserve Bank of Australia Decision in February?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "reserve-bank-of-new-zealand-decision-in-march-2027",
+      "title": "Reserve Bank of New Zealand Decision in March?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "core-cpi-yoy-november-2026",
+      "title": "Core CPI YoY - November 2026",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "china-annual-gdp-growth-2026",
+      "title": "China Annual GDP Growth 2026",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "japan-core-core-cpi-yoy-in-2026-20260617223728725",
+      "title": "Japan Core-Core CPI YoY in 2026",
+      "categories": [
+        "economy",
+        "finance"
+      ]
+    },
+    {
+      "slug": "bank-of-brazil-decision-in-january-2027",
+      "title": "Bank of Brazil Decision in January?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "2026-world-gdp-growth",
+      "title": "2026 World GDP Growth",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "eurozone-gdp-growth-in-q4-2026",
+      "title": "Eurozone GDP growth in Q4 2026",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "what-will-the-median-home-value-in-new-york-city-be-on-december-31",
+      "title": "What will the median home value in New York City be on December 31?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "what-will-the-median-home-value-in-chicago-metro-be-on-december-31",
+      "title": "What will the median home value in Chicago Metro be on December 31?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "reserve-bank-of-australia-decision-in-march-2027",
+      "title": "Reserve Bank of Australia Decision in March?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "core-cpi-mom-november-2026",
+      "title": "Core CPI MoM - November 2026",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "how-many-jobs-added-in-november-2026",
+      "title": "How many jobs added in November?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "ecb-interest-rates-december-2026",
+      "title": "ECB Interest Rates: December 2026",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "swiss-national-bank-decision-in-june-2027",
+      "title": "Swiss National Bank Decision in June?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "bank-of-england-decision-in-march-2027",
+      "title": "Bank of England Decision in March?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "bank-of-mexico-decision-in-december-2026",
+      "title": "Bank of Mexico Decision in December?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "price-of-dozen-eggs-in-november-2026",
+      "title": "Dozen eggs price in November?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "reserve-bank-of-new-zealand-decision-in-december-20260908230600001",
+      "title": "Reserve Bank of New Zealand decision in December?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "south-korean-sa-unemployment-updown-in-november",
+      "title": "South Korean SA Unemployment Up/Down in November?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "south-african-reserve-bank-decision-in-may-2027",
+      "title": "South African Reserve Bank Decision in May?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "mexico-annual-inflation-2026",
+      "title": "Mexico Annual Inflation 2026",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "bank-of-japan-decision-in-march-2027",
+      "title": "Bank of Japan Decision in March?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "swiss-national-bank-decision-in-march-2027",
+      "title": "Swiss National Bank Decision in March?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "china-gdp-growth-yy-in-q4-2026",
+      "title": "China GDP growth (Y/Y) in Q4 2026?",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "uk-annual-inflation-in-2026",
+      "title": "U.K. Annual Inflation 2026",
+      "categories": [
+        "economy"
+      ]
+    },
+    {
+      "slug": "solana-price-on-december-5-2026",
+      "title": "Solana price on December 5?",
+      "categories": [
+        "crypto"
+      ]
+    },
+    {
+      "slug": "ethereum-price-on-december-6-2026",
+      "title": "Ethereum price on December 6?",
+      "categories": [
+        "crypto"
+      ]
+    },
+    {
+      "slug": "solana-price-on-december-4-2026",
+      "title": "Solana price on December 4?",
+      "categories": [
+        "crypto"
+      ]
+    },
+    {
+      "slug": "solana-price-on-december-6-2026",
+      "title": "Solana price on December 6?",
+      "categories": [
+        "crypto"
+      ]
+    },
+    {
+      "slug": "solana-price-on-december-7-2026",
+      "title": "Solana price on December 7?",
+      "categories": [
+        "crypto"
+      ]
+    },
+    {
+      "slug": "bitcoin-vs-gold-vs-sp-500-in-2026",
+      "title": "Bitcoin vs. Gold vs. S&P 500 in 2026",
+      "categories": [
+        "crypto",
+        "finance"
+      ]
+    },
+    {
+      "slug": "xrp-price-on-december-5-2026",
+      "title": "XRP price on December 5?",
+      "categories": [
+        "crypto"
+      ]
+    },
+    {
+      "slug": "xrp-price-on-december-6-2026",
+      "title": "XRP price on December 6?",
+      "categories": [
+        "crypto"
+      ]
+    },
+    {
+      "slug": "xrp-price-on-december-7-2026",
+      "title": "XRP price on December 7?",
+      "categories": [
+        "crypto"
+      ]
+    },
+    {
+      "slug": "itc-juv-sas-2026-12-03",
+      "title": "Juventus FC vs. US Sassuolo Calcio",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "slug": "isr-hbs-bns-2026-12-03",
+      "title": "Hapoel Be`er Sheva FC vs. Bnei Sakhnin FC",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "slug": "isr-hta-mne-2026-12-03",
+      "title": "Hapoel Tel Aviv FC vs. Maccabi Netanya FC",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "slug": "lal-bar-cel-2026-12-05",
+      "title": "FC Barcelona vs. RC Celta de Vigo",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "slug": "nlc-rjc-rv-2026-12-03",
+      "title": "Roda JC Kerkrade vs. RKAV Volendam",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "slug": "bul-lev-lud-2026-12-03",
+      "title": "PFC Levski Sofia vs. PFC Ludogorets 1945 Razgrad",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "slug": "bol1-ant-gvs-2026-12-03",
+      "title": "CD San Antonio Bulo Bulo vs. GV CD San Jos\u00e9",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "slug": "cdr-cd7-mal-2026-12-03",
+      "title": "CD Coria vs. M\u00e1laga CF",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "slug": "spl-hil-dir-2026-12-03-halftime-result",
+      "title": "Al Hilal Saudi Club vs. Al Diraiyah Saudi Club - Halftime Result",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "slug": "ucl-fcb-mnc-2026-12-08",
+      "title": "FC Barcelona vs. Manchester City FC",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "slug": "epl-mun-cov-2026-12-05",
+      "title": "Manchester United FC vs. Coventry City FC",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "slug": "nlc-emm-utr-2026-12-03",
+      "title": "FC Emmen vs. FC Utrecht",
+      "categories": [
+        "sports"
+      ]
+    },
+    {
+      "slug": "west-nile-neuroinvasive-cases-nyc-2026-20260820104404",
+      "title": "How many West Nile neuroinvasive disease cases will be reported among New York City residents in 2026?",
+      "categories": [
+        "weather"
+      ]
+    },
+    {
+      "slug": "where-will-2026-rank-among-the-hottest-years-on-record",
+      "title": "Where will 2026 rank among the hottest years on record?",
+      "categories": [
+        "weather"
+      ]
+    },
+    {
+      "slug": "how-many-6pt5-or-above-earthquakes-worldwide-november-30-december-6",
+      "title": "How many 6.5 or above earthquakes worldwide November 30 - December 6?",
+      "categories": [
+        "weather"
+      ]
+    },
+    {
+      "slug": "which-millennium-prize-problem-will-ai-solve-next",
+      "title": "Next Millennium Prize Problem an AI lab announces solved?",
+      "categories": [
+        "tech"
+      ]
+    },
+    {
+      "slug": "next-grok-model-4pt8-released-onptptpt-20261201",
+      "title": "Next Grok Model (4.8+) released on...?",
+      "categories": [
+        "tech"
+      ]
+    },
+    {
+      "slug": "next-muse-spark-model-1pt4-released-onptptpt-20261201",
+      "title": "Next Muse Spark Model (1.4+) released on...?",
+      "categories": [
+        "tech"
+      ]
+    },
+    {
+      "slug": "openrouter-ai-token-usage-nov-30-to-dec-27-2026",
+      "title": "OpenRouter AI token usage Nov 30 to Dec 27, 2026?",
+      "categories": [
+        "tech"
+      ]
+    },
+    {
+      "slug": "bank-of-russia-decision-in-december",
+      "title": "Bank of Russia decision in December?",
+      "categories": [
+        "finance"
+      ]
+    },
+    {
+      "slug": "bank-of-russia-decision-in-april-2027",
+      "title": "Bank of Russia Decision in April?",
+      "categories": [
+        "finance"
+      ]
+    },
+    {
+      "slug": "openai-ipo-closing-market-cap-554",
+      "title": "OpenAI IPO Closing Market Cap",
+      "categories": [
+        "finance"
+      ]
+    },
+    {
+      "slug": "bank-of-russia-decision-in-february-2027",
+      "title": "Bank of Russia Decision in February?",
+      "categories": [
+        "finance"
+      ]
+    },
+    {
+      "slug": "spx-close-dec-2026",
+      "title": "What will S&P 500 (SPX) close at end of 2026?",
+      "categories": [
+        "finance"
+      ]
+    },
+    {
+      "slug": "apples-market-cap-end-of-2026",
+      "title": "Apple\u2019s Market Cap end of 2026?",
+      "categories": [
+        "finance"
+      ]
+    },
+    {
+      "slug": "japan-10y-bond-yield-end-of-2026",
+      "title": "Japan 10Y Bond Yield: End of 2026",
+      "categories": [
+        "finance"
+      ]
+    },
+    {
+      "slug": "gpu-rental-prices-h200-end-of-december-2026",
+      "title": "GPU rental prices (H200) end of December 2026?",
+      "categories": [
+        "finance"
+      ]
+    },
+    {
+      "slug": "which-blocs-will-support-the-next-israeli-government",
+      "title": "Which blocs will support the next Israeli government?",
+      "categories": [
+        "geopolitics"
+      ]
+    }
+  ],
+  "frame_times_utc": [
+    "2026-12-03T20:07:24.443849+00:00",
+    "2026-12-03T20:07:38.422867+00:00",
+    "2026-12-03T20:07:53.423885+00:00",
+    "2026-12-03T20:08:10.563723+00:00",
+    "2026-12-03T20:08:23.825684+00:00"
+  ],
+  "summary": {
+    "5": {
+      "by_tag": {
+        "politics": {
+          "priced": 100,
+          "insufficient_displayed_depth": 10,
+          "positive": 1,
+          "positive_next": 0,
+          "positive_stressed": 0,
+          "positive_with_one_dollar_each": 0
+        },
+        "economy": {
+          "priced": 425,
+          "insufficient_displayed_depth": 25
+        },
+        "crypto": {
+          "priced": 80,
+          "insufficient_displayed_depth": 10
+        },
+        "sports": {
+          "priced": 70,
+          "insufficient_displayed_depth": 50
+        },
+        "esports": {},
+        "weather": {
+          "priced": 25,
+          "insufficient_displayed_depth": 5
+        },
+        "tech": {
+          "priced": 40,
+          "insufficient_displayed_depth": 10
+        },
+        "culture": {},
+        "finance": {
+          "priced": 100
+        },
+        "geopolitics": {
+          "priced": 20
+        },
+        "all_unique": {
+          "priced": 820,
+          "insufficient_displayed_depth": 110,
+          "positive": 1,
+          "positive_next": 0,
+          "positive_stressed": 0,
+          "positive_with_one_dollar_each": 0
+        }
+      },
+      "priced_events": 88,
+      "best": {
+        "event": "which-of-these-people-will-be-impeached-first-by-the-end-of-2027",
+        "side": "yes",
+        "frame": 2,
+        "status": "priced",
+        "pnl": 0.00657,
+        "capital": 4.99343,
+        "stressed_pnl": -0.44691,
+        "one_missing_worst_hold_pnl": -4.98333,
+        "gross_at_least_one_each": false,
+        "next_quote_lag_seconds": 17.14,
+        "next_pnl": -0.06409,
+        "worst_buy_missing_leg_next_pnl": -0.06409,
+        "worst_unwind_only_filled_leg_next_pnl": -0.57379
+      }
+    },
+    "10": {
+      "by_tag": {
+        "politics": {
+          "priced": 100,
+          "insufficient_displayed_depth": 10,
+          "positive": 1,
+          "positive_next": 0,
+          "positive_stressed": 0,
+          "positive_with_one_dollar_each": 0
+        },
+        "economy": {
+          "priced": 425,
+          "insufficient_displayed_depth": 25
+        },
+        "crypto": {
+          "priced": 80,
+          "insufficient_displayed_depth": 10
+        },
+        "sports": {
+          "priced": 70,
+          "insufficient_displayed_depth": 50
+        },
+        "esports": {},
+        "weather": {
+          "priced": 25,
+          "insufficient_displayed_depth": 5
+        },
+        "tech": {
+          "priced": 40,
+          "insufficient_displayed_depth": 10
+        },
+        "culture": {},
+        "finance": {
+          "priced": 100
+        },
+        "geopolitics": {
+          "priced": 20
+        },
+        "all_unique": {
+          "priced": 820,
+          "insufficient_displayed_depth": 110,
+          "positive": 1,
+          "positive_next": 0,
+          "positive_stressed": 0,
+          "positive_with_one_dollar_each": 0
+        }
+      },
+      "priced_events": 88,
+      "best": {
+        "event": "which-of-these-people-will-be-impeached-first-by-the-end-of-2027",
+        "side": "yes",
+        "frame": 2,
+        "status": "priced",
+        "pnl": 0.01311,
+        "capital": 9.98689,
+        "stressed_pnl": -0.89382,
+        "one_missing_worst_hold_pnl": -9.96669,
+        "gross_at_least_one_each": false,
+        "next_quote_lag_seconds": 17.14,
+        "next_pnl": -0.12821,
+        "worst_buy_missing_leg_next_pnl": -0.12821,
+        "worst_unwind_only_filled_leg_next_pnl": -1.14759
+      }
+    },
+    "25": {
+      "by_tag": {
+        "politics": {
+          "priced": 100,
+          "insufficient_displayed_depth": 10
+        },
+        "economy": {
+          "priced": 425,
+          "insufficient_displayed_depth": 25
+        },
+        "crypto": {
+          "priced": 75,
+          "insufficient_displayed_depth": 15
+        },
+        "sports": {
+          "priced": 70,
+          "insufficient_displayed_depth": 50
+        },
+        "esports": {},
+        "weather": {
+          "priced": 25,
+          "insufficient_displayed_depth": 5
+        },
+        "tech": {
+          "priced": 40,
+          "insufficient_displayed_depth": 10
+        },
+        "culture": {},
+        "finance": {
+          "priced": 100
+        },
+        "geopolitics": {
+          "priced": 20
+        },
+        "all_unique": {
+          "priced": 815,
+          "insufficient_displayed_depth": 115
+        }
+      },
+      "priced_events": 88,
+      "best": {
+        "event": "bank-of-russia-decision-in-december",
+        "side": "yes",
+        "frame": 0,
+        "status": "priced",
+        "pnl": -0.11797
+      }
+    },
+    "50": {
+      "by_tag": {
+        "politics": {
+          "priced": 100,
+          "insufficient_displayed_depth": 10
+        },
+        "economy": {
+          "priced": 425,
+          "insufficient_displayed_depth": 25
+        },
+        "crypto": {
+          "priced": 75,
+          "insufficient_displayed_depth": 15
+        },
+        "sports": {
+          "priced": 70,
+          "insufficient_displayed_depth": 50
+        },
+        "esports": {},
+        "weather": {
+          "priced": 25,
+          "insufficient_displayed_depth": 5
+        },
+        "tech": {
+          "priced": 40,
+          "insufficient_displayed_depth": 10
+        },
+        "culture": {},
+        "finance": {
+          "priced": 100
+        },
+        "geopolitics": {
+          "priced": 20
+        },
+        "all_unique": {
+          "priced": 815,
+          "insufficient_displayed_depth": 115
+        }
+      },
+      "priced_events": 88,
+      "best": {
+        "event": "bank-of-russia-decision-in-december",
+        "side": "yes",
+        "frame": 0,
+        "status": "priced",
+        "pnl": -0.23593
+      }
+    },
+    "100": {
+      "by_tag": {
+        "politics": {
+          "priced": 100,
+          "insufficient_displayed_depth": 10
+        },
+        "economy": {
+          "priced": 425,
+          "insufficient_displayed_depth": 25
+        },
+        "crypto": {
+          "priced": 75,
+          "insufficient_displayed_depth": 15
+        },
+        "sports": {
+          "priced": 70,
+          "insufficient_displayed_depth": 50
+        },
+        "esports": {},
+        "weather": {
+          "priced": 25,
+          "insufficient_displayed_depth": 5
+        },
+        "tech": {
+          "priced": 40,
+          "insufficient_displayed_depth": 10
+        },
+        "culture": {},
+        "finance": {
+          "priced": 100
+        },
+        "geopolitics": {
+          "priced": 20
+        },
+        "all_unique": {
+          "priced": 815,
+          "insufficient_displayed_depth": 115
+        }
+      },
+      "priced_events": 88,
+      "best": {
+        "event": "bank-of-russia-decision-in-december",
+        "side": "yes",
+        "frame": 0,
+        "status": "priced",
+        "pnl": -0.52032
+      }
+    }
+  },
+  "hits": [
+    {
+      "event": "which-of-these-people-will-be-impeached-first-by-the-end-of-2027",
+      "categories": [
+        "politics"
+      ],
+      "side": "yes",
+      "shares": 5,
+      "frame": 2,
+      "status": "priced",
+      "pnl": 0.00657,
+      "capital": 4.99343,
+      "stressed_pnl": -0.44691,
+      "one_missing_worst_hold_pnl": -4.98333,
+      "gross_at_least_one_each": false,
+      "next_quote_lag_seconds": 17.14,
+      "next_pnl": -0.06409,
+      "worst_buy_missing_leg_next_pnl": -0.06409,
+      "worst_unwind_only_filled_leg_next_pnl": -0.57379
+    },
+    {
+      "event": "which-of-these-people-will-be-impeached-first-by-the-end-of-2027",
+      "categories": [
+        "politics"
+      ],
+      "side": "yes",
+      "shares": 10,
+      "frame": 2,
+      "status": "priced",
+      "pnl": 0.01311,
+      "capital": 9.98689,
+      "stressed_pnl": -0.89382,
+      "one_missing_worst_hold_pnl": -9.96669,
+      "gross_at_least_one_each": false,
+      "next_quote_lag_seconds": 17.14,
+      "next_pnl": -0.12821,
+      "worst_buy_missing_leg_next_pnl": -0.12821,
+      "worst_unwind_only_filled_leg_next_pnl": -1.14759
+    }
+  ],
+  "discovery_limit_per_tag": 80,
+  "discovery_offset_per_tag": 60
+}

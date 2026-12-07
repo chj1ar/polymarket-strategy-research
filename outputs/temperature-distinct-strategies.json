@@ -1,0 +1,5353 @@
+{
+  "venue": "Polymarket US",
+  "station_days": 214,
+  "days": [
+    "2026-07-10",
+    "2026-09-11"
+  ],
+  "basket_screen": {
+    "grid_snapshots": 36166,
+    "quote_max_age_seconds": 90,
+    "results": {
+      "all_yes": {
+        "complete_snapshots": 9096,
+        "complete_events": 134,
+        "crossed_snapshots_after_fees": 18,
+        "crossed_events": 13,
+        "close_timestamps": 18,
+        "persist_at_original_limits": 5,
+        "close_timestamps_and_persist": 5,
+        "all_legs_have_tape_support": 0,
+        "candidates_on_dates_with_tape": 18,
+        "best": {
+          "event": "temp-miahigh-2026-08-06",
+          "stamp": 1786041300,
+          "edge_per_basket": 0.062
+        },
+        "candidates": [
+          {
+            "event": "temp-laxhigh-2026-07-16",
+            "stamp": 1784224800,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.038,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.023,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-laxhigh-2026-07-16-gte79lt80f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 471.96
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-07-16-gte81lt82f",
+                "limit": 0.14,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-07-16-gte83lt84f",
+                "limit": 0.61,
+                "volume_at_limit_or_better": 170.11
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-07-16-gte85lt86f",
+                "limit": 0.11,
+                "volume_at_limit_or_better": 55.0
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-07-16-gte87f",
+                "limit": 0.05,
+                "volume_at_limit_or_better": 189.2
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-07-16-lt79f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-laxhigh-2026-08-09",
+            "stamp": 1786315200,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.019,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.041,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-laxhigh-2026-08-09-gte75lt76f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-08-09-gte77lt78f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-08-09-gte79lt80f",
+                "limit": 0.31,
+                "volume_at_limit_or_better": 587.0
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-08-09-gte81lt82f",
+                "limit": 0.6,
+                "volume_at_limit_or_better": 123.5
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-08-09-gte83f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-08-09-lt75f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-14",
+            "stamp": 1784054100,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.003,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.061,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-14-gte100lt101f",
+                "limit": 0.04,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-14-gte102f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-14-gte94lt95f",
+                "limit": 0.4,
+                "volume_at_limit_or_better": 1.8
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-14-gte96lt97f",
+                "limit": 0.41,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-14-gte98lt99f",
+                "limit": 0.06,
+                "volume_at_limit_or_better": 73.07
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-14-lt94f",
+                "limit": 0.04,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-25",
+            "stamp": 1784990100,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.022,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.039,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-25-gte80lt81f",
+                "limit": 0.44,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-25-gte82lt83f",
+                "limit": 0.09,
+                "volume_at_limit_or_better": 26.7
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-25-gte84lt85f",
+                "limit": 0.04,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-25-gte86lt87f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-25-gte88f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-25-lt80f",
+                "limit": 0.35,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-17",
+            "stamp": 1784304300,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.003,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.058,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-17-gte90lt91f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-17-gte92lt93f",
+                "limit": 0.15,
+                "volume_at_limit_or_better": 306.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-17-gte94lt95f",
+                "limit": 0.54,
+                "volume_at_limit_or_better": 190.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-17-gte96lt97f",
+                "limit": 0.22,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-17-gte98f",
+                "limit": 0.03,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-17-lt90f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-17",
+            "stamp": 1784304600,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.016,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.044,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-17-gte90lt91f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 943.99
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-17-gte92lt93f",
+                "limit": 0.09,
+                "volume_at_limit_or_better": 44.06
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-17-gte94lt95f",
+                "limit": 0.59,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-17-gte96lt97f",
+                "limit": 0.22,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-17-gte98f",
+                "limit": 0.03,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-17-lt90f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-29",
+            "stamp": 1785352200,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.011,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.05,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-29-gte90lt91f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-29-gte92lt93f",
+                "limit": 0.42,
+                "volume_at_limit_or_better": 1.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-29-gte94lt95f",
+                "limit": 0.36,
+                "volume_at_limit_or_better": 56.25
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-29-gte96lt97f",
+                "limit": 0.14,
+                "volume_at_limit_or_better": 24.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-29-gte98f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-29-lt90f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-29",
+            "stamp": 1785352500,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.013,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.048,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-29-gte90lt91f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-29-gte92lt93f",
+                "limit": 0.46,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-29-gte94lt95f",
+                "limit": 0.36,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-29-gte96lt97f",
+                "limit": 0.1,
+                "volume_at_limit_or_better": 29.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-29-gte98f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-29-lt90f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-29",
+            "stamp": 1785354000,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.015,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.046,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-29-gte90lt91f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-29-gte92lt93f",
+                "limit": 0.37,
+                "volume_at_limit_or_better": 68.47
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-29-gte94lt95f",
+                "limit": 0.49,
+                "volume_at_limit_or_better": 5.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-29-gte96lt97f",
+                "limit": 0.06,
+                "volume_at_limit_or_better": 105.3
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-29-gte98f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-29-lt90f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-08-06",
+            "stamp": 1786041300,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.062,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": 0.002,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-08-06-gte85lt86f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-06-gte87lt88f",
+                "limit": 0.8,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-06-gte89lt90f",
+                "limit": 0.07,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-06-gte91lt92f",
+                "limit": 0.02,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-06-gte93f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-06-lt85f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-13",
+            "stamp": 1783944000,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.015,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.047,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-13-gte82lt83f",
+                "limit": 0.24,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-13-gte84lt85f",
+                "limit": 0.55,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-13-gte86lt87f",
+                "limit": 0.1,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-13-gte88lt89f",
+                "limit": 0.03,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-13-gte90f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-13-lt82f",
+                "limit": 0.02,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-13",
+            "stamp": 1783944600,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.015,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.047,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-13-gte82lt83f",
+                "limit": 0.24,
+                "volume_at_limit_or_better": 22.95
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-13-gte84lt85f",
+                "limit": 0.55,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-13-gte86lt87f",
+                "limit": 0.1,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-13-gte88lt89f",
+                "limit": 0.03,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-13-gte90f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-13-lt82f",
+                "limit": 0.02,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-13",
+            "stamp": 1783945200,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.015,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.047,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-13-gte82lt83f",
+                "limit": 0.24,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-13-gte84lt85f",
+                "limit": 0.55,
+                "volume_at_limit_or_better": 326.63
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-13-gte86lt87f",
+                "limit": 0.1,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-13-gte88lt89f",
+                "limit": 0.03,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-13-gte90f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-13-lt82f",
+                "limit": 0.02,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-17",
+            "stamp": 1784307300,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.005,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.056,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte83lt84f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte85lt86f",
+                "limit": 0.52,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte87lt88f",
+                "limit": 0.34,
+                "volume_at_limit_or_better": 69.36
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte89lt90f",
+                "limit": 0.07,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte91f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-lt83f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-29",
+            "stamp": 1785340500,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.025,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.036,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte76lt77f",
+                "limit": 0.05,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte78lt79f",
+                "limit": 0.48,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte80lt81f",
+                "limit": 0.37,
+                "volume_at_limit_or_better": 1.18
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte82lt83f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte84f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-lt76f",
+                "limit": 0.02,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-08-06",
+            "stamp": 1786037700,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.007,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.055,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-08-06-gte88lt89f",
+                "limit": 0.56,
+                "volume_at_limit_or_better": 26.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-08-06-gte90lt91f",
+                "limit": 0.32,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-08-06-gte92lt93f",
+                "limit": 0.02,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-08-06-gte94lt95f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-08-06-gte96f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-08-06-lt88f",
+                "limit": 0.04,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-30",
+            "stamp": 1785432300,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.001,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.062,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-30-gte69lt70f",
+                "limit": 0.05,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-30-gte71lt72f",
+                "limit": 0.66,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-30-gte73lt74f",
+                "limit": 0.19,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-30-gte75lt76f",
+                "limit": 0.04,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-30-gte77f",
+                "limit": 0.02,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-30-lt69f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-08-06",
+            "stamp": 1786053600,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.033,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.028,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-08-06-gte72lt73f",
+                "limit": 0.82,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-08-06-gte74lt75f",
+                "limit": 0.06,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-08-06-gte76lt77f",
+                "limit": 0.04,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-08-06-gte78lt79f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-08-06-gte80f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-08-06-lt72f",
+                "limit": 0.01,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          }
+        ]
+      },
+      "all_no": {
+        "complete_snapshots": 878,
+        "complete_events": 51,
+        "crossed_snapshots_after_fees": 111,
+        "crossed_events": 24,
+        "close_timestamps": 111,
+        "persist_at_original_limits": 60,
+        "close_timestamps_and_persist": 60,
+        "all_legs_have_tape_support": 1,
+        "candidates_on_dates_with_tape": 111,
+        "best": {
+          "event": "temp-nychigh-2026-07-16",
+          "stamp": 1784205600,
+          "edge_per_basket": 0.085
+        },
+        "candidates": [
+          {
+            "event": "temp-laxhigh-2026-07-23",
+            "stamp": 1784825100,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.054,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.001,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-laxhigh-2026-07-23-gte79lt80f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-07-23-gte81lt82f",
+                "limit": 0.35,
+                "volume_at_limit_or_better": 7.31
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-07-23-gte83lt84f",
+                "limit": 0.93,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-07-23-gte85lt86f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-07-23-gte87f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-07-23-lt79f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-laxhigh-2026-07-25",
+            "stamp": 1784993400,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.01,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.047,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-laxhigh-2026-07-25-gte79lt80f",
+                "limit": 0.52,
+                "volume_at_limit_or_better": 0.98
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-07-25-gte81lt82f",
+                "limit": 0.62,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-07-25-gte83lt84f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-07-25-gte85lt86f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 240.0
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-07-25-gte87f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-laxhigh-2026-07-25-lt79f",
+                "limit": 0.88,
+                "volume_at_limit_or_better": 132.55
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-13",
+            "stamp": 1783953300,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.022,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.035,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-13-gte87lt88f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-13-gte89lt90f",
+                "limit": 0.92,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-13-gte91lt92f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 6.32
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-13-gte93lt94f",
+                "limit": 0.42,
+                "volume_at_limit_or_better": 51.6
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-13-gte95f",
+                "limit": 0.92,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-13-lt87f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-13",
+            "stamp": 1783953600,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.022,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.035,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-13-gte87lt88f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-13-gte89lt90f",
+                "limit": 0.92,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-13-gte91lt92f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-13-gte93lt94f",
+                "limit": 0.42,
+                "volume_at_limit_or_better": 127.59
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-13-gte95f",
+                "limit": 0.92,
+                "volume_at_limit_or_better": 102.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-13-lt87f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-13",
+            "stamp": 1783953900,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.012,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.045,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-13-gte87lt88f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-13-gte89lt90f",
+                "limit": 0.92,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-13-gte91lt92f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-13-gte93lt94f",
+                "limit": 0.43,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-13-gte95f",
+                "limit": 0.92,
+                "volume_at_limit_or_better": 120.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-13-lt87f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-15",
+            "stamp": 1784122200,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.013,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.043,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte100lt101f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte102lt103f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte104f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte96lt97f",
+                "limit": 0.62,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte98lt99f",
+                "limit": 0.91,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-lt96f",
+                "limit": 0.45,
+                "volume_at_limit_or_better": 10.75
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-15",
+            "stamp": 1784122500,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.013,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.043,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte100lt101f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte102lt103f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte104f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte96lt97f",
+                "limit": 0.62,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte98lt99f",
+                "limit": 0.91,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-lt96f",
+                "limit": 0.45,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-15",
+            "stamp": 1784123700,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.022,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.035,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte100lt101f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte102lt103f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte104f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte96lt97f",
+                "limit": 0.62,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte98lt99f",
+                "limit": 0.88,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-lt96f",
+                "limit": 0.47,
+                "volume_at_limit_or_better": 9.01
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-15",
+            "stamp": 1784124000,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.022,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.035,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte100lt101f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte102lt103f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte104f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte96lt97f",
+                "limit": 0.62,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte98lt99f",
+                "limit": 0.88,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-lt96f",
+                "limit": 0.47,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-15",
+            "stamp": 1784124600,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.001,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.054,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte100lt101f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte102lt103f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte104f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte96lt97f",
+                "limit": 0.65,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-gte98lt99f",
+                "limit": 0.87,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-15-lt96f",
+                "limit": 0.47,
+                "volume_at_limit_or_better": 205.2
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-16",
+            "stamp": 1784206800,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.018,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.039,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte100f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte92lt93f",
+                "limit": 0.83,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte94lt95f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte96lt97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte98lt99f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-lt92f",
+                "limit": 0.19,
+                "volume_at_limit_or_better": 5.89
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-16",
+            "stamp": 1784207100,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.007,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.049,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte100f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte92lt93f",
+                "limit": 0.83,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte94lt95f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte96lt97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte98lt99f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-lt92f",
+                "limit": 0.2,
+                "volume_at_limit_or_better": 15.940000000000001
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-16",
+            "stamp": 1784207700,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.007,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.049,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte100f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte92lt93f",
+                "limit": 0.83,
+                "volume_at_limit_or_better": 17.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte94lt95f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte96lt97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte98lt99f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-lt92f",
+                "limit": 0.2,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-16",
+            "stamp": 1784209200,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.028,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.028,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte100f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte92lt93f",
+                "limit": 0.83,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte94lt95f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte96lt97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte98lt99f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-lt92f",
+                "limit": 0.18,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-16",
+            "stamp": 1784209500,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.037,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.02,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte100f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte92lt93f",
+                "limit": 0.81,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte94lt95f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte96lt97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte98lt99f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-lt92f",
+                "limit": 0.19,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-16",
+            "stamp": 1784209800,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.027,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.029,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte100f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte92lt93f",
+                "limit": 0.82,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte94lt95f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte96lt97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte98lt99f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-lt92f",
+                "limit": 0.19,
+                "volume_at_limit_or_better": 1.2
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-16",
+            "stamp": 1784211600,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.004,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.051,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte100f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte92lt93f",
+                "limit": 0.8,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte94lt95f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte96lt97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte98lt99f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-lt92f",
+                "limit": 0.23,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-16",
+            "stamp": 1784211900,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.014,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.042,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte100f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte92lt93f",
+                "limit": 0.79,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte94lt95f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte96lt97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte98lt99f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-lt92f",
+                "limit": 0.23,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-07-16",
+            "stamp": 1784212500,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.007,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.049,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte100f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte92lt93f",
+                "limit": 0.83,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte94lt95f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte96lt97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-gte98lt99f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-07-16-lt92f",
+                "limit": 0.2,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-08-04",
+            "stamp": 1785853200,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.002,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.056,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-08-04-gte81lt82f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 3.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-08-04-gte83lt84f",
+                "limit": 0.83,
+                "volume_at_limit_or_better": 3.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-08-04-gte85lt86f",
+                "limit": 0.44,
+                "volume_at_limit_or_better": 3.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-08-04-gte87lt88f",
+                "limit": 0.74,
+                "volume_at_limit_or_better": 7.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-08-04-gte89f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 3.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-08-04-lt81f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 3.0
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-08-05",
+            "stamp": 1785936300,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.008,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.048,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-08-05-gte79lt80f",
+                "limit": 0.89,
+                "volume_at_limit_or_better": 7.33
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-08-05-gte81lt82f",
+                "limit": 0.63,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-08-05-gte83lt84f",
+                "limit": 0.54,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-08-05-gte85lt86f",
+                "limit": 0.93,
+                "volume_at_limit_or_better": 1.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-08-05-gte87f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-08-05-lt79f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-mdwhigh-2026-08-05",
+            "stamp": 1785939600,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.005,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.052,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-mdwhigh-2026-08-05-gte79lt80f",
+                "limit": 0.79,
+                "volume_at_limit_or_better": 0.3
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-08-05-gte81lt82f",
+                "limit": 0.64,
+                "volume_at_limit_or_better": 0.3
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-08-05-gte83lt84f",
+                "limit": 0.63,
+                "volume_at_limit_or_better": 0.3
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-08-05-gte85lt86f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 0.3
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-08-05-gte87f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.3
+              },
+              {
+                "slug": "tc-temp-mdwhigh-2026-08-05-lt79f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 0.3
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-13",
+            "stamp": 1783944000,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.033,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.024,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte90lt91f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte92lt93f",
+                "limit": 0.66,
+                "volume_at_limit_or_better": 32.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte94lt95f",
+                "limit": 0.42,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte96lt97f",
+                "limit": 0.88,
+                "volume_at_limit_or_better": 100.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte98f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-13",
+            "stamp": 1783944600,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.033,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.024,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte90lt91f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte92lt93f",
+                "limit": 0.66,
+                "volume_at_limit_or_better": 14.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte94lt95f",
+                "limit": 0.42,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte96lt97f",
+                "limit": 0.88,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte98f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-13",
+            "stamp": 1783945200,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.033,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.024,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte90lt91f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 3.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte92lt93f",
+                "limit": 0.66,
+                "volume_at_limit_or_better": 3.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte94lt95f",
+                "limit": 0.42,
+                "volume_at_limit_or_better": 3.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte96lt97f",
+                "limit": 0.88,
+                "volume_at_limit_or_better": 33.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte98f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 3.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 3.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-13",
+            "stamp": 1783945800,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.033,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.024,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte90lt91f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte92lt93f",
+                "limit": 0.66,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte94lt95f",
+                "limit": 0.42,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte96lt97f",
+                "limit": 0.88,
+                "volume_at_limit_or_better": 33.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte98f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-13",
+            "stamp": 1783946100,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.033,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.024,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte90lt91f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte92lt93f",
+                "limit": 0.66,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte94lt95f",
+                "limit": 0.42,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte96lt97f",
+                "limit": 0.88,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte98f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-13",
+            "stamp": 1783946400,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.033,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.024,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte90lt91f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte92lt93f",
+                "limit": 0.66,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte94lt95f",
+                "limit": 0.42,
+                "volume_at_limit_or_better": 28.03
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte96lt97f",
+                "limit": 0.88,
+                "volume_at_limit_or_better": 9.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte98f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-13",
+            "stamp": 1783946700,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.033,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.024,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte90lt91f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte92lt93f",
+                "limit": 0.66,
+                "volume_at_limit_or_better": 13.74
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte94lt95f",
+                "limit": 0.42,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte96lt97f",
+                "limit": 0.88,
+                "volume_at_limit_or_better": 64.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte98f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 58.00000000000001
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-13",
+            "stamp": 1783947000,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.023,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.033,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte90lt91f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte92lt93f",
+                "limit": 0.66,
+                "volume_at_limit_or_better": 2.74
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte94lt95f",
+                "limit": 0.42,
+                "volume_at_limit_or_better": 1.66
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte96lt97f",
+                "limit": 0.89,
+                "volume_at_limit_or_better": 50.91
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte98f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-13",
+            "stamp": 1783947300,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.023,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.033,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte90lt91f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte92lt93f",
+                "limit": 0.66,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte94lt95f",
+                "limit": 0.42,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte96lt97f",
+                "limit": 0.89,
+                "volume_at_limit_or_better": 197.91
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte98f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-13",
+            "stamp": 1783947900,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.023,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.033,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte90lt91f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 6.71
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte92lt93f",
+                "limit": 0.66,
+                "volume_at_limit_or_better": 51.74
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte94lt95f",
+                "limit": 0.42,
+                "volume_at_limit_or_better": 8.3
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte96lt97f",
+                "limit": 0.89,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte98f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 13.53
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-13",
+            "stamp": 1783948500,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.003,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.053,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte90lt91f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte92lt93f",
+                "limit": 0.68,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte94lt95f",
+                "limit": 0.42,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte96lt97f",
+                "limit": 0.89,
+                "volume_at_limit_or_better": 22.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte98f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 31.64
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-13",
+            "stamp": 1783949100,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.003,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.053,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte90lt91f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 42.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte92lt93f",
+                "limit": 0.68,
+                "volume_at_limit_or_better": 21.78
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte94lt95f",
+                "limit": 0.42,
+                "volume_at_limit_or_better": 10.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte96lt97f",
+                "limit": 0.89,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-gte98f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-13-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-14",
+            "stamp": 1784030400,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.024,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.033,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-14-gte90lt91f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-14-gte92lt93f",
+                "limit": 0.54,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-14-gte94lt95f",
+                "limit": 0.49,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-14-gte96lt97f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-14-gte98f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-14-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-14",
+            "stamp": 1784030700,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.014,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.043,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-14-gte90lt91f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 43.11
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-14-gte92lt93f",
+                "limit": 0.54,
+                "volume_at_limit_or_better": 46.35
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-14-gte94lt95f",
+                "limit": 0.5,
+                "volume_at_limit_or_better": 6.63
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-14-gte96lt97f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 1.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-14-gte98f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 1.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-14-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 1.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-14",
+            "stamp": 1784031000,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.024,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.033,
+            "tape_supported": true,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-14-gte90lt91f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 16.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-14-gte92lt93f",
+                "limit": 0.54,
+                "volume_at_limit_or_better": 12.47
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-14-gte94lt95f",
+                "limit": 0.49,
+                "volume_at_limit_or_better": 16.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-14-gte96lt97f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 16.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-14-gte98f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 16.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-14-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 16.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-16",
+            "stamp": 1784203200,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.011,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.046,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte90lt91f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte92lt93f",
+                "limit": 0.88,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte94lt95f",
+                "limit": 0.44,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte96lt97f",
+                "limit": 0.72,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte98f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-16",
+            "stamp": 1784203500,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.011,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.046,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte90lt91f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte92lt93f",
+                "limit": 0.88,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte94lt95f",
+                "limit": 0.44,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte96lt97f",
+                "limit": 0.72,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte98f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-16",
+            "stamp": 1784203800,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.011,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.046,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte90lt91f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte92lt93f",
+                "limit": 0.88,
+                "volume_at_limit_or_better": 29.77
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte94lt95f",
+                "limit": 0.44,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte96lt97f",
+                "limit": 0.72,
+                "volume_at_limit_or_better": 31.39
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte98f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-16",
+            "stamp": 1784204400,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.01,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.046,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte90lt91f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte92lt93f",
+                "limit": 0.87,
+                "volume_at_limit_or_better": 2.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte94lt95f",
+                "limit": 0.44,
+                "volume_at_limit_or_better": 2.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte96lt97f",
+                "limit": 0.73,
+                "volume_at_limit_or_better": 2.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte98f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 2.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 2.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-16",
+            "stamp": 1784205000,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.021,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.036,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte90lt91f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte92lt93f",
+                "limit": 0.87,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte94lt95f",
+                "limit": 0.44,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte96lt97f",
+                "limit": 0.71,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte98f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 3.48
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-16",
+            "stamp": 1784205300,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.021,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.036,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte90lt91f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte92lt93f",
+                "limit": 0.87,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte94lt95f",
+                "limit": 0.44,
+                "volume_at_limit_or_better": 10.26
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte96lt97f",
+                "limit": 0.71,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte98f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-16",
+            "stamp": 1784205600,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.021,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.036,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte90lt91f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte92lt93f",
+                "limit": 0.87,
+                "volume_at_limit_or_better": 51.19
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte94lt95f",
+                "limit": 0.44,
+                "volume_at_limit_or_better": 26.6
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte96lt97f",
+                "limit": 0.71,
+                "volume_at_limit_or_better": 31.88
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte98f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 106.6
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-16",
+            "stamp": 1784206500,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.011,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.047,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte90lt91f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte92lt93f",
+                "limit": 0.8,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte94lt95f",
+                "limit": 0.44,
+                "volume_at_limit_or_better": 20.52
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte96lt97f",
+                "limit": 0.76,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte98f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-16",
+            "stamp": 1784207700,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.029,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.026,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte90lt91f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte92lt93f",
+                "limit": 0.8,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte94lt95f",
+                "limit": 0.44,
+                "volume_at_limit_or_better": 15.3
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte96lt97f",
+                "limit": 0.74,
+                "volume_at_limit_or_better": 69.92
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-gte98f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-16-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-27",
+            "stamp": 1785154800,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.015,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.044,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-27-gte87lt88f",
+                "limit": 0.86,
+                "volume_at_limit_or_better": 6.6
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-27-gte89lt90f",
+                "limit": 0.79,
+                "volume_at_limit_or_better": 36.71
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-27-gte91lt92f",
+                "limit": 0.55,
+                "volume_at_limit_or_better": 12.52
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-27-gte93lt94f",
+                "limit": 0.79,
+                "volume_at_limit_or_better": 3.1999999999999997
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-27-gte95f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 2.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-27-lt87f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 2.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-07-27",
+            "stamp": 1785155100,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.016,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.043,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-07-27-gte87lt88f",
+                "limit": 0.88,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-27-gte89lt90f",
+                "limit": 0.78,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-27-gte91lt92f",
+                "limit": 0.55,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-27-gte93lt94f",
+                "limit": 0.78,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-27-gte95f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-07-27-lt87f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-08-02",
+            "stamp": 1785678600,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.01,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.049,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-08-02-gte88lt89f",
+                "limit": 0.78,
+                "volume_at_limit_or_better": 0.3
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-02-gte90lt91f",
+                "limit": 0.47,
+                "volume_at_limit_or_better": 0.3
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-02-gte92lt93f",
+                "limit": 0.79,
+                "volume_at_limit_or_better": 0.3
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-02-gte94lt95f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.3
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-02-gte96f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.3
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-02-lt88f",
+                "limit": 0.94,
+                "volume_at_limit_or_better": 0.3
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-08-04",
+            "stamp": 1785847500,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.011,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.046,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte86lt87f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte88lt89f",
+                "limit": 0.9,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte90lt91f",
+                "limit": 0.52,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte92lt93f",
+                "limit": 0.58,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte94f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-lt86f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-08-04",
+            "stamp": 1785848100,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.001,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.055,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte86lt87f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 1.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte88lt89f",
+                "limit": 0.91,
+                "volume_at_limit_or_better": 0.3
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte90lt91f",
+                "limit": 0.54,
+                "volume_at_limit_or_better": 0.3
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte92lt93f",
+                "limit": 0.56,
+                "volume_at_limit_or_better": 1.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte94f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 1.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-lt86f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 1.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-08-04",
+            "stamp": 1785848400,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.001,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.055,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte86lt87f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 1.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte88lt89f",
+                "limit": 0.91,
+                "volume_at_limit_or_better": 1.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte90lt91f",
+                "limit": 0.54,
+                "volume_at_limit_or_better": 0.3
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte92lt93f",
+                "limit": 0.56,
+                "volume_at_limit_or_better": 13.629999999999999
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte94f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 67.85
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-lt86f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 1.0
+              }
+            ]
+          },
+          {
+            "event": "temp-miahigh-2026-08-04",
+            "stamp": 1785849000,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.001,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.055,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte86lt87f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte88lt89f",
+                "limit": 0.91,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte90lt91f",
+                "limit": 0.54,
+                "volume_at_limit_or_better": 9.770000000000001
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte92lt93f",
+                "limit": 0.56,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-gte94f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-miahigh-2026-08-04-lt86f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-14",
+            "stamp": 1784030700,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.009,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.05,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte90lt91f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte92lt93f",
+                "limit": 0.79,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte94lt95f",
+                "limit": 0.5,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte96lt97f",
+                "limit": 0.73,
+                "volume_at_limit_or_better": 9.29
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte98f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-14",
+            "stamp": 1784031300,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.029,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.03,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte90lt91f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte92lt93f",
+                "limit": 0.79,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte94lt95f",
+                "limit": 0.5,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte96lt97f",
+                "limit": 0.71,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte98f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-14",
+            "stamp": 1784031600,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.029,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.029,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte90lt91f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte92lt93f",
+                "limit": 0.8,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte94lt95f",
+                "limit": 0.49,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte96lt97f",
+                "limit": 0.71,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte98f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-14",
+            "stamp": 1784032500,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.018,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.039,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte90lt91f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 2.7
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte92lt93f",
+                "limit": 0.77,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte94lt95f",
+                "limit": 0.5,
+                "volume_at_limit_or_better": 38.29
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte96lt97f",
+                "limit": 0.74,
+                "volume_at_limit_or_better": 47.980000000000004
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte98f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 2.7
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-14",
+            "stamp": 1784033100,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.006,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.052,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte90lt91f",
+                "limit": 0.94,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte92lt93f",
+                "limit": 0.69,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte94lt95f",
+                "limit": 0.61,
+                "volume_at_limit_or_better": 49.65
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte96lt97f",
+                "limit": 0.74,
+                "volume_at_limit_or_better": 3.48
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte98f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-lt90f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-14",
+            "stamp": 1784040600,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.006,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.051,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte90lt91f",
+                "limit": 0.86,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte92lt93f",
+                "limit": 0.58,
+                "volume_at_limit_or_better": 0.02
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte94lt95f",
+                "limit": 0.65,
+                "volume_at_limit_or_better": 63.42
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte96lt97f",
+                "limit": 0.9,
+                "volume_at_limit_or_better": 23.990000000000002
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-gte98f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-14-lt90f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-16",
+            "stamp": 1784203200,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.054,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.003,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte89lt90f",
+                "limit": 0.63,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte91lt92f",
+                "limit": 0.65,
+                "volume_at_limit_or_better": 41.22
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte93lt94f",
+                "limit": 0.93,
+                "volume_at_limit_or_better": 4.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte95lt96f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 5.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 5.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-lt89f",
+                "limit": 0.72,
+                "volume_at_limit_or_better": 7.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-16",
+            "stamp": 1784203500,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.024,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.032,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte89lt90f",
+                "limit": 0.68,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte91lt92f",
+                "limit": 0.65,
+                "volume_at_limit_or_better": 11.02
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte93lt94f",
+                "limit": 0.93,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte95lt96f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-lt89f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 1.67
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-16",
+            "stamp": 1784203800,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.034,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.022,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte89lt90f",
+                "limit": 0.67,
+                "volume_at_limit_or_better": 28.3
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte91lt92f",
+                "limit": 0.65,
+                "volume_at_limit_or_better": 306.1700000000001
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte93lt94f",
+                "limit": 0.93,
+                "volume_at_limit_or_better": 25.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte95lt96f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 6.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 183.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-lt89f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 108.66
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-16",
+            "stamp": 1784204400,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.036,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.022,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte89lt90f",
+                "limit": 0.66,
+                "volume_at_limit_or_better": 58.87
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte91lt92f",
+                "limit": 0.66,
+                "volume_at_limit_or_better": 27.25
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte93lt94f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 18.3
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte95lt96f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-lt89f",
+                "limit": 0.68,
+                "volume_at_limit_or_better": 18.3
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-16",
+            "stamp": 1784205300,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.056,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.002,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte89lt90f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 15.3
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte91lt92f",
+                "limit": 0.67,
+                "volume_at_limit_or_better": 174.29
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte93lt94f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 54.9
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte95lt96f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-lt89f",
+                "limit": 0.6,
+                "volume_at_limit_or_better": 15.3
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-16",
+            "stamp": 1784205600,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.085,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": 0.027,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte89lt90f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 6.29
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte91lt92f",
+                "limit": 0.67,
+                "volume_at_limit_or_better": 0.1
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte93lt94f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.1
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte95lt96f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-lt89f",
+                "limit": 0.57,
+                "volume_at_limit_or_better": 7.140000000000001
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-16",
+            "stamp": 1784205900,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.065,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": 0.008,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte89lt90f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 17.17
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte91lt92f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte93lt94f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte95lt96f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 30.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 23.5
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-lt89f",
+                "limit": 0.56,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-16",
+            "stamp": 1784206200,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.047,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.012,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte89lt90f",
+                "limit": 0.72,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte91lt92f",
+                "limit": 0.72,
+                "volume_at_limit_or_better": 32.15
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte93lt94f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte95lt96f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-lt89f",
+                "limit": 0.54,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-16",
+            "stamp": 1784206500,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.047,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.012,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte89lt90f",
+                "limit": 0.72,
+                "volume_at_limit_or_better": 82.68
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte91lt92f",
+                "limit": 0.72,
+                "volume_at_limit_or_better": 44.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte93lt94f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte95lt96f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 25.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-lt89f",
+                "limit": 0.54,
+                "volume_at_limit_or_better": 0.3
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-16",
+            "stamp": 1784206800,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.018,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.039,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte89lt90f",
+                "limit": 0.73,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte91lt92f",
+                "limit": 0.77,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte93lt94f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte95lt96f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-lt89f",
+                "limit": 0.5,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-16",
+            "stamp": 1784207700,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.01,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.048,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte89lt90f",
+                "limit": 0.72,
+                "volume_at_limit_or_better": 188.71
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte91lt92f",
+                "limit": 0.81,
+                "volume_at_limit_or_better": 0.3
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte93lt94f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte95lt96f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-gte97f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 408.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-16-lt89f",
+                "limit": 0.48,
+                "volume_at_limit_or_better": 1.67
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-17",
+            "stamp": 1784291100,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.004,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.054,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte83lt84f",
+                "limit": 0.74,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte85lt86f",
+                "limit": 0.64,
+                "volume_at_limit_or_better": 8.49
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte87lt88f",
+                "limit": 0.72,
+                "volume_at_limit_or_better": 6.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte89lt90f",
+                "limit": 0.94,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte91f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-lt83f",
+                "limit": 0.92,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-17",
+            "stamp": 1784293200,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.022,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.035,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte83lt84f",
+                "limit": 0.69,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte85lt86f",
+                "limit": 0.64,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte87lt88f",
+                "limit": 0.8,
+                "volume_at_limit_or_better": 9.09
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte89lt90f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 31.5
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte91f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 47.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-lt83f",
+                "limit": 0.86,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-17",
+            "stamp": 1784293800,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.012,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.044,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte83lt84f",
+                "limit": 0.69,
+                "volume_at_limit_or_better": 8.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte85lt86f",
+                "limit": 0.64,
+                "volume_at_limit_or_better": 13.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte87lt88f",
+                "limit": 0.82,
+                "volume_at_limit_or_better": 12.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte89lt90f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 11.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte91f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 9.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-lt83f",
+                "limit": 0.85,
+                "volume_at_limit_or_better": 37.760000000000005
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-17",
+            "stamp": 1784294100,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.003,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.054,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte83lt84f",
+                "limit": 0.69,
+                "volume_at_limit_or_better": 15.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte85lt86f",
+                "limit": 0.64,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte87lt88f",
+                "limit": 0.83,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte89lt90f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte91f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-lt83f",
+                "limit": 0.85,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-17",
+            "stamp": 1784297400,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.016,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.042,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte83lt84f",
+                "limit": 0.81,
+                "volume_at_limit_or_better": 4.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte85lt86f",
+                "limit": 0.53,
+                "volume_at_limit_or_better": 14.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte87lt88f",
+                "limit": 0.76,
+                "volume_at_limit_or_better": 82.49000000000001
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte89lt90f",
+                "limit": 0.94,
+                "volume_at_limit_or_better": 3.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-gte91f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 4.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-17-lt83f",
+                "limit": 0.91,
+                "volume_at_limit_or_better": 84.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-29",
+            "stamp": 1785328800,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.046,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.012,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte76lt77f",
+                "limit": 0.92,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte78lt79f",
+                "limit": 0.62,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte80lt81f",
+                "limit": 0.58,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte82lt83f",
+                "limit": 0.83,
+                "volume_at_limit_or_better": 0.3
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte84f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-lt76f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-29",
+            "stamp": 1785329400,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.016,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.04,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte76lt77f",
+                "limit": 0.89,
+                "volume_at_limit_or_better": 4.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte78lt79f",
+                "limit": 0.62,
+                "volume_at_limit_or_better": 4.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte80lt81f",
+                "limit": 0.59,
+                "volume_at_limit_or_better": 4.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte82lt83f",
+                "limit": 0.89,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte84f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 4.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-lt76f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 60.599999999999994
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-29",
+            "stamp": 1785330900,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.009,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.048,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte76lt77f",
+                "limit": 0.91,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte78lt79f",
+                "limit": 0.55,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte80lt81f",
+                "limit": 0.61,
+                "volume_at_limit_or_better": 50.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte82lt83f",
+                "limit": 0.92,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte84f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-lt76f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-nychigh-2026-07-29",
+            "stamp": 1785331200,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.009,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.048,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte76lt77f",
+                "limit": 0.91,
+                "volume_at_limit_or_better": 2.33
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte78lt79f",
+                "limit": 0.55,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte80lt81f",
+                "limit": 0.61,
+                "volume_at_limit_or_better": 2.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte82lt83f",
+                "limit": 0.92,
+                "volume_at_limit_or_better": 2.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-gte84f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 2.0
+              },
+              {
+                "slug": "tc-temp-nychigh-2026-07-29-lt76f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 61.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-11",
+            "stamp": 1783787100,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.018,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.04,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte69lt70f",
+                "limit": 0.71,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte71lt72f",
+                "limit": 0.53,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte73lt74f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte75lt76f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte77f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-lt69f",
+                "limit": 0.78,
+                "volume_at_limit_or_better": 66.13
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-11",
+            "stamp": 1783787400,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.018,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.04,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte69lt70f",
+                "limit": 0.71,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte71lt72f",
+                "limit": 0.53,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte73lt74f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte75lt76f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte77f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-lt69f",
+                "limit": 0.78,
+                "volume_at_limit_or_better": 20.09
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-11",
+            "stamp": 1783787700,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.018,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.04,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte69lt70f",
+                "limit": 0.71,
+                "volume_at_limit_or_better": 22.63
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte71lt72f",
+                "limit": 0.53,
+                "volume_at_limit_or_better": 10.1
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte73lt74f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte75lt76f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte77f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-lt69f",
+                "limit": 0.78,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-11",
+            "stamp": 1783788000,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.008,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.05,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte69lt70f",
+                "limit": 0.72,
+                "volume_at_limit_or_better": 1.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte71lt72f",
+                "limit": 0.53,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte73lt74f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte75lt76f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte77f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-lt69f",
+                "limit": 0.78,
+                "volume_at_limit_or_better": 7.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-11",
+            "stamp": 1783788300,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.008,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.05,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte69lt70f",
+                "limit": 0.72,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte71lt72f",
+                "limit": 0.53,
+                "volume_at_limit_or_better": 1.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte73lt74f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte75lt76f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte77f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-lt69f",
+                "limit": 0.78,
+                "volume_at_limit_or_better": 16.05
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-11",
+            "stamp": 1783790100,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.006,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.051,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte69lt70f",
+                "limit": 0.69,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte71lt72f",
+                "limit": 0.6,
+                "volume_at_limit_or_better": 4.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte73lt74f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte75lt76f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte77f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-lt69f",
+                "limit": 0.74,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-11",
+            "stamp": 1783790400,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.005,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.05,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte69lt70f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte71lt72f",
+                "limit": 0.59,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte73lt74f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte75lt76f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-gte77f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-11-lt69f",
+                "limit": 0.74,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-14",
+            "stamp": 1784043900,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.01,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.048,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte74lt75f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte76lt77f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte78lt79f",
+                "limit": 0.85,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte80lt81f",
+                "limit": 0.67,
+                "volume_at_limit_or_better": 54.97
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte82f",
+                "limit": 0.5,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-lt74f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-14",
+            "stamp": 1784046300,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.028,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.029,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte74lt75f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte76lt77f",
+                "limit": 0.89,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte78lt79f",
+                "limit": 0.89,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte80lt81f",
+                "limit": 0.67,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte82f",
+                "limit": 0.51,
+                "volume_at_limit_or_better": 0.9
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-lt74f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 252.37
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-14",
+            "stamp": 1784048100,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.019,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.038,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte74lt75f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte76lt77f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte78lt79f",
+                "limit": 0.87,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte80lt81f",
+                "limit": 0.6,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte82f",
+                "limit": 0.55,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-lt74f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-14",
+            "stamp": 1784048400,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.011,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.046,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte74lt75f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte76lt77f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte78lt79f",
+                "limit": 0.91,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte80lt81f",
+                "limit": 0.6,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte82f",
+                "limit": 0.52,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-lt74f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 425.55
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-14",
+            "stamp": 1784048700,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.049,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.01,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte74lt75f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte76lt77f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte78lt79f",
+                "limit": 0.83,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte80lt81f",
+                "limit": 0.6,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-gte82f",
+                "limit": 0.55,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-14-lt74f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 20.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-15",
+            "stamp": 1784132700,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.005,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.052,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-15-gte71lt72f",
+                "limit": 0.85,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-15-gte73lt74f",
+                "limit": 0.74,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-15-gte75lt76f",
+                "limit": 0.55,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-15-gte77lt78f",
+                "limit": 0.91,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-15-gte79f",
+                "limit": 0.94,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-15-lt71f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-17",
+            "stamp": 1784300400,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.008,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.049,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte64lt65f",
+                "limit": 0.83,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte66lt67f",
+                "limit": 0.52,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte68lt69f",
+                "limit": 0.69,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte70lt71f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte72f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 43.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-lt64f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-17",
+            "stamp": 1784300700,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.008,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.049,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte64lt65f",
+                "limit": 0.83,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte66lt67f",
+                "limit": 0.52,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte68lt69f",
+                "limit": 0.69,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte70lt71f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte72f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-lt64f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-17",
+            "stamp": 1784301000,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.008,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.049,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte64lt65f",
+                "limit": 0.83,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte66lt67f",
+                "limit": 0.52,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte68lt69f",
+                "limit": 0.69,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte70lt71f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte72f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-lt64f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-17",
+            "stamp": 1784301600,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.008,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.049,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte64lt65f",
+                "limit": 0.83,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte66lt67f",
+                "limit": 0.52,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte68lt69f",
+                "limit": 0.69,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte70lt71f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte72f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-lt64f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-17",
+            "stamp": 1784301900,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.008,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.049,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte64lt65f",
+                "limit": 0.83,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte66lt67f",
+                "limit": 0.52,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte68lt69f",
+                "limit": 0.69,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte70lt71f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte72f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-lt64f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 18.54
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-17",
+            "stamp": 1784302200,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.008,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.049,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte64lt65f",
+                "limit": 0.83,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte66lt67f",
+                "limit": 0.52,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte68lt69f",
+                "limit": 0.69,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte70lt71f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte72f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-lt64f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-17",
+            "stamp": 1784302500,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.008,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.049,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte64lt65f",
+                "limit": 0.83,
+                "volume_at_limit_or_better": 96.55
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte66lt67f",
+                "limit": 0.52,
+                "volume_at_limit_or_better": 6.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte68lt69f",
+                "limit": 0.69,
+                "volume_at_limit_or_better": 62.83
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte70lt71f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 4.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte72f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 6.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-lt64f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 4.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-17",
+            "stamp": 1784306400,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.02,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.037,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte64lt65f",
+                "limit": 0.86,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte66lt67f",
+                "limit": 0.46,
+                "volume_at_limit_or_better": 8.86
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte68lt69f",
+                "limit": 0.69,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte70lt71f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte72f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-lt64f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-17",
+            "stamp": 1784307900,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.018,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.038,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte64lt65f",
+                "limit": 0.8,
+                "volume_at_limit_or_better": 2.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte66lt67f",
+                "limit": 0.5,
+                "volume_at_limit_or_better": 2.3
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte68lt69f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 2.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte70lt71f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 2.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte72f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 2.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-lt64f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 2.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-17",
+            "stamp": 1784308200,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.018,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.038,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte64lt65f",
+                "limit": 0.8,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte66lt67f",
+                "limit": 0.5,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte68lt69f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte70lt71f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte72f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-lt64f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 64.8
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-17",
+            "stamp": 1784308500,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.018,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.038,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte64lt65f",
+                "limit": 0.8,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte66lt67f",
+                "limit": 0.5,
+                "volume_at_limit_or_better": 11.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte68lt69f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte70lt71f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte72f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-lt64f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-17",
+            "stamp": 1784309400,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.019,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.039,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte64lt65f",
+                "limit": 0.84,
+                "volume_at_limit_or_better": 66.7
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte66lt67f",
+                "limit": 0.49,
+                "volume_at_limit_or_better": 26.470000000000002
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte68lt69f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 31.38
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte70lt71f",
+                "limit": 0.94,
+                "volume_at_limit_or_better": 8.16
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte72f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 19.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-lt64f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 19.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-17",
+            "stamp": 1784310000,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.009,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.048,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte64lt65f",
+                "limit": 0.84,
+                "volume_at_limit_or_better": 10.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte66lt67f",
+                "limit": 0.49,
+                "volume_at_limit_or_better": 130.54999999999998
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte68lt69f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte70lt71f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte72f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-lt64f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-17",
+            "stamp": 1784310300,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.01,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.048,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte64lt65f",
+                "limit": 0.84,
+                "volume_at_limit_or_better": 23.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte66lt67f",
+                "limit": 0.47,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte68lt69f",
+                "limit": 0.72,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte70lt71f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-gte72f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-17-lt64f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-25",
+            "stamp": 1785001800,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.041,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.015,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-25-gte68lt69f",
+                "limit": 0.98,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-25-gte70lt71f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-25-gte72lt73f",
+                "limit": 0.41,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-25-gte74lt75f",
+                "limit": 0.85,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-25-gte76f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-25-lt68f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-27",
+            "stamp": 1785165600,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.006,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.052,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-27-gte68lt69f",
+                "limit": 0.74,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-27-gte70lt71f",
+                "limit": 0.55,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-27-gte72lt73f",
+                "limit": 0.79,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-27-gte74lt75f",
+                "limit": 0.96,
+                "volume_at_limit_or_better": 12.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-27-gte76f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-27-lt68f",
+                "limit": 0.92,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-07-27",
+            "stamp": 1785168600,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.008,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.049,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-07-27-gte68lt69f",
+                "limit": 0.62,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-27-gte70lt71f",
+                "limit": 0.56,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-27-gte72lt73f",
+                "limit": 0.88,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-27-gte74lt75f",
+                "limit": 0.97,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-27-gte76f",
+                "limit": 0.99,
+                "volume_at_limit_or_better": 87.93
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-07-27-lt68f",
+                "limit": 0.93,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-08-03",
+            "stamp": 1785777900,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.001,
+            "persists": true,
+            "edge_with_one_cent_slippage_per_leg": -0.055,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-08-03-gte76lt77f",
+                "limit": 0.86,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-08-03-gte78lt79f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-08-03-gte80lt81f",
+                "limit": 0.68,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-08-03-gte82lt83f",
+                "limit": 0.85,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-08-03-gte84f",
+                "limit": 0.91,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-08-03-lt76f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          },
+          {
+            "event": "temp-sfohigh-2026-08-03",
+            "stamp": 1785778200,
+            "quote_span_seconds": 0.0,
+            "edge_per_basket": 0.001,
+            "persists": false,
+            "edge_with_one_cent_slippage_per_leg": -0.055,
+            "tape_supported": false,
+            "legs": [
+              {
+                "slug": "tc-temp-sfohigh-2026-08-03-gte76lt77f",
+                "limit": 0.86,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-08-03-gte78lt79f",
+                "limit": 0.7,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-08-03-gte80lt81f",
+                "limit": 0.68,
+                "volume_at_limit_or_better": 0.3
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-08-03-gte82lt83f",
+                "limit": 0.85,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-08-03-gte84f",
+                "limit": 0.91,
+                "volume_at_limit_or_better": 0.0
+              },
+              {
+                "slug": "tc-temp-sfohigh-2026-08-03-lt76f",
+                "limit": 0.95,
+                "volume_at_limit_or_better": 0.0
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "observation_screen": {
+    "coverage": {
+      "first_detected_bucket_crossings": 271,
+      "settlement_contradictions": 0,
+      "bucket_crossings_with_a_quote_row": 135
+    },
+    "all_quotes": [],
+    "selected_events": 0,
+    "selected_dates": 0,
+    "selected_with_tape": 0,
+    "selected_paper_pnl": 0.0,
+    "tape_supported_events": 0,
+    "tape_supported_paper_pnl": 0.0
+  }
+}

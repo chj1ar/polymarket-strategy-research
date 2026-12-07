@@ -1,0 +1,1788 @@
+{
+  "midpoint": {
+    "coverage": {
+      "events": 145,
+      "quoted_events": 4
+    },
+    "summary": {
+      "yes": {
+        "eligible_signals": 0,
+        "statuses": {},
+        "fills": 0,
+        "winning": 0,
+        "cost": 0,
+        "pnl": 0,
+        "roi": null,
+        "stressed_pnl": 0,
+        "average_entry": null,
+        "stressed_95pct_pnl": null
+      },
+      "no": {
+        "eligible_signals": 0,
+        "statuses": {},
+        "fills": 0,
+        "winning": 0,
+        "cost": 0,
+        "pnl": 0,
+        "roi": null,
+        "stressed_pnl": 0,
+        "average_entry": null,
+        "stressed_95pct_pnl": null
+      }
+    },
+    "rows": []
+  },
+  "bid_discovery": {
+    "coverage": {
+      "events": 145,
+      "quoted_events": 93
+    },
+    "summary": {
+      "yes": {
+        "eligible_signals": 40,
+        "statuses": {
+          "paper fill": 26,
+          "missed limit": 14
+        },
+        "fills": 26,
+        "winning": 24,
+        "cost": 230.69000000000005,
+        "pnl": 9.31,
+        "roi": 0.040357189301660226,
+        "stressed_pnl": 6.800000000000001,
+        "average_entry": 0.8815384615384614,
+        "stressed_95pct_pnl": null
+      },
+      "no": {
+        "eligible_signals": 40,
+        "statuses": {
+          "paper fill": 25,
+          "missed limit": 15
+        },
+        "fills": 25,
+        "winning": 1,
+        "cost": 28.909999999999997,
+        "pnl": -18.909999999999997,
+        "roi": -0.6540989277066759,
+        "stressed_pnl": -21.519999999999992,
+        "average_entry": 0.11000000000000001,
+        "stressed_95pct_pnl": null
+      }
+    },
+    "rows": [
+      {
+        "slug": "tc-temp-miahigh-2026-07-22-gte92lt93f",
+        "station": "miahigh",
+        "day": "2026-07-22",
+        "cutoff": 1784743200.0,
+        "before": [
+          1784743151.0,
+          0.89,
+          0.96
+        ],
+        "after": [
+          1784743274.0,
+          0.89,
+          0.95
+        ],
+        "signal_bid": 0.89,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Miami International Airport (KMIA) in Miami for 2026-07-22 as reported by the National Weather Service's Climatological Report (Daily) be between 92F and 93F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-23T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.95,
+          "cost": 9.53,
+          "pnl": 0.47,
+          "stressed_pnl": 0.38
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.11,
+          "cost": 1.16,
+          "pnl": -1.16,
+          "stressed_pnl": -1.26
+        }
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-07-23-gte92lt93f",
+        "station": "miahigh",
+        "day": "2026-07-23",
+        "cutoff": 1784829600.0,
+        "before": [
+          1784829596.0,
+          0.82,
+          0.83
+        ],
+        "after": [
+          1784829721.0,
+          0.8,
+          0.84
+        ],
+        "signal_bid": 0.82,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Miami International Airport (KMIA) in Miami for 2026-07-23 as reported by the National Weather Service's Climatological Report (Daily) be between 92F and 93F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-24T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "missed limit"
+        },
+        "no": {
+          "status": "missed limit"
+        }
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-07-24-lt80f",
+        "station": "laxhigh",
+        "day": "2026-07-24",
+        "cutoff": 1784926800.0,
+        "before": [
+          1784926720.0,
+          0.86,
+          0.88
+        ],
+        "after": [
+          1784926845.0,
+          0.87,
+          0.93
+        ],
+        "signal_bid": 0.86,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Los Angeles International Airport (KLAX) in Los Angeles for 2026-07-24 as reported by the National Weather Service's Climatological Report (Daily) be less than or equal to 79F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-25T12:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "missed limit"
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.13,
+          "cost": 1.37,
+          "pnl": -1.37,
+          "stressed_pnl": -1.47
+        }
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-07-24-gte81lt82f",
+        "station": "nychigh",
+        "day": "2026-07-24",
+        "cutoff": 1784916000.0,
+        "before": [
+          1784915878.0,
+          0.75,
+          0.76
+        ],
+        "after": [
+          1784916128.0,
+          0.74,
+          0.75
+        ],
+        "signal_bid": 0.75,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "no",
+        "description": "Will the highest temperature recorded at Central Park (KNYC) in New York City for 2026-07-24 as reported by the National Weather Service's Climatological Report (Daily) be between 81F and 82F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-25T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.75,
+          "cost": 7.61,
+          "pnl": -7.61,
+          "stressed_pnl": -7.71
+        },
+        "no": {
+          "status": "missed limit"
+        }
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-07-25-gte79lt80f",
+        "station": "laxhigh",
+        "day": "2026-07-25",
+        "cutoff": 1785013200.0,
+        "before": [
+          1785013154.0,
+          0.94,
+          0.97
+        ],
+        "after": [
+          1785013281.0,
+          0.94,
+          0.97
+        ],
+        "signal_bid": 0.94,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Los Angeles International Airport (KLAX) in Los Angeles for 2026-07-25 as reported by the National Weather Service's Climatological Report (Daily) be between 79F and 80F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-26T12:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.97,
+          "cost": 9.72,
+          "pnl": 0.28,
+          "stressed_pnl": 0.19
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.06,
+          "cost": 0.63,
+          "pnl": -0.63,
+          "stressed_pnl": -0.74
+        }
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-07-25-gte92lt93f",
+        "station": "miahigh",
+        "day": "2026-07-25",
+        "cutoff": 1785002400.0,
+        "before": [
+          1785002348.0,
+          0.93,
+          0.94
+        ],
+        "after": [
+          1785002474.0,
+          0.93,
+          0.94
+        ],
+        "signal_bid": 0.93,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Miami International Airport (KMIA) in Miami for 2026-07-25 as reported by the National Weather Service's Climatological Report (Daily) be between 92F and 93F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-26T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.94,
+          "cost": 9.43,
+          "pnl": 0.57,
+          "stressed_pnl": 0.47
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.07,
+          "cost": 0.74,
+          "pnl": -0.74,
+          "stressed_pnl": -0.84
+        }
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-07-25-gte80lt81f",
+        "station": "nychigh",
+        "day": "2026-07-25",
+        "cutoff": 1785002400.0,
+        "before": [
+          1785002348.0,
+          0.81,
+          0.82
+        ],
+        "after": [
+          1785002474.0,
+          0.77,
+          0.82
+        ],
+        "signal_bid": 0.81,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Central Park (KNYC) in New York City for 2026-07-25 as reported by the National Weather Service's Climatological Report (Daily) be between 80F and 81F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-26T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.82,
+          "cost": 8.29,
+          "pnl": 1.71,
+          "stressed_pnl": 1.62
+        },
+        "no": {
+          "status": "missed limit"
+        }
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-07-26-gte79lt80f",
+        "station": "laxhigh",
+        "day": "2026-07-26",
+        "cutoff": 1785099600.0,
+        "before": [
+          1785099576.0,
+          0.82,
+          0.85
+        ],
+        "after": [
+          1785099704.0,
+          0.78,
+          0.84
+        ],
+        "signal_bid": 0.82,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Los Angeles International Airport (KLAX) in Los Angeles for 2026-07-26 as reported by the National Weather Service's Climatological Report (Daily) be between 79F and 80F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-27T12:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.84,
+          "cost": 8.48,
+          "pnl": 1.52,
+          "stressed_pnl": 1.42
+        },
+        "no": {
+          "status": "missed limit"
+        }
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-07-26-gte83lt84f",
+        "station": "nychigh",
+        "day": "2026-07-26",
+        "cutoff": 1785088800.0,
+        "before": [
+          1785088782.0,
+          0.9,
+          0.93
+        ],
+        "after": [
+          1785088905.0,
+          0.89,
+          0.93
+        ],
+        "signal_bid": 0.9,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "no",
+        "description": "Will the highest temperature recorded at Central Park (KNYC) in New York City for 2026-07-26 as reported by the National Weather Service's Climatological Report (Daily) be between 83F and 84F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-27T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.93,
+          "cost": 9.34,
+          "pnl": -9.34,
+          "stressed_pnl": -9.43
+        },
+        "no": {
+          "status": "missed limit"
+        }
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-07-26-gte69lt70f",
+        "station": "sfohigh",
+        "day": "2026-07-26",
+        "cutoff": 1785099600.0,
+        "before": [
+          1785099576.0,
+          0.77,
+          0.78
+        ],
+        "after": [
+          1785099704.0,
+          0.77,
+          0.78
+        ],
+        "signal_bid": 0.77,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at San Francisco International Airport (KSFO) in San Francisco for 2026-07-26 as reported by the National Weather Service's Climatological Report (Daily) be between 69F and 70F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-27T12:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.78,
+          "cost": 7.9,
+          "pnl": 2.1,
+          "stressed_pnl": 2.0
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.23,
+          "cost": 2.41,
+          "pnl": -2.41,
+          "stressed_pnl": -2.51
+        }
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-07-27-lt90f",
+        "station": "mdwhigh",
+        "day": "2026-07-27",
+        "cutoff": 1785178800.0,
+        "before": [
+          1785178775.0,
+          0.95,
+          0.97
+        ],
+        "after": [
+          1785178904.0,
+          0.96,
+          0.98
+        ],
+        "signal_bid": 0.95,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Chicago Midway Airport (KMDW) in Chicago for 2026-07-27 as reported by the National Weather Service's Climatological Report (Daily) be less than or equal to 89F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-28T10:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "missed limit"
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.04,
+          "cost": 0.42,
+          "pnl": -0.42,
+          "stressed_pnl": -0.53
+        }
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-07-27-gte91lt92f",
+        "station": "miahigh",
+        "day": "2026-07-27",
+        "cutoff": 1785175200.0,
+        "before": [
+          1785175120.0,
+          0.78,
+          0.86
+        ],
+        "after": [
+          1785175248.0,
+          0.77,
+          0.83
+        ],
+        "signal_bid": 0.78,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Miami International Airport (KMIA) in Miami for 2026-07-27 as reported by the National Weather Service's Climatological Report (Daily) be between 91F and 92F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-28T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.83,
+          "cost": 8.38,
+          "pnl": 1.62,
+          "stressed_pnl": 1.52
+        },
+        "no": {
+          "status": "missed limit"
+        }
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-07-27-gte83lt84f",
+        "station": "nychigh",
+        "day": "2026-07-27",
+        "cutoff": 1785175200.0,
+        "before": [
+          1785175120.0,
+          0.94,
+          0.96
+        ],
+        "after": [
+          1785175248.0,
+          0.92,
+          0.94
+        ],
+        "signal_bid": 0.94,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Central Park (KNYC) in New York City for 2026-07-27 as reported by the National Weather Service's Climatological Report (Daily) be between 83F and 84F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-28T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.94,
+          "cost": 9.43,
+          "pnl": 0.57,
+          "stressed_pnl": 0.47
+        },
+        "no": {
+          "status": "missed limit"
+        }
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-07-28-gte78lt79f",
+        "station": "laxhigh",
+        "day": "2026-07-28",
+        "cutoff": 1785272400.0,
+        "before": [
+          1785272368.0,
+          0.92,
+          0.94
+        ],
+        "after": [
+          1785272491.0,
+          0.91,
+          0.94
+        ],
+        "signal_bid": 0.92,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Los Angeles International Airport (KLAX) in Los Angeles for 2026-07-28 as reported by the National Weather Service's Climatological Report (Daily) be between 78F and 79F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-29T12:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.94,
+          "cost": 9.43,
+          "pnl": 0.57,
+          "stressed_pnl": 0.47
+        },
+        "no": {
+          "status": "missed limit"
+        }
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-07-28-gte79lt80f",
+        "station": "mdwhigh",
+        "day": "2026-07-28",
+        "cutoff": 1785265200.0,
+        "before": [
+          1785265116.0,
+          0.75,
+          0.76
+        ],
+        "after": [
+          1785265239.0,
+          0.77,
+          0.78
+        ],
+        "signal_bid": 0.75,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Chicago Midway Airport (KMDW) in Chicago for 2026-07-28 as reported by the National Weather Service's Climatological Report (Daily) be between 79F and 80F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-29T10:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "missed limit"
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.23,
+          "cost": 2.41,
+          "pnl": -2.41,
+          "stressed_pnl": -2.51
+        }
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-07-28-gte79lt80f",
+        "station": "nychigh",
+        "day": "2026-07-28",
+        "cutoff": 1785261600.0,
+        "before": [
+          1785261578.0,
+          0.93,
+          0.95
+        ],
+        "after": [
+          1785261708.0,
+          0.95,
+          0.96
+        ],
+        "signal_bid": 0.93,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Central Park (KNYC) in New York City for 2026-07-28 as reported by the National Weather Service's Climatological Report (Daily) be between 79F and 80F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-29T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "missed limit"
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.05,
+          "cost": 0.53,
+          "pnl": -0.53,
+          "stressed_pnl": -0.63
+        }
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-07-30-gte96lt97f",
+        "station": "miahigh",
+        "day": "2026-07-30",
+        "cutoff": 1785434400.0,
+        "before": [
+          1785434335.0,
+          0.82,
+          0.83
+        ],
+        "after": [
+          1785434458.0,
+          0.8,
+          0.81
+        ],
+        "signal_bid": 0.82,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Miami International Airport (KMIA) in Miami for 2026-07-30 as reported by the National Weather Service's Climatological Report (Daily) be between 96F and 97F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-31T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.81,
+          "cost": 8.19,
+          "pnl": 1.81,
+          "stressed_pnl": 1.71
+        },
+        "no": {
+          "status": "missed limit"
+        }
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-07-30-lt77f",
+        "station": "nychigh",
+        "day": "2026-07-30",
+        "cutoff": 1785434400.0,
+        "before": [
+          1785434335.0,
+          0.86,
+          0.87
+        ],
+        "after": [
+          1785434458.0,
+          0.86,
+          0.88
+        ],
+        "signal_bid": 0.86,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Central Park (KNYC) in New York City for 2026-07-30 as reported by the National Weather Service's Climatological Report (Daily) be less than or equal to 76F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-31T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "missed limit"
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.14,
+          "cost": 1.47,
+          "pnl": -1.47,
+          "stressed_pnl": -1.58
+        }
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-07-30-gte73lt74f",
+        "station": "sfohigh",
+        "day": "2026-07-30",
+        "cutoff": 1785445200.0,
+        "before": [
+          1785445115.0,
+          0.93,
+          0.97
+        ],
+        "after": [
+          1785445242.0,
+          0.84,
+          0.85
+        ],
+        "signal_bid": 0.93,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at San Francisco International Airport (KSFO) in San Francisco for 2026-07-30 as reported by the National Weather Service's Climatological Report (Daily) be between 73F and 74F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-31T12:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.85,
+          "cost": 8.58,
+          "pnl": 1.42,
+          "stressed_pnl": 1.33
+        },
+        "no": {
+          "status": "missed limit"
+        }
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-08-02-gte78lt79f",
+        "station": "laxhigh",
+        "day": "2026-08-02",
+        "cutoff": 1785704400.0,
+        "before": [
+          1785704312.0,
+          0.92,
+          0.93
+        ],
+        "after": [
+          1785704438.0,
+          0.92,
+          0.93
+        ],
+        "signal_bid": 0.92,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Los Angeles International Airport (KLAX) in Los Angeles for 2026-08-02 as reported by the National Weather Service's Climatological Report (Daily) be between 78F and 79F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-03T12:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.93,
+          "cost": 9.34,
+          "pnl": 0.66,
+          "stressed_pnl": 0.57
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.08,
+          "cost": 0.84,
+          "pnl": -0.84,
+          "stressed_pnl": -0.95
+        }
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-08-02-gte90lt91f",
+        "station": "miahigh",
+        "day": "2026-08-02",
+        "cutoff": 1785693600.0,
+        "before": [
+          1785693525.0,
+          0.89,
+          0.9
+        ],
+        "after": [
+          1785693648.0,
+          0.89,
+          0.9
+        ],
+        "signal_bid": 0.89,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Miami International Airport (KMIA) in Miami for 2026-08-02 as reported by the National Weather Service's Climatological Report (Daily) be between 90F and 91F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-03T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.9,
+          "cost": 9.05,
+          "pnl": 0.95,
+          "stressed_pnl": 0.85
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.11,
+          "cost": 1.16,
+          "pnl": -1.16,
+          "stressed_pnl": -1.26
+        }
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-08-02-gte82lt83f",
+        "station": "nychigh",
+        "day": "2026-08-02",
+        "cutoff": 1785693600.0,
+        "before": [
+          1785693525.0,
+          0.86,
+          0.87
+        ],
+        "after": [
+          1785693648.0,
+          0.86,
+          0.87
+        ],
+        "signal_bid": 0.86,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Central Park (KNYC) in New York City for 2026-08-02 as reported by the National Weather Service's Climatological Report (Daily) be between 82F and 83F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-03T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.87,
+          "cost": 8.77,
+          "pnl": 1.23,
+          "stressed_pnl": 1.14
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.14,
+          "cost": 1.47,
+          "pnl": -1.47,
+          "stressed_pnl": -1.58
+        }
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-08-03-gte80lt81f",
+        "station": "mdwhigh",
+        "day": "2026-08-03",
+        "cutoff": 1785783600.0,
+        "before": [
+          1785783594.0,
+          0.79,
+          0.8
+        ],
+        "after": [
+          1785783717.0,
+          0.8,
+          0.81
+        ],
+        "signal_bid": 0.79,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "no",
+        "description": "Will the highest temperature recorded at Chicago Midway Airport (KMDW) in Chicago for 2026-08-03 as reported by the National Weather Service's Climatological Report (Daily) be between 80F and 81F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-04T10:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "missed limit"
+        },
+        "no": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.2,
+          "cost": 2.1,
+          "pnl": 7.9,
+          "stressed_pnl": 7.8
+        }
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-08-04-gte77lt78f",
+        "station": "laxhigh",
+        "day": "2026-08-04",
+        "cutoff": 1785877200.0,
+        "before": [
+          1785877086.0,
+          0.92,
+          0.94
+        ],
+        "after": [
+          1785877335.0,
+          0.91,
+          0.94
+        ],
+        "signal_bid": 0.92,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Los Angeles International Airport (KLAX) in Los Angeles for 2026-08-04 as reported by the National Weather Service's Climatological Report (Daily) be between 77F and 78F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-05T12:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.94,
+          "cost": 9.43,
+          "pnl": 0.57,
+          "stressed_pnl": 0.47
+        },
+        "no": {
+          "status": "missed limit"
+        }
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-08-04-gte92lt93f",
+        "station": "miahigh",
+        "day": "2026-08-04",
+        "cutoff": 1785866400.0,
+        "before": [
+          1785866287.0,
+          0.89,
+          0.9
+        ],
+        "after": [
+          1785866532.0,
+          0.96,
+          0.97
+        ],
+        "signal_bid": 0.89,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Miami International Airport (KMIA) in Miami for 2026-08-04 as reported by the National Weather Service's Climatological Report (Daily) be between 92F and 93F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-05T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "missed limit"
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.04,
+          "cost": 0.42,
+          "pnl": -0.42,
+          "stressed_pnl": -0.53
+        }
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-08-05-gte83lt84f",
+        "station": "mdwhigh",
+        "day": "2026-08-05",
+        "cutoff": 1785956400.0,
+        "before": [
+          1785956298.0,
+          0.93,
+          0.94
+        ],
+        "after": [
+          1785956545.0,
+          0.93,
+          0.94
+        ],
+        "signal_bid": 0.93,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Chicago Midway Airport (KMDW) in Chicago for 2026-08-05 as reported by the National Weather Service's Climatological Report (Daily) be between 83F and 84F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-06T10:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.94,
+          "cost": 9.43,
+          "pnl": 0.57,
+          "stressed_pnl": 0.47
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.07,
+          "cost": 0.74,
+          "pnl": -0.74,
+          "stressed_pnl": -0.84
+        }
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-08-05-gte82lt83f",
+        "station": "nychigh",
+        "day": "2026-08-05",
+        "cutoff": 1785952800.0,
+        "before": [
+          1785952796.0,
+          0.93,
+          0.95
+        ],
+        "after": [
+          1785952926.0,
+          0.93,
+          0.95
+        ],
+        "signal_bid": 0.93,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Central Park (KNYC) in New York City for 2026-08-05 as reported by the National Weather Service's Climatological Report (Daily) be between 82F and 83F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-06T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.95,
+          "cost": 9.53,
+          "pnl": 0.47,
+          "stressed_pnl": 0.38
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.07,
+          "cost": 0.74,
+          "pnl": -0.74,
+          "stressed_pnl": -0.84
+        }
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-08-05-lt74f",
+        "station": "sfohigh",
+        "day": "2026-08-05",
+        "cutoff": 1785963600.0,
+        "before": [
+          1785963487.0,
+          0.95,
+          0.96
+        ],
+        "after": [
+          1785963732.0,
+          0.95,
+          0.96
+        ],
+        "signal_bid": 0.95,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at San Francisco International Airport (KSFO) in San Francisco for 2026-08-05 as reported by the National Weather Service's Climatological Report (Daily) be less than or equal to 73F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-06T12:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.96,
+          "cost": 9.62,
+          "pnl": 0.38,
+          "stressed_pnl": 0.28
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.05,
+          "cost": 0.53,
+          "pnl": -0.53,
+          "stressed_pnl": -0.63
+        }
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-08-06-gte87lt88f",
+        "station": "miahigh",
+        "day": "2026-08-06",
+        "cutoff": 1786039200.0,
+        "before": [
+          1786039132.0,
+          0.91,
+          0.92
+        ],
+        "after": [
+          1786039257.0,
+          0.92,
+          0.93
+        ],
+        "signal_bid": 0.91,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Miami International Airport (KMIA) in Miami for 2026-08-06 as reported by the National Weather Service's Climatological Report (Daily) be between 87F and 88F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-07T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "missed limit"
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.08,
+          "cost": 0.84,
+          "pnl": -0.84,
+          "stressed_pnl": -0.95
+        }
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-08-06-gte88lt89f",
+        "station": "nychigh",
+        "day": "2026-08-06",
+        "cutoff": 1786039200.0,
+        "before": [
+          1786039132.0,
+          0.8,
+          0.83
+        ],
+        "after": [
+          1786039257.0,
+          0.78,
+          0.81
+        ],
+        "signal_bid": 0.8,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Central Park (KNYC) in New York City for 2026-08-06 as reported by the National Weather Service's Climatological Report (Daily) be between 88F and 89F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-07T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.81,
+          "cost": 8.19,
+          "pnl": 1.81,
+          "stressed_pnl": 1.71
+        },
+        "no": {
+          "status": "missed limit"
+        }
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-08-06-gte72lt73f",
+        "station": "sfohigh",
+        "day": "2026-08-06",
+        "cutoff": 1786050000.0,
+        "before": [
+          1786049931.0,
+          0.83,
+          0.84
+        ],
+        "after": [
+          1786050054.0,
+          0.85,
+          0.86
+        ],
+        "signal_bid": 0.83,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at San Francisco International Airport (KSFO) in San Francisco for 2026-08-06 as reported by the National Weather Service's Climatological Report (Daily) be between 72F and 73F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-07T12:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "missed limit"
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.15,
+          "cost": 1.58,
+          "pnl": -1.58,
+          "stressed_pnl": -1.68
+        }
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-08-07-gte79lt80f",
+        "station": "laxhigh",
+        "day": "2026-08-07",
+        "cutoff": 1786136400.0,
+        "before": [
+          1786136377.0,
+          0.84,
+          0.88
+        ],
+        "after": [
+          1786136500.0,
+          0.86,
+          0.89
+        ],
+        "signal_bid": 0.84,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Los Angeles International Airport (KLAX) in Los Angeles for 2026-08-07 as reported by the National Weather Service's Climatological Report (Daily) be between 79F and 80F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-08T12:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "missed limit"
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.14,
+          "cost": 1.47,
+          "pnl": -1.47,
+          "stressed_pnl": -1.58
+        }
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-08-07-lt73f",
+        "station": "sfohigh",
+        "day": "2026-08-07",
+        "cutoff": 1786136400.0,
+        "before": [
+          1786136377.0,
+          0.94,
+          0.97
+        ],
+        "after": [
+          1786136500.0,
+          0.93,
+          0.97
+        ],
+        "signal_bid": 0.94,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at San Francisco International Airport (KSFO) in San Francisco for 2026-08-07 as reported by the National Weather Service's Climatological Report (Daily) be less than or equal to 72F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-08T12:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.97,
+          "cost": 9.72,
+          "pnl": 0.28,
+          "stressed_pnl": 0.19
+        },
+        "no": {
+          "status": "missed limit"
+        }
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-08-08-gte78lt79f",
+        "station": "laxhigh",
+        "day": "2026-08-08",
+        "cutoff": 1786222800.0,
+        "before": [
+          1786222752.0,
+          0.87,
+          0.91
+        ],
+        "after": [
+          1786222875.0,
+          0.86,
+          0.88
+        ],
+        "signal_bid": 0.87,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Los Angeles International Airport (KLAX) in Los Angeles for 2026-08-08 as reported by the National Weather Service's Climatological Report (Daily) be between 78F and 79F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-09T12:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.88,
+          "cost": 8.86,
+          "pnl": 1.14,
+          "stressed_pnl": 1.04
+        },
+        "no": {
+          "status": "missed limit"
+        }
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-08-08-lt89f",
+        "station": "nychigh",
+        "day": "2026-08-08",
+        "cutoff": 1786212000.0,
+        "before": [
+          1786211963.0,
+          0.79,
+          0.81
+        ],
+        "after": [
+          1786212086.0,
+          0.79,
+          0.81
+        ],
+        "signal_bid": 0.79,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Central Park (KNYC) in New York City for 2026-08-08 as reported by the National Weather Service's Climatological Report (Daily) be less than or equal to 88F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-09T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.81,
+          "cost": 8.19,
+          "pnl": 1.81,
+          "stressed_pnl": 1.71
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.21,
+          "cost": 2.2,
+          "pnl": -2.2,
+          "stressed_pnl": -2.3
+        }
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-08-09-gte79lt80f",
+        "station": "laxhigh",
+        "day": "2026-08-09",
+        "cutoff": 1786309200.0,
+        "before": [
+          1786309199.0,
+          0.9,
+          0.93
+        ],
+        "after": [
+          1786309322.0,
+          0.91,
+          0.95
+        ],
+        "signal_bid": 0.9,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Los Angeles International Airport (KLAX) in Los Angeles for 2026-08-09 as reported by the National Weather Service's Climatological Report (Daily) be between 79F and 80F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-10T12:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "missed limit"
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.09,
+          "cost": 0.95,
+          "pnl": -0.95,
+          "stressed_pnl": -1.05
+        }
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-08-09-lt76f",
+        "station": "sfohigh",
+        "day": "2026-08-09",
+        "cutoff": 1786309200.0,
+        "before": [
+          1786309199.0,
+          0.93,
+          0.98
+        ],
+        "after": [
+          1786309322.0,
+          0.94,
+          0.98
+        ],
+        "signal_bid": 0.93,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at San Francisco International Airport (KSFO) in San Francisco for 2026-08-09 as reported by the National Weather Service's Climatological Report (Daily) be less than or equal to 75F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-10T12:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.98,
+          "cost": 9.81,
+          "pnl": 0.19,
+          "stressed_pnl": 0.09
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.06,
+          "cost": 0.63,
+          "pnl": -0.63,
+          "stressed_pnl": -0.74
+        }
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-08-10-gte78lt79f",
+        "station": "laxhigh",
+        "day": "2026-08-10",
+        "cutoff": 1786395600.0,
+        "before": [
+          1786395491.0,
+          0.75,
+          0.76
+        ],
+        "after": [
+          1786395742.0,
+          0.55,
+          0.63
+        ],
+        "signal_bid": 0.75,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Los Angeles International Airport (KLAX) in Los Angeles for 2026-08-10 as reported by the National Weather Service's Climatological Report (Daily) be between 78F and 79F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-11T12:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.63,
+          "cost": 6.44,
+          "pnl": 3.56,
+          "stressed_pnl": 3.46
+        },
+        "no": {
+          "status": "missed limit"
+        }
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-08-10-gte92lt93f",
+        "station": "miahigh",
+        "day": "2026-08-10",
+        "cutoff": 1786384800.0,
+        "before": [
+          1786384744.0,
+          0.85,
+          0.88
+        ],
+        "after": [
+          1786384868.0,
+          0.86,
+          0.89
+        ],
+        "signal_bid": 0.85,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Miami International Airport (KMIA) in Miami for 2026-08-10 as reported by the National Weather Service's Climatological Report (Daily) be between 92F and 93F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-11T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "missed limit"
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.14,
+          "cost": 1.47,
+          "pnl": -1.47,
+          "stressed_pnl": -1.58
+        }
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-08-10-lt89f",
+        "station": "nychigh",
+        "day": "2026-08-10",
+        "cutoff": 1786384800.0,
+        "before": [
+          1786384744.0,
+          0.94,
+          0.96
+        ],
+        "after": [
+          1786384868.0,
+          0.94,
+          0.97
+        ],
+        "signal_bid": 0.94,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Central Park (KNYC) in New York City for 2026-08-10 as reported by the National Weather Service's Climatological Report (Daily) be less than or equal to 88F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-08-11T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "missed limit"
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.06,
+          "cost": 0.63,
+          "pnl": -0.63,
+          "stressed_pnl": -0.74
+        }
+      }
+    ]
+  },
+  "bid_earlier": {
+    "coverage": {
+      "events": 35,
+      "quoted_events": 26
+    },
+    "summary": {
+      "yes": {
+        "eligible_signals": 7,
+        "statuses": {
+          "missed limit": 2,
+          "paper fill": 5
+        },
+        "fills": 5,
+        "winning": 4,
+        "cost": 44.290000000000006,
+        "pnl": -4.289999999999999,
+        "roi": -0.09686159403928649,
+        "stressed_pnl": -4.760000000000001,
+        "average_entry": 0.8800000000000001,
+        "stressed_95pct_pnl": null
+      },
+      "no": {
+        "eligible_signals": 7,
+        "statuses": {
+          "paper fill": 6,
+          "missed limit": 1
+        },
+        "fills": 6,
+        "winning": 1,
+        "cost": 7.140000000000001,
+        "pnl": 2.8599999999999994,
+        "roi": 0.40056022408963576,
+        "stressed_pnl": 2.2199999999999998,
+        "average_entry": 0.11333333333333333,
+        "stressed_95pct_pnl": null
+      }
+    },
+    "rows": [
+      {
+        "slug": "tc-temp-mdwhigh-2026-07-11-gte83lt84f",
+        "station": "mdwhigh",
+        "day": "2026-07-11",
+        "cutoff": 1783796400.0,
+        "before": [
+          1783796344.0,
+          0.92,
+          0.96
+        ],
+        "after": [
+          1783796468.0,
+          0.92,
+          0.97
+        ],
+        "signal_bid": 0.92,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Chicago Midway Airport (KMDW) in Chicago for 2026-07-11 as reported by the National Weather Service's Climatological Report (Daily) be between 83F and 84F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-12T10:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "missed limit"
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.08,
+          "cost": 0.84,
+          "pnl": -0.84,
+          "stressed_pnl": -0.95
+        }
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-07-11-lt81f",
+        "station": "nychigh",
+        "day": "2026-07-11",
+        "cutoff": 1783792800.0,
+        "before": [
+          1783792776.0,
+          0.85,
+          0.98
+        ],
+        "after": [
+          1783792898.0,
+          0.86,
+          0.91
+        ],
+        "signal_bid": 0.85,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "no",
+        "description": "Will the highest temperature recorded at Central Park (KNYC) in New York City for 2026-07-11 as reported by the National Weather Service's Climatological Report (Daily) be less than or equal to 80F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-12T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.91,
+          "cost": 9.15,
+          "pnl": -9.15,
+          "stressed_pnl": -9.24
+        },
+        "no": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.14,
+          "cost": 1.47,
+          "pnl": 8.53,
+          "stressed_pnl": 8.42
+        }
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-07-11-lt69f",
+        "station": "sfohigh",
+        "day": "2026-07-11",
+        "cutoff": 1783803600.0,
+        "before": [
+          1783803490.0,
+          0.92,
+          0.97
+        ],
+        "after": [
+          1783803737.0,
+          0.94,
+          0.96
+        ],
+        "signal_bid": 0.92,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at San Francisco International Airport (KSFO) in San Francisco for 2026-07-11 as reported by the National Weather Service's Climatological Report (Daily) be less than or equal to 68F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-12T12:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.96,
+          "cost": 9.62,
+          "pnl": 0.38,
+          "stressed_pnl": 0.28
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.06,
+          "cost": 0.63,
+          "pnl": -0.63,
+          "stressed_pnl": -0.74
+        }
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-07-13-gte92lt93f",
+        "station": "miahigh",
+        "day": "2026-07-13",
+        "cutoff": 1783965600.0,
+        "before": [
+          1783965553.0,
+          0.79,
+          0.86
+        ],
+        "after": [
+          1783965674.0,
+          0.79,
+          0.88
+        ],
+        "signal_bid": 0.79,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Miami International Airport (KMIA) in Miami for 2026-07-13 as reported by the National Weather Service's Climatological Report (Daily) be between 92F and 93F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-14T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "missed limit"
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.21,
+          "cost": 2.2,
+          "pnl": -2.2,
+          "stressed_pnl": -2.3
+        }
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-07-15-gte80lt81f",
+        "station": "laxhigh",
+        "day": "2026-07-15",
+        "cutoff": 1784149200.0,
+        "before": [
+          1784149165.0,
+          0.89,
+          0.91
+        ],
+        "after": [
+          1784149287.0,
+          0.89,
+          0.91
+        ],
+        "signal_bid": 0.89,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Los Angeles International Airport (KLAX) in Los Angeles for 2026-07-15 as reported by the National Weather Service's Climatological Report (Daily) be between 80F and 81F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-16T12:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.91,
+          "cost": 9.15,
+          "pnl": 0.85,
+          "stressed_pnl": 0.76
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.11,
+          "cost": 1.16,
+          "pnl": -1.16,
+          "stressed_pnl": -1.26
+        }
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-07-15-lt97f",
+        "station": "nychigh",
+        "day": "2026-07-15",
+        "cutoff": 1784138400.0,
+        "before": [
+          1784138305.0,
+          0.76,
+          0.77
+        ],
+        "after": [
+          1784138549.0,
+          0.68,
+          0.69
+        ],
+        "signal_bid": 0.76,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Central Park (KNYC) in New York City for 2026-07-15 as reported by the National Weather Service's Climatological Report (Daily) be less than or equal to 96F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-16T09:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.69,
+          "cost": 7.03,
+          "pnl": 2.97,
+          "stressed_pnl": 2.87
+        },
+        "no": {
+          "status": "missed limit"
+        }
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-07-16-lt92f",
+        "station": "mdwhigh",
+        "day": "2026-07-16",
+        "cutoff": 1784228400.0,
+        "before": [
+          1784228396.0,
+          0.9,
+          0.93
+        ],
+        "after": [
+          1784228518.0,
+          0.92,
+          0.93
+        ],
+        "signal_bid": 0.9,
+        "coverage": "6/6",
+        "full_coverage": true,
+        "winner": "yes",
+        "description": "Will the highest temperature recorded at Chicago Midway Airport (KMDW) in Chicago for 2026-07-16 as reported by the National Weather Service's Climatological Report (Daily) be less than or equal to 91F? Outcome verified from NWS Climatological Report.",
+        "scheduled_end": "2026-07-17T10:00:00Z",
+        "status": "MARKET_STATUS_RESOLVED",
+        "yes": {
+          "status": "paper fill",
+          "won": true,
+          "entry": 0.93,
+          "cost": 9.34,
+          "pnl": 0.66,
+          "stressed_pnl": 0.57
+        },
+        "no": {
+          "status": "paper fill",
+          "won": false,
+          "entry": 0.08,
+          "cost": 0.84,
+          "pnl": -0.84,
+          "stressed_pnl": -0.95
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,480 @@
+{
+  "linked-payout-screen-weather.json": {
+    "frame_times": [
+      "2026-12-03T21:24:49.434170+00:00",
+      "2026-12-03T21:25:01.925395+00:00",
+      "2026-12-03T21:25:14.724504+00:00",
+      "2026-12-03T21:25:27.417720+00:00",
+      "2026-12-03T21:25:39.901506+00:00"
+    ],
+    "families": {
+      "Temperature": {
+        "pairs": 1060,
+        "event_groups": 112,
+        "sizes": {
+          "5": {
+            "priced_snapshots": 550,
+            "distinct_priced_pairs": 110,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 7.90723,
+              "pnl": -2.90723,
+              "frame": 0,
+              "legs": [
+                "highest-temperature-in-seoul-on-december-5-2026-10c",
+                "lowest-temperature-in-seoul-on-december-5-2026-11corhigher"
+              ]
+            }
+          },
+          "10": {
+            "priced_snapshots": 540,
+            "distinct_priced_pairs": 108,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 15.81446,
+              "pnl": -5.81446,
+              "frame": 0,
+              "legs": [
+                "highest-temperature-in-seoul-on-december-5-2026-10c",
+                "lowest-temperature-in-seoul-on-december-5-2026-11corhigher"
+              ]
+            }
+          },
+          "25": {
+            "priced_snapshots": 495,
+            "distinct_priced_pairs": 99,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 39.58607,
+              "pnl": -14.58607,
+              "frame": 0,
+              "legs": [
+                "highest-temperature-in-seoul-on-december-5-2026-10c",
+                "lowest-temperature-in-seoul-on-december-5-2026-11corhigher"
+              ]
+            }
+          },
+          "50": {
+            "priced_snapshots": 480,
+            "distinct_priced_pairs": 96,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 79.37179,
+              "pnl": -29.37179,
+              "frame": 0,
+              "legs": [
+                "highest-temperature-in-seoul-on-december-5-2026-10c",
+                "lowest-temperature-in-seoul-on-december-5-2026-11corhigher"
+              ]
+            }
+          },
+          "100": {
+            "priced_snapshots": 463,
+            "distinct_priced_pairs": 95,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 158.94324,
+              "pnl": -58.94324,
+              "frame": 0,
+              "legs": [
+                "highest-temperature-in-seoul-on-december-5-2026-10c",
+                "lowest-temperature-in-seoul-on-december-5-2026-11corhigher"
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "linked-payout-screen.json": {
+    "frame_times": [
+      "2026-12-03T21:17:32.623149+00:00",
+      "2026-12-03T21:17:44.940386+00:00",
+      "2026-12-03T21:17:57.183343+00:00",
+      "2026-12-03T21:18:23.281438+00:00",
+      "2026-12-03T21:18:35.594939+00:00"
+    ],
+    "families": {
+      "BTC": {
+        "pairs": 117,
+        "event_groups": 10,
+        "sizes": {
+          "5": {
+            "priced_snapshots": 460,
+            "distinct_priced_pairs": 92,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 5.04099,
+              "pnl": -0.04099,
+              "frame": 0,
+              "legs": [
+                "will-bitcoin-reach-100k-in-december-2026",
+                "will-bitcoin-reach-95000-by-december-31-2026-from-june-8"
+              ]
+            }
+          },
+          "10": {
+            "priced_snapshots": 460,
+            "distinct_priced_pairs": 92,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 10.08198,
+              "pnl": -0.08198,
+              "frame": 0,
+              "legs": [
+                "will-bitcoin-reach-100k-in-december-2026",
+                "will-bitcoin-reach-95000-by-december-31-2026-from-june-8"
+              ]
+            }
+          },
+          "25": {
+            "priced_snapshots": 456,
+            "distinct_priced_pairs": 92,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 25.20494,
+              "pnl": -0.20494,
+              "frame": 0,
+              "legs": [
+                "will-bitcoin-reach-100k-in-december-2026",
+                "will-bitcoin-reach-95000-by-december-31-2026-from-june-8"
+              ]
+            }
+          },
+          "50": {
+            "priced_snapshots": 456,
+            "distinct_priced_pairs": 92,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 50.40988,
+              "pnl": -0.40988,
+              "frame": 0,
+              "legs": [
+                "will-bitcoin-reach-100k-in-december-2026",
+                "will-bitcoin-reach-95000-by-december-31-2026-from-june-8"
+              ]
+            }
+          },
+          "100": {
+            "priced_snapshots": 456,
+            "distinct_priced_pairs": 92,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 100.81976,
+              "pnl": -0.81976,
+              "frame": 0,
+              "legs": [
+                "will-bitcoin-reach-100k-in-december-2026",
+                "will-bitcoin-reach-95000-by-december-31-2026-from-june-8"
+              ]
+            }
+          }
+        }
+      },
+      "ETH": {
+        "pairs": 161,
+        "event_groups": 10,
+        "sizes": {
+          "5": {
+            "priced_snapshots": 675,
+            "distinct_priced_pairs": 135,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 5.0406,
+              "pnl": -0.0406,
+              "frame": 2,
+              "legs": [
+                "ethereum-above-2100-on-december-6-2026",
+                "will-ethereum-reach-2100-november-30-december-6-2026"
+              ]
+            }
+          },
+          "10": {
+            "priced_snapshots": 675,
+            "distinct_priced_pairs": 135,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 10.08119,
+              "pnl": -0.08119,
+              "frame": 3,
+              "legs": [
+                "ethereum-above-2100-on-december-6-2026",
+                "will-ethereum-reach-2100-november-30-december-6-2026"
+              ]
+            }
+          },
+          "25": {
+            "priced_snapshots": 573,
+            "distinct_priced_pairs": 120,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 25.20892,
+              "pnl": -0.20892,
+              "frame": 3,
+              "legs": [
+                "ethereum-above-2100-on-december-6-2026",
+                "will-ethereum-reach-2100-november-30-december-6-2026"
+              ]
+            }
+          },
+          "50": {
+            "priced_snapshots": 499,
+            "distinct_priced_pairs": 103,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 50.43664,
+              "pnl": -0.43664,
+              "frame": 3,
+              "legs": [
+                "ethereum-above-2100-on-december-6-2026",
+                "will-ethereum-reach-2100-november-30-december-6-2026"
+              ]
+            }
+          },
+          "100": {
+            "priced_snapshots": 481,
+            "distinct_priced_pairs": 97,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 100.90724,
+              "pnl": -0.90724,
+              "frame": 3,
+              "legs": [
+                "ethereum-above-2100-on-december-6-2026",
+                "will-ethereum-reach-2100-november-30-december-6-2026"
+              ]
+            }
+          }
+        }
+      },
+      "Fed": {
+        "pairs": 7,
+        "event_groups": 3,
+        "sizes": {
+          "5": {
+            "priced_snapshots": 35,
+            "distinct_priced_pairs": 7,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 5.23342,
+              "pnl": -0.23342,
+              "frame": 0,
+              "legs": [
+                "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+                "another-fed-rate-hike-in-2026"
+              ]
+            }
+          },
+          "10": {
+            "priced_snapshots": 35,
+            "distinct_priced_pairs": 7,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 10.46683,
+              "pnl": -0.46683,
+              "frame": 0,
+              "legs": [
+                "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+                "another-fed-rate-hike-in-2026"
+              ]
+            }
+          },
+          "25": {
+            "priced_snapshots": 35,
+            "distinct_priced_pairs": 7,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 26.16709,
+              "pnl": -1.16709,
+              "frame": 0,
+              "legs": [
+                "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+                "another-fed-rate-hike-in-2026"
+              ]
+            }
+          },
+          "50": {
+            "priced_snapshots": 35,
+            "distinct_priced_pairs": 7,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 52.33418,
+              "pnl": -2.33418,
+              "frame": 0,
+              "legs": [
+                "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+                "another-fed-rate-hike-in-2026"
+              ]
+            }
+          },
+          "100": {
+            "priced_snapshots": 35,
+            "distinct_priced_pairs": 7,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 104.66835,
+              "pnl": -4.66835,
+              "frame": 0,
+              "legs": [
+                "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+                "another-fed-rate-hike-in-2026"
+              ]
+            }
+          }
+        }
+      },
+      "SOL": {
+        "pairs": 101,
+        "event_groups": 10,
+        "sizes": {
+          "5": {
+            "priced_snapshots": 390,
+            "distinct_priced_pairs": 78,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 5.08603,
+              "pnl": -0.08603,
+              "frame": 2,
+              "legs": [
+                "solana-above-90-on-december-5-2026",
+                "will-solana-reach-90-november-30-december-6-2026"
+              ]
+            }
+          },
+          "10": {
+            "priced_snapshots": 390,
+            "distinct_priced_pairs": 78,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 10.17206,
+              "pnl": -0.17206,
+              "frame": 2,
+              "legs": [
+                "solana-above-90-on-december-5-2026",
+                "will-solana-reach-90-november-30-december-6-2026"
+              ]
+            }
+          },
+          "25": {
+            "priced_snapshots": 364,
+            "distinct_priced_pairs": 76,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 25.44016,
+              "pnl": -0.44016,
+              "frame": 2,
+              "legs": [
+                "solana-above-90-on-december-5-2026",
+                "will-solana-reach-90-november-30-december-6-2026"
+              ]
+            }
+          },
+          "50": {
+            "priced_snapshots": 340,
+            "distinct_priced_pairs": 68,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 50.91567,
+              "pnl": -0.91567,
+              "frame": 0,
+              "legs": [
+                "will-solana-reach-140-in-december-2026",
+                "will-solana-reach-140-by-december-31-2026-from-june-8"
+              ]
+            }
+          },
+          "100": {
+            "priced_snapshots": 340,
+            "distinct_priced_pairs": 68,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 101.8475,
+              "pnl": -1.8475,
+              "frame": 0,
+              "legs": [
+                "will-solana-reach-140-in-december-2026",
+                "will-solana-reach-140-by-december-31-2026-from-june-8"
+              ]
+            }
+          }
+        }
+      },
+      "XRP": {
+        "pairs": 119,
+        "event_groups": 9,
+        "sizes": {
+          "5": {
+            "priced_snapshots": 555,
+            "distinct_priced_pairs": 111,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 5.0869,
+              "pnl": -0.0869,
+              "frame": 2,
+              "legs": [
+                "xrp-above-1pt1-on-december-4-2026",
+                "will-xrp-reach-1pt1-november-30-december-6-2026"
+              ]
+            }
+          },
+          "10": {
+            "priced_snapshots": 555,
+            "distinct_priced_pairs": 111,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 10.22331,
+              "pnl": -0.22331,
+              "frame": 2,
+              "legs": [
+                "xrp-above-1pt1-on-december-4-2026",
+                "will-xrp-reach-1pt1-november-30-december-6-2026"
+              ]
+            }
+          },
+          "25": {
+            "priced_snapshots": 365,
+            "distinct_priced_pairs": 91,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 25.63231,
+              "pnl": -0.63231,
+              "frame": 2,
+              "legs": [
+                "xrp-above-1pt1-on-december-5-2026",
+                "will-xrp-reach-1pt1-november-30-december-6-2026"
+              ]
+            }
+          },
+          "50": {
+            "priced_snapshots": 240,
+            "distinct_priced_pairs": 48,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 51.30268,
+              "pnl": -1.30268,
+              "frame": 2,
+              "legs": [
+                "xrp-above-1pt1-on-december-5-2026",
+                "will-xrp-reach-1pt1-november-30-december-6-2026"
+              ]
+            }
+          },
+          "100": {
+            "priced_snapshots": 240,
+            "distinct_priced_pairs": 48,
+            "positive_snapshots": 0,
+            "best": {
+              "cost": 102.66969,
+              "pnl": -2.66969,
+              "frame": 2,
+              "legs": [
+                "xrp-above-1pt1-on-december-5-2026",
+                "will-xrp-reach-1pt1-november-30-december-6-2026"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

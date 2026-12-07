@@ -1,0 +1,276 @@
+{
+  "payout_target": 4000,
+  "sets": [
+    {
+      "legs": [
+        {
+          "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
+          "side": "yes",
+          "shares_per_payout_dollar": 0.25
+        },
+        {
+          "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
+          "side": "yes",
+          "shares_per_payout_dollar": 0.25
+        },
+        {
+          "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+          "side": "yes",
+          "shares_per_payout_dollar": 0.25
+        },
+        {
+          "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+          "side": "yes",
+          "shares_per_payout_dollar": 0.25
+        },
+        {
+          "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815504",
+          "side": "yes",
+          "shares_per_payout_dollar": 0.25
+        },
+        {
+          "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+          "side": "yes",
+          "shares_per_payout_dollar": 0.25
+        },
+        {
+          "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-march-2027-meeting",
+          "side": "no",
+          "shares_per_payout_dollar": 0.25
+        },
+        {
+          "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-march-2027-meeting",
+          "side": "no",
+          "shares_per_payout_dollar": 0.25
+        },
+        {
+          "slug": "will-the-fed-hikehikehike-in-the-next-three-decisions-decjanmar-2027",
+          "side": "yes",
+          "shares_per_payout_dollar": 0.25
+        },
+        {
+          "slug": "will-the-fed-hikepausepause-in-the-next-three-decisions-decjanmar-2027",
+          "side": "no",
+          "shares_per_payout_dollar": 0.25
+        },
+        {
+          "slug": "will-the-fed-hikepausecut-in-the-next-three-decisions-decjanmar-2027",
+          "side": "no",
+          "shares_per_payout_dollar": 0.25
+        }
+      ],
+      "historical": [
+        {
+          "frame": 0,
+          "status": "priced",
+          "floor": 4000.0,
+          "cost": 3994.7957,
+          "floor_pnl": 5.2043,
+          "one_tick_worse_on_each_leg_pnl": -41.82824,
+          "smallest_order_usd": 1.0,
+          "one_missing_worst_pnl": -993.78571,
+          "worst_pnl_by_missed_legs": {
+            "0": 5.2043,
+            "1": -993.78571,
+            "2": -1601.40671,
+            "3": -1675.95088,
+            "4": -1680.91401,
+            "5": -1679.90402,
+            "6": -1670.81483,
+            "7": -1660.71583,
+            "8": -1644.446,
+            "9": -1362.43,
+            "10": -995.03687,
+            "11": 0
+          },
+          "distinct_cashflows": 3,
+          "best_state_payout": 6000.0
+        },
+        {
+          "frame": 1,
+          "status": "priced",
+          "floor": 4000.0,
+          "cost": 3994.7957,
+          "floor_pnl": 5.2043,
+          "one_tick_worse_on_each_leg_pnl": -41.82824,
+          "smallest_order_usd": 1.0,
+          "one_missing_worst_pnl": -993.78571,
+          "worst_pnl_by_missed_legs": {
+            "0": 5.2043,
+            "1": -993.78571,
+            "2": -1601.40671,
+            "3": -1675.95088,
+            "4": -1680.91401,
+            "5": -1679.90402,
+            "6": -1670.81483,
+            "7": -1660.71583,
+            "8": -1644.446,
+            "9": -1362.43,
+            "10": -995.03687,
+            "11": 0
+          },
+          "distinct_cashflows": 3,
+          "best_state_payout": 6000.0
+        },
+        {
+          "frame": 2,
+          "status": "priced",
+          "floor": 4000.0,
+          "cost": 3994.7957,
+          "floor_pnl": 5.2043,
+          "one_tick_worse_on_each_leg_pnl": -41.82824,
+          "smallest_order_usd": 1.0,
+          "one_missing_worst_pnl": -993.78571,
+          "worst_pnl_by_missed_legs": {
+            "0": 5.2043,
+            "1": -993.78571,
+            "2": -1601.40671,
+            "3": -1675.95088,
+            "4": -1680.91401,
+            "5": -1679.90402,
+            "6": -1670.81483,
+            "7": -1660.71583,
+            "8": -1644.446,
+            "9": -1362.43,
+            "10": -995.03687,
+            "11": 0
+          },
+          "distinct_cashflows": 3,
+          "best_state_payout": 6000.0
+        },
+        {
+          "frame": 3,
+          "status": "priced",
+          "floor": 4000.0,
+          "cost": 3994.7957,
+          "floor_pnl": 5.2043,
+          "one_tick_worse_on_each_leg_pnl": -41.82824,
+          "smallest_order_usd": 1.0,
+          "one_missing_worst_pnl": -993.78571,
+          "worst_pnl_by_missed_legs": {
+            "0": 5.2043,
+            "1": -993.78571,
+            "2": -1601.40671,
+            "3": -1675.95088,
+            "4": -1680.91401,
+            "5": -1679.90402,
+            "6": -1670.81483,
+            "7": -1660.71583,
+            "8": -1644.446,
+            "9": -1362.43,
+            "10": -995.03687,
+            "11": 0
+          },
+          "distinct_cashflows": 3,
+          "best_state_payout": 6000.0
+        },
+        {
+          "frame": 4,
+          "status": "priced",
+          "floor": 4000.0,
+          "cost": 3994.00242,
+          "floor_pnl": 5.99758,
+          "one_tick_worse_on_each_leg_pnl": -41.03512,
+          "smallest_order_usd": 1.0,
+          "one_missing_worst_pnl": -992.99243,
+          "worst_pnl_by_missed_legs": {
+            "0": 5.99758,
+            "1": -992.99243,
+            "2": -1600.61343,
+            "3": -1675.95088,
+            "4": -1680.91401,
+            "5": -1679.90402,
+            "6": -1670.81483,
+            "7": -1660.71583,
+            "8": -1644.446,
+            "9": -1362.43,
+            "10": -995.03687,
+            "11": 0
+          },
+          "distinct_cashflows": 3,
+          "best_state_payout": 6000.0
+        }
+      ],
+      "fresh": [
+        {
+          "at": "2026-12-03T21:57:14.111089+00:00",
+          "status": "priced",
+          "floor": 4000.0,
+          "cost": 3993.12495,
+          "floor_pnl": 6.87505,
+          "one_tick_worse_on_each_leg_pnl": -40.15782,
+          "smallest_order_usd": 1.0,
+          "one_missing_worst_pnl": -992.11496,
+          "worst_pnl_by_missed_legs": {
+            "0": 6.87505,
+            "1": -992.11496,
+            "2": -1599.73596,
+            "3": -1675.95088,
+            "4": -1680.91401,
+            "5": -1679.90402,
+            "6": -1670.81483,
+            "7": -1660.71583,
+            "8": -1644.446,
+            "9": -1362.43,
+            "10": -995.03687,
+            "11": 0
+          },
+          "distinct_cashflows": 3,
+          "best_state_payout": 6000.0
+        },
+        {
+          "at": "2026-12-03T21:57:21.265919+00:00",
+          "status": "priced",
+          "floor": 4000.0,
+          "cost": 3995.24646,
+          "floor_pnl": 4.75354,
+          "one_tick_worse_on_each_leg_pnl": -42.27891,
+          "smallest_order_usd": 1.0,
+          "one_missing_worst_pnl": -994.23647,
+          "worst_pnl_by_missed_legs": {
+            "0": 4.75354,
+            "1": -994.23647,
+            "2": -1601.85747,
+            "3": -1675.95088,
+            "4": -1680.91401,
+            "5": -1679.90402,
+            "6": -1670.81483,
+            "7": -1660.71583,
+            "8": -1644.446,
+            "9": -1362.43,
+            "10": -995.03687,
+            "11": 0
+          },
+          "distinct_cashflows": 3,
+          "best_state_payout": 6000.0
+        },
+        {
+          "at": "2026-12-03T21:57:28.608202+00:00",
+          "status": "priced",
+          "floor": 4000.0,
+          "cost": 3993.12495,
+          "floor_pnl": 6.87505,
+          "one_tick_worse_on_each_leg_pnl": -40.15782,
+          "smallest_order_usd": 1.0,
+          "one_missing_worst_pnl": -992.11496,
+          "worst_pnl_by_missed_legs": {
+            "0": 6.87505,
+            "1": -992.11496,
+            "2": -1599.73596,
+            "3": -1675.95088,
+            "4": -1680.91401,
+            "5": -1679.90402,
+            "6": -1670.81483,
+            "7": -1660.71583,
+            "8": -1644.446,
+            "9": -1362.43,
+            "10": -995.03687,
+            "11": 0
+          },
+          "distinct_cashflows": 3,
+          "best_state_payout": 6000.0
+        }
+      ]
+    }
+  ]
+}

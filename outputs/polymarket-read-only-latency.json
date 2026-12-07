@@ -1,0 +1,1793 @@
+{
+  "started_utc": "2026-12-05T23:50:59.458240+00:00",
+  "results": {
+    "us_market_proxy": {
+      "host": "gateway.polymarket.us",
+      "path": "/v1/events/slug/temp-laxhigh-2026-12-05",
+      "warm_ms": {
+        "n": 35,
+        "min": 14.653,
+        "max": 100.377,
+        "p50": 19.075,
+        "p90": 93.294,
+        "p95": 98.133,
+        "p99": 99.672
+      },
+      "samples": [
+        {
+          "warm": false,
+          "ms": 71.363,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 78.5495,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 82.173417,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 19.157416,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 18.191791,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 18.014292,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 66.276583,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 20.870666,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 16.455875,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 17.502209,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 98.059666,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 22.471541,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 15.70275,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 16.218542,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 81.515625,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 16.084833,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 19.880334,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 17.948958,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 98.3035,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 16.416333,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 19.075375,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 23.086625,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 84.964375,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 18.426208,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 18.400167,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 17.365458,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 100.376958,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 16.516083,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 17.83225,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 22.301458,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 92.038292,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 18.686083,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 24.523583,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 14.653292,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 94.130958,
+          "status": 200,
+          "cache": "HIT"
+        },
+        {
+          "warm": true,
+          "ms": 16.011083,
+          "status": 200,
+          "cache": "HIT"
+        }
+      ]
+    },
+    "us_authenticated_api_proxy": {
+      "host": "api.polymarket.us",
+      "path": "/v1/orders",
+      "warm_ms": {
+        "n": 35,
+        "min": 19.416,
+        "max": 100.625,
+        "p50": 33.143,
+        "p90": 56.433,
+        "p95": 62.465,
+        "p99": 91.368
+      },
+      "samples": [
+        {
+          "warm": false,
+          "ms": 68.848208,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 100.62525,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 50.49225,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 34.126291,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 31.404125,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 31.330042,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 46.173084,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 33.7775,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 30.594916,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 33.030208,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 57.778333,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 21.727875,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 21.04925,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 32.405542,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 73.398959,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 32.749875,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 22.302709,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 32.790458,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 46.473208,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 29.97975,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 19.415917,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 46.721,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 56.633792,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 20.643083,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 48.310458,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 27.173209,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 41.033292,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 44.254333,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 28.490834,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 44.833208,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 27.292083,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 34.741417,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 30.435125,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 35.02225,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 56.132667,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 33.143459,
+          "status": 401,
+          "cache": "DYNAMIC"
+        }
+      ]
+    },
+    "international_clob": {
+      "host": "clob.polymarket.com",
+      "path": "/time",
+      "warm_ms": {
+        "n": 35,
+        "min": 90.764,
+        "max": 315.622,
+        "p50": 166.553,
+        "p90": 172.66,
+        "p95": 174.79,
+        "p99": 268.31
+      },
+      "samples": [
+        {
+          "warm": false,
+          "ms": 140.430792,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 90.764375,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 92.765792,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 115.041,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 166.552667,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 170.087542,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 158.749833,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 174.069375,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 167.643417,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 169.702542,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 166.679,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 171.892583,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 171.641625,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 165.232875,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 169.049541,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 163.464208,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 171.003417,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 165.118167,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 168.5245,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 315.622,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 91.71875,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 96.037167,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 173.172,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 169.206458,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 169.331,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 162.469875,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 167.931292,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 170.405667,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 165.122667,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 166.506208,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 176.470375,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 156.316917,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 163.98725,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 165.375833,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 166.461708,
+          "status": 200,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 165.476125,
+          "status": 200,
+          "cache": "DYNAMIC"
+        }
+      ]
+    },
+    "international_authenticated_api_proxy": {
+      "host": "clob.polymarket.com",
+      "path": "/data/orders",
+      "warm_ms": {
+        "n": 35,
+        "min": 90.874,
+        "max": 254.738,
+        "p50": 165.749,
+        "p90": 177.164,
+        "p95": 180.089,
+        "p99": 229.632
+      },
+      "samples": [
+        {
+          "warm": false,
+          "ms": 138.145958,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 102.233792,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 90.87375,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 121.120083,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 147.2315,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 178.065292,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 159.234959,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 166.101834,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 175.810833,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 159.02475,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 166.204958,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 162.287458,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 170.856916,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 172.5415,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 171.137584,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 174.084,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 254.737834,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 91.967708,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 165.004208,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 162.952875,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 180.897125,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 158.475625,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 171.190167,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 172.295708,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 165.749375,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 159.127583,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 172.646166,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 179.743,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 153.502958,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 166.647833,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 175.719708,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 155.174917,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 163.27775,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 161.584042,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 174.860458,
+          "status": 401,
+          "cache": "DYNAMIC"
+        },
+        {
+          "warm": true,
+          "ms": 163.985042,
+          "status": 401,
+          "cache": "DYNAMIC"
+        }
+      ]
+    },
+    "international_market_stream": {
+      "event": "nba-bos-det-2026-12-05",
+      "subscribed_outcomes": 68,
+      "age_ms": {
+        "n": 139,
+        "min": 25.867,
+        "max": 243.675,
+        "p50": 29.784,
+        "p90": 93.328,
+        "p95": 104.351,
+        "p99": 167.164
+      },
+      "heartbeat_rtt_ms": {
+        "n": 4,
+        "min": 74.836,
+        "max": 107.469,
+        "p50": 87.769,
+        "p90": 104.332,
+        "p95": 105.901,
+        "p99": 107.156
+      },
+      "ping_ms": [
+        97.012666,
+        74.836,
+        78.524667,
+        107.469416
+      ],
+      "samples": [
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514661808.0,
+          "received_ms": 1796514661838.6309,
+          "age_ms": 30.630859375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514661834.0,
+          "received_ms": 1796514661936.023,
+          "age_ms": 102.02294921875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514661917.0,
+          "received_ms": 1796514661945.045,
+          "age_ms": 28.044921875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514661936.0,
+          "received_ms": 1796514661964.5352,
+          "age_ms": 28.53515625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514662047.0,
+          "received_ms": 1796514662083.74,
+          "age_ms": 36.739990234375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514662092.0,
+          "received_ms": 1796514662122.048,
+          "age_ms": 30.048095703125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514662621.0,
+          "received_ms": 1796514662647.141,
+          "age_ms": 26.14111328125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514662776.0,
+          "received_ms": 1796514662803.467,
+          "age_ms": 27.467041015625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514662783.0,
+          "received_ms": 1796514662810.483,
+          "age_ms": 27.48291015625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514662788.0,
+          "received_ms": 1796514662815.673,
+          "age_ms": 27.673095703125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514662802.0,
+          "received_ms": 1796514662828.631,
+          "age_ms": 26.631103515625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514663106.0,
+          "received_ms": 1796514663132.8572,
+          "age_ms": 26.857177734375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514664074.0,
+          "received_ms": 1796514664101.6099,
+          "age_ms": 27.60986328125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514664074.0,
+          "received_ms": 1796514664102.506,
+          "age_ms": 28.506103515625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514664074.0,
+          "received_ms": 1796514664103.07,
+          "age_ms": 29.070068359375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514664909.0,
+          "received_ms": 1796514664939.0452,
+          "age_ms": 30.045166015625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514664996.0,
+          "received_ms": 1796514665080.4722,
+          "age_ms": 84.47216796875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514665022.0,
+          "received_ms": 1796514665080.9011,
+          "age_ms": 58.901123046875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514665136.0,
+          "received_ms": 1796514665164.677,
+          "age_ms": 28.677001953125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514665140.0,
+          "received_ms": 1796514665166.5432,
+          "age_ms": 26.543212890625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514665167.0,
+          "received_ms": 1796514665196.8298,
+          "age_ms": 29.829833984375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514665167.0,
+          "received_ms": 1796514665197.469,
+          "age_ms": 30.468994140625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514665168.0,
+          "received_ms": 1796514665198.196,
+          "age_ms": 30.196044921875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514665191.0,
+          "received_ms": 1796514665219.345,
+          "age_ms": 28.344970703125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514665192.0,
+          "received_ms": 1796514665219.678,
+          "age_ms": 27.677978515625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514665193.0,
+          "received_ms": 1796514665220.062,
+          "age_ms": 27.06201171875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514665226.0,
+          "received_ms": 1796514665254.2432,
+          "age_ms": 28.2431640625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514665239.0,
+          "received_ms": 1796514665269.424,
+          "age_ms": 30.424072265625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514666098.0,
+          "received_ms": 1796514666141.069,
+          "age_ms": 43.069091796875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514666710.0,
+          "received_ms": 1796514666740.359,
+          "age_ms": 30.35888671875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514667013.0,
+          "received_ms": 1796514667069.46,
+          "age_ms": 56.4599609375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514667952.0,
+          "received_ms": 1796514668015.5808,
+          "age_ms": 63.580810546875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514668136.0,
+          "received_ms": 1796514668230.624,
+          "age_ms": 94.6240234375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514668136.0,
+          "received_ms": 1796514668231.0269,
+          "age_ms": 95.02685546875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514668416.0,
+          "received_ms": 1796514668465.728,
+          "age_ms": 49.72802734375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514668461.0,
+          "received_ms": 1796514668527.36,
+          "age_ms": 66.360107421875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514669073.0,
+          "received_ms": 1796514669099.998,
+          "age_ms": 26.998046875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514669078.0,
+          "received_ms": 1796514669104.4102,
+          "age_ms": 26.41015625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514669126.0,
+          "received_ms": 1796514669152.97,
+          "age_ms": 26.969970703125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514669171.0,
+          "received_ms": 1796514669280.9868,
+          "age_ms": 109.98681640625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514669187.0,
+          "received_ms": 1796514669281.375,
+          "age_ms": 94.375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514669297.0,
+          "received_ms": 1796514669329.792,
+          "age_ms": 32.7919921875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514669308.0,
+          "received_ms": 1796514669334.899,
+          "age_ms": 26.89892578125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514669309.0,
+          "received_ms": 1796514669335.367,
+          "age_ms": 26.366943359375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514669417.0,
+          "received_ms": 1796514669444.634,
+          "age_ms": 27.634033203125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514669570.0,
+          "received_ms": 1796514669600.199,
+          "age_ms": 30.198974609375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514669579.0,
+          "received_ms": 1796514669607.852,
+          "age_ms": 28.85205078125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514670153.0,
+          "received_ms": 1796514670180.034,
+          "age_ms": 27.033935546875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514670390.0,
+          "received_ms": 1796514670419.1072,
+          "age_ms": 29.107177734375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514670466.0,
+          "received_ms": 1796514670492.873,
+          "age_ms": 26.873046875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514671151.0,
+          "received_ms": 1796514671180.1401,
+          "age_ms": 29.14013671875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514671221.0,
+          "received_ms": 1796514671250.0989,
+          "age_ms": 29.098876953125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514671224.0,
+          "received_ms": 1796514671250.753,
+          "age_ms": 26.7529296875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514671299.0,
+          "received_ms": 1796514671377.557,
+          "age_ms": 78.556884765625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514671563.0,
+          "received_ms": 1796514671591.1072,
+          "age_ms": 28.107177734375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514672511.0,
+          "received_ms": 1796514672544.4631,
+          "age_ms": 33.463134765625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514672776.0,
+          "received_ms": 1796514672809.546,
+          "age_ms": 33.5458984375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514673168.0,
+          "received_ms": 1796514673194.5479,
+          "age_ms": 26.5478515625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514673396.0,
+          "received_ms": 1796514673477.8271,
+          "age_ms": 81.8271484375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514674821.0,
+          "received_ms": 1796514674848.8462,
+          "age_ms": 27.84619140625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514674833.0,
+          "received_ms": 1796514674860.716,
+          "age_ms": 27.716064453125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514674905.0,
+          "received_ms": 1796514674932.9028,
+          "age_ms": 27.90283203125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514674935.0,
+          "received_ms": 1796514675047.659,
+          "age_ms": 112.658935546875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514675233.0,
+          "received_ms": 1796514675261.755,
+          "age_ms": 28.7548828125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514675722.0,
+          "received_ms": 1796514675751.5361,
+          "age_ms": 29.5361328125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514676130.0,
+          "received_ms": 1796514676159.6648,
+          "age_ms": 29.664794921875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514676292.0,
+          "received_ms": 1796514676320.675,
+          "age_ms": 28.675048828125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514677050.0,
+          "received_ms": 1796514677143.0662,
+          "age_ms": 93.066162109375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514677148.0,
+          "received_ms": 1796514677174.986,
+          "age_ms": 26.986083984375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514677471.0,
+          "received_ms": 1796514677499.9722,
+          "age_ms": 28.97216796875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514679088.0,
+          "received_ms": 1796514679114.7651,
+          "age_ms": 26.76513671875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514679090.0,
+          "received_ms": 1796514679117.449,
+          "age_ms": 27.448974609375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514679117.0,
+          "received_ms": 1796514679145.45,
+          "age_ms": 28.449951171875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514679164.0,
+          "received_ms": 1796514679239.945,
+          "age_ms": 75.945068359375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514679166.0,
+          "received_ms": 1796514679240.767,
+          "age_ms": 74.76708984375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514679179.0,
+          "received_ms": 1796514679241.518,
+          "age_ms": 62.51806640625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514679205.0,
+          "received_ms": 1796514679242.0679,
+          "age_ms": 37.06787109375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514679354.0,
+          "received_ms": 1796514679388.586,
+          "age_ms": 34.5859375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514680965.0,
+          "received_ms": 1796514680991.9758,
+          "age_ms": 26.975830078125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514681169.0,
+          "received_ms": 1796514681340.0142,
+          "age_ms": 171.01416015625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514681512.0,
+          "received_ms": 1796514681575.169,
+          "age_ms": 63.1689453125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514681535.0,
+          "received_ms": 1796514681575.992,
+          "age_ms": 40.991943359375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514681997.0,
+          "received_ms": 1796514682026.989,
+          "age_ms": 29.989013671875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514682001.0,
+          "received_ms": 1796514682039.921,
+          "age_ms": 38.9208984375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514682175.0,
+          "received_ms": 1796514682220.811,
+          "age_ms": 45.81103515625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514683568.0,
+          "received_ms": 1796514683617.615,
+          "age_ms": 49.614990234375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514683570.0,
+          "received_ms": 1796514683618.6729,
+          "age_ms": 48.6728515625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514683659.0,
+          "received_ms": 1796514683688.384,
+          "age_ms": 29.384033203125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514683661.0,
+          "received_ms": 1796514683689.3938,
+          "age_ms": 28.393798828125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514685177.0,
+          "received_ms": 1796514685210.91,
+          "age_ms": 33.909912109375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514685696.0,
+          "received_ms": 1796514685723.032,
+          "age_ms": 27.031982421875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514685713.0,
+          "received_ms": 1796514685741.3372,
+          "age_ms": 28.337158203125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514685782.0,
+          "received_ms": 1796514685872.684,
+          "age_ms": 90.68408203125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514685801.0,
+          "received_ms": 1796514685873.729,
+          "age_ms": 72.72900390625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514686137.0,
+          "received_ms": 1796514686167.43,
+          "age_ms": 30.429931640625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514687194.0,
+          "received_ms": 1796514687223.728,
+          "age_ms": 29.72802734375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514687412.0,
+          "received_ms": 1796514687441.516,
+          "age_ms": 29.51611328125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514687417.0,
+          "received_ms": 1796514687445.441,
+          "age_ms": 28.44091796875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514687489.0,
+          "received_ms": 1796514687633.912,
+          "age_ms": 144.912109375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514687914.0,
+          "received_ms": 1796514688157.675,
+          "age_ms": 243.675048828125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514688330.0,
+          "received_ms": 1796514688359.5461,
+          "age_ms": 29.546142578125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514688471.0,
+          "received_ms": 1796514688500.7842,
+          "age_ms": 29.7841796875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514688472.0,
+          "received_ms": 1796514688502.315,
+          "age_ms": 30.31494140625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514688473.0,
+          "received_ms": 1796514688503.1812,
+          "age_ms": 30.18115234375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514689170.0,
+          "received_ms": 1796514689206.1382,
+          "age_ms": 36.13818359375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514689175.0,
+          "received_ms": 1796514689207.2488,
+          "age_ms": 32.248779296875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514689509.0,
+          "received_ms": 1796514689537.46,
+          "age_ms": 28.4599609375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514689948.0,
+          "received_ms": 1796514689977.986,
+          "age_ms": 29.986083984375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514689960.0,
+          "received_ms": 1796514689993.259,
+          "age_ms": 33.259033203125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514690048.0,
+          "received_ms": 1796514690073.867,
+          "age_ms": 25.866943359375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514690055.0,
+          "received_ms": 1796514690084.321,
+          "age_ms": 29.321044921875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514690623.0,
+          "received_ms": 1796514690783.883,
+          "age_ms": 160.883056640625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514690870.0,
+          "received_ms": 1796514690896.959,
+          "age_ms": 26.958984375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514691286.0,
+          "received_ms": 1796514691344.242,
+          "age_ms": 58.241943359375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514691297.0,
+          "received_ms": 1796514691345.4778,
+          "age_ms": 48.477783203125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514691400.0,
+          "received_ms": 1796514691452.602,
+          "age_ms": 52.60205078125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514691404.0,
+          "received_ms": 1796514691453.6199,
+          "age_ms": 49.619873046875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514691723.0,
+          "received_ms": 1796514691826.725,
+          "age_ms": 103.72509765625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514691729.0,
+          "received_ms": 1796514691827.766,
+          "age_ms": 98.76611328125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514691906.0,
+          "received_ms": 1796514691933.3198,
+          "age_ms": 27.31982421875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514691951.0,
+          "received_ms": 1796514691981.0571,
+          "age_ms": 30.05712890625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514692098.0,
+          "received_ms": 1796514692124.8389,
+          "age_ms": 26.8388671875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514692145.0,
+          "received_ms": 1796514692172.602,
+          "age_ms": 27.60205078125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514692319.0,
+          "received_ms": 1796514692350.2048,
+          "age_ms": 31.204833984375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514692652.0,
+          "received_ms": 1796514692682.8428,
+          "age_ms": 30.8427734375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514693592.0,
+          "received_ms": 1796514693620.249,
+          "age_ms": 28.2490234375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514693594.0,
+          "received_ms": 1796514693621.355,
+          "age_ms": 27.35498046875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514693606.0,
+          "received_ms": 1796514693635.5022,
+          "age_ms": 29.502197265625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514694165.0,
+          "received_ms": 1796514694194.42,
+          "age_ms": 29.419921875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514694169.0,
+          "received_ms": 1796514694195.469,
+          "age_ms": 26.468994140625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514694626.0,
+          "received_ms": 1796514694676.9238,
+          "age_ms": 50.923828125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514694877.0,
+          "received_ms": 1796514694976.284,
+          "age_ms": 99.283935546875
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514695341.0,
+          "received_ms": 1796514695501.8398,
+          "age_ms": 160.83984375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514695588.0,
+          "received_ms": 1796514695618.297,
+          "age_ms": 30.297119140625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514695635.0,
+          "received_ms": 1796514695661.122,
+          "age_ms": 26.1220703125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514695641.0,
+          "received_ms": 1796514695668.632,
+          "age_ms": 27.632080078125
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514695741.0,
+          "received_ms": 1796514695770.772,
+          "age_ms": 29.77197265625
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514695747.0,
+          "received_ms": 1796514695776.072,
+          "age_ms": 29.072021484375
+        },
+        {
+          "kind": "price_change",
+          "exchange_ms": 1796514696464.0,
+          "received_ms": 1796514696551.8452,
+          "age_ms": 87.84521484375
+        }
+      ]
+    }
+  }
+}

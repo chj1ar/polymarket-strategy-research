@@ -1,0 +1,130 @@
+{
+  "releases": [
+    {
+      "release": "2026-03-11",
+      "paired": true,
+      "normal_loss": 1.6590785597854303,
+      "empirical_loss": 1.0671136216087387,
+      "market_loss": 0.9221991685603212,
+      "pnl": {
+        "original": 2.3,
+        "one_dollar": 2.3,
+        "no_fees": 2.3,
+        "empirical": 2.3
+      }
+    },
+    {
+      "release": "2026-04-10",
+      "paired": false,
+      "normal_loss": 0.33651555509046266,
+      "empirical_loss": 0.325422400434628,
+      "market_loss": null,
+      "pnl": {}
+    },
+    {
+      "release": "2026-05-12",
+      "paired": true,
+      "normal_loss": 1.842428953062537,
+      "empirical_loss": 2.4619171315633017,
+      "market_loss": 0.8566139365902703,
+      "pnl": {
+        "original": -0.04722975,
+        "one_dollar": -2.911275,
+        "no_fees": -2.8499999999999996,
+        "empirical": -2.911275
+      }
+    },
+    {
+      "release": "2026-06-10",
+      "paired": true,
+      "normal_loss": 1.6502110721093224,
+      "empirical_loss": 1.0531499145913523,
+      "market_loss": 0.45425527227759643,
+      "pnl": {
+        "original": -1.806875,
+        "one_dollar": -1.806875,
+        "no_fees": -1.75,
+        "empirical": -1.806875
+      }
+    },
+    {
+      "release": "2026-07-14",
+      "paired": true,
+      "normal_loss": 0.15123611456556577,
+      "empirical_loss": 0.18698356989976592,
+      "market_loss": 0.01812738459255649,
+      "pnl": {
+        "original": -0.1049,
+        "no_fees": -0.1,
+        "empirical": -0.1049
+      }
+    },
+    {
+      "release": "2026-08-12",
+      "paired": true,
+      "normal_loss": 0.5544567548246456,
+      "empirical_loss": 0.5160069825079884,
+      "market_loss": 0.39640160195481755,
+      "pnl": {
+        "original": -1.806875,
+        "one_dollar": -1.806875,
+        "no_fees": -1.75,
+        "empirical": 1.2519
+      }
+    },
+    {
+      "release": "2026-09-11",
+      "paired": true,
+      "normal_loss": 1.502621418783086,
+      "empirical_loss": 1.0096648026516135,
+      "market_loss": 0.7121953755306398,
+      "pnl": {
+        "original": -2.5625,
+        "one_dollar": -2.5625,
+        "no_fees": -2.5,
+        "empirical": -2.5625
+      }
+    },
+    {
+      "release": "2026-10-14",
+      "paired": true,
+      "normal_loss": 1.5680234162552624,
+      "empirical_loss": 1.2488944917174476,
+      "market_loss": 0.6258911059096706,
+      "pnl": {
+        "original": -2.311875,
+        "one_dollar": -2.311875,
+        "no_fees": -2.25,
+        "empirical": -2.311875
+      }
+    },
+    {
+      "release": "2026-11-10",
+      "paired": true,
+      "normal_loss": 1.9260350639834325,
+      "empirical_loss": 2.662587827025453,
+      "market_loss": 2.1205346858763723,
+      "pnl": {
+        "original": 1.8411,
+        "one_dollar": 1.8411,
+        "no_fees": 1.9,
+        "empirical": 1.8411
+      }
+    }
+  ],
+  "paired_mean_loss": {
+    "normal_loss": 1.3567614191711603,
+    "empirical_loss": 1.2757897926957076,
+    "market_loss": 0.7632773164115306
+  },
+  "paired_pnl": {
+    "original": -4.49915475,
+    "one_dollar": -7.258299999999999,
+    "empirical": -4.304424999999999,
+    "no_fees": -7.0
+  },
+  "leave_one_release_out_range": [
+    -6.79915475,
+    -1.9366547499999998
+  ]
+}

@@ -1,0 +1,6 @@
+# Versions used during the original work (Python 3.9+).
+# The pipeline/ folder needs none of these unless you import PMXT archives (duckdb).
+duckdb==1.4.5
+numpy==2.0.2
+pyarrow==20.0.0
+requests

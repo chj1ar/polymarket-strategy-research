@@ -1,0 +1,1581 @@
+{
+  "times": [
+    "2026-12-04T19:17:00.975582+00:00",
+    "2026-12-04T19:17:08.484319+00:00",
+    "2026-12-04T19:17:16.612969+00:00",
+    "2026-12-04T19:17:25.972643+00:00",
+    "2026-12-04T19:17:32.834567+00:00",
+    "2026-12-04T19:17:41.414235+00:00",
+    "2026-12-04T19:17:49.878458+00:00"
+  ],
+  "groups": {
+    "next-french-presidential-election": {
+      "tags": [
+        "politics"
+      ],
+      "eligible_members": 127,
+      "sampled_members": 16
+    },
+    "democratic-presidential-nominee-2028": {
+      "tags": [
+        "politics"
+      ],
+      "eligible_members": 127,
+      "sampled_members": 16
+    },
+    "who-will-be-the-next-prime-minister-of-israel-after-the-next-election": {
+      "tags": [
+        "politics"
+      ],
+      "eligible_members": 27,
+      "sampled_members": 16
+    },
+    "next-prime-minister-of-serbia-20260629223938642": {
+      "tags": [
+        "politics"
+      ],
+      "eligible_members": 52,
+      "sampled_members": 16
+    },
+    "republican-presidential-nominee-2028": {
+      "tags": [
+        "politics"
+      ],
+      "eligible_members": 127,
+      "sampled_members": 16
+    },
+    "presidential-election-winner-2028": {
+      "tags": [
+        "politics"
+      ],
+      "eligible_members": 127,
+      "sampled_members": 16
+    },
+    "elon-musk-of-tweets-december-1-december-8-2026": {
+      "tags": [
+        "politics",
+        "pop-culture"
+      ],
+      "eligible_members": 24,
+      "sampled_members": 16
+    },
+    "venezuela-leader-end-of-2026": {
+      "tags": [
+        "politics"
+      ],
+      "eligible_members": 56,
+      "sampled_members": 16
+    },
+    "elon-musk-of-tweets-december-3-december-5-2026": {
+      "tags": [
+        "politics",
+        "pop-culture"
+      ],
+      "eligible_members": 9,
+      "sampled_members": 9
+    },
+    "next-general-secretary-of-the-chinese-communist-party": {
+      "tags": [
+        "politics"
+      ],
+      "eligible_members": 13,
+      "sampled_members": 13
+    },
+    "next-leader-out-of-power-before-2027-no-starmer-or-petro-20260630194619406": {
+      "tags": [
+        "politics"
+      ],
+      "eligible_members": 22,
+      "sampled_members": 16
+    },
+    "next-prime-minister-of-spain-20260625005215443": {
+      "tags": [
+        "politics"
+      ],
+      "eligible_members": 57,
+      "sampled_members": 16
+    },
+    "2026-taiwanese-local-elections-party-winner": {
+      "tags": [
+        "politics"
+      ],
+      "eligible_members": 29,
+      "sampled_members": 16
+    },
+    "elon-musk-of-tweets-december-4-december-11-2026": {
+      "tags": [
+        "politics",
+        "pop-culture"
+      ],
+      "eligible_members": 30,
+      "sampled_members": 16
+    },
+    "what-will-the-fed-rate-be-at-the-end-of-2026": {
+      "tags": [
+        "politics"
+      ],
+      "eligible_members": 15,
+      "sampled_members": 15
+    },
+    "next-senate-majority-leader-485": {
+      "tags": [
+        "politics"
+      ],
+      "eligible_members": 62,
+      "sampled_members": 16
+    },
+    "iran-leader-end-of-2026": {
+      "tags": [
+        "politics"
+      ],
+      "eligible_members": 120,
+      "sampled_members": 16
+    },
+    "section-232-rate-on-canadian-primary-aluminum": {
+      "tags": [
+        "economy",
+        "politics"
+      ],
+      "eligible_members": 5,
+      "sampled_members": 5
+    },
+    "donald-trump-of-truth-social-posts-december-1-december-8-2026": {
+      "tags": [
+        "politics"
+      ],
+      "eligible_members": 10,
+      "sampled_members": 10
+    },
+    "tur-gal-riz-2026-12-04": {
+      "tags": [
+        "sports"
+      ],
+      "eligible_members": 3,
+      "sampled_members": 3
+    },
+    "nba-2027-champion": {
+      "tags": [
+        "sports"
+      ],
+      "eligible_members": 35,
+      "sampled_members": 16
+    },
+    "pgl-major-singapore-2026-winner-1793811600000": {
+      "tags": [
+        "sports"
+      ],
+      "eligible_members": 14,
+      "sampled_members": 14
+    },
+    "sea-bol-rom-2026-12-04": {
+      "tags": [
+        "sports"
+      ],
+      "eligible_members": 3,
+      "sampled_members": 3
+    },
+    "spl-nsr-qad-2026-12-04": {
+      "tags": [
+        "sports"
+      ],
+      "eligible_members": 3,
+      "sampled_members": 3
+    },
+    "bun-bay-scp-2026-12-04": {
+      "tags": [
+        "sports"
+      ],
+      "eligible_members": 3,
+      "sampled_members": 3
+    },
+    "uefa-europa-league-league-phase-winner": {
+      "tags": [
+        "sports"
+      ],
+      "eligible_members": 26,
+      "sampled_members": 16
+    },
+    "pro-football-2027-afc-champion": {
+      "tags": [
+        "sports"
+      ],
+      "eligible_members": 16,
+      "sampled_members": 16
+    },
+    "uefa-champions-league-2027-champion-20260701202025549": {
+      "tags": [
+        "sports"
+      ],
+      "eligible_members": 41,
+      "sampled_members": 16
+    },
+    "chess-jsinda-gdomma-2026-12-04-r9": {
+      "tags": [
+        "sports"
+      ],
+      "eligible_members": 3,
+      "sampled_members": 3
+    },
+    "cze1-fkp-ssp-2026-12-04": {
+      "tags": [
+        "sports"
+      ],
+      "eligible_members": 3,
+      "sampled_members": 3
+    },
+    "fl1-tou-psg-2026-12-04": {
+      "tags": [
+        "sports"
+      ],
+      "eligible_members": 3,
+      "sampled_members": 3
+    },
+    "fed-decision-in-december-20260729232808632": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 5,
+      "sampled_members": 5
+    },
+    "fed-decision-in-january-20260729233815502": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 5,
+      "sampled_members": 5
+    },
+    "largest-company-end-of-december-2026": {
+      "tags": [
+        "economy",
+        "finance"
+      ],
+      "eligible_members": 27,
+      "sampled_members": 16
+    },
+    "how-many-fed-rate-cuts-in-2026": {
+      "tags": [
+        "economy",
+        "finance"
+      ],
+      "eligible_members": 13,
+      "sampled_members": 13
+    },
+    "fed-decision-in-march-2027": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 5,
+      "sampled_members": 5
+    },
+    "bank-of-canada-decision-in-december-20260908230600011": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 5,
+      "sampled_members": 5
+    },
+    "fed-decisions-sepdec": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 2,
+      "sampled_members": 2
+    },
+    "china-annual-inflation-2026": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 9,
+      "sampled_members": 9
+    },
+    "fed-decisions-oct-jan": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 4,
+      "sampled_members": 4
+    },
+    "uk-annual-inflation-in-2026": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 9,
+      "sampled_members": 9
+    },
+    "south-africa-annual-inflation-2026": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 10,
+      "sampled_members": 10
+    },
+    "reserve-bank-of-australia-decision-in-december-2026": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 5,
+      "sampled_members": 5
+    },
+    "us-economic-state-at-the-end-of-2026": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 4,
+      "sampled_members": 4
+    },
+    "bank-of-brazil-decision-in-december-20260918": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 5,
+      "sampled_members": 5
+    },
+    "what-will-the-median-home-value-in-the-us-be-on-december-31": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 7,
+      "sampled_members": 7
+    },
+    "south-korea-annual-inflation-2026": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 7,
+      "sampled_members": 7
+    },
+    "reserve-bank-of-new-zealand-decision-in-february-2027": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 5,
+      "sampled_members": 5
+    },
+    "bank-of-japan-decision-in-december-20260918": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 5,
+      "sampled_members": 5
+    },
+    "how-many-us-births-in-2026-20261026033533965": {
+      "tags": [
+        "economy",
+        "pop-culture",
+        "science"
+      ],
+      "eligible_members": 7,
+      "sampled_members": 7
+    },
+    "mexico-gdp-growth-in-q4-2026": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 8,
+      "sampled_members": 8
+    },
+    "swiss-national-bank-decision-in-december-2026": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 5,
+      "sampled_members": 5
+    },
+    "2nd-largest-company-end-of-december-2026": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 28,
+      "sampled_members": 16
+    },
+    "university-of-michigan-consumer-sentiment-december-2026": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 7,
+      "sampled_members": 7
+    },
+    "bank-of-russia-decision-in-april-2027": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 5,
+      "sampled_members": 5
+    },
+    "japan-gdp-growth-in-q4-2026-qoq-annualized": {
+      "tags": [
+        "economy"
+      ],
+      "eligible_members": 10,
+      "sampled_members": 10
+    },
+    "time-person-of-the-year-2026-which-theme": {
+      "tags": [
+        "pop-culture"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-grossing-movie-in-2026": {
+      "tags": [
+        "pop-culture"
+      ],
+      "eligible_members": 27,
+      "sampled_members": 16
+    },
+    "1-searched-person-on-google-this-year-20260717214320563": {
+      "tags": [
+        "pop-culture"
+      ],
+      "eligible_members": 92,
+      "sampled_members": 16
+    },
+    "how-many-gta-vi-units-sold-reported-before-2027": {
+      "tags": [
+        "pop-culture"
+      ],
+      "eligible_members": 15,
+      "sampled_members": 15
+    },
+    "the-game-awards-game-of-the-year-20260804145650": {
+      "tags": [
+        "pop-culture"
+      ],
+      "eligible_members": 31,
+      "sampled_members": 16
+    },
+    "how-many-jensen-huang-affairs-will-be-reported-by-december-31": {
+      "tags": [
+        "finance",
+        "pop-culture"
+      ],
+      "eligible_members": 4,
+      "sampled_members": 4
+    },
+    "avengers-doomsday-opening-weekend-box-office": {
+      "tags": [
+        "pop-culture"
+      ],
+      "eligible_members": 6,
+      "sampled_members": 6
+    },
+    "oscars-2027-best-picture-winner-20260727173620857": {
+      "tags": [
+        "pop-culture"
+      ],
+      "eligible_members": 45,
+      "sampled_members": 16
+    },
+    "oscars-2027-best-director-winner-20260727173335231": {
+      "tags": [
+        "pop-culture"
+      ],
+      "eligible_members": 40,
+      "sampled_members": 16
+    },
+    "oscars-2027-best-actor-winner-20260727174302919": {
+      "tags": [
+        "pop-culture"
+      ],
+      "eligible_members": 43,
+      "sampled_members": 16
+    },
+    "which-movie-has-biggest-opening-weekend-in-2026": {
+      "tags": [
+        "pop-culture"
+      ],
+      "eligible_members": 17,
+      "sampled_members": 16
+    },
+    "1-searched-movie-on-google-2026-20260730181459": {
+      "tags": [
+        "pop-culture"
+      ],
+      "eligible_members": 45,
+      "sampled_members": 16
+    },
+    "elon-musk-of-tweets-december-2026": {
+      "tags": [
+        "pop-culture"
+      ],
+      "eligible_members": 44,
+      "sampled_members": 16
+    },
+    "violent-night-2-opening-weekend-box-office-20261123": {
+      "tags": [
+        "pop-culture"
+      ],
+      "eligible_members": 7,
+      "sampled_members": 7
+    },
+    "1-searched-athlete-on-google-2026-20260730195733": {
+      "tags": [
+        "pop-culture"
+      ],
+      "eligible_members": 81,
+      "sampled_members": 16
+    },
+    "1-searched-actor-on-google-2026-20260718202053341": {
+      "tags": [
+        "pop-culture"
+      ],
+      "eligible_members": 77,
+      "sampled_members": 16
+    },
+    "the-hunger-games-sunrise-on-the-reaping-total-domestic-gross-by-december-31": {
+      "tags": [
+        "pop-culture"
+      ],
+      "eligible_members": 7,
+      "sampled_members": 7
+    },
+    "richest-person-on-december-31-2026": {
+      "tags": [
+        "pop-culture"
+      ],
+      "eligible_members": 35,
+      "sampled_members": 16
+    },
+    "openai-ipo-closing-market-cap-554": {
+      "tags": [
+        "finance"
+      ],
+      "eligible_members": 7,
+      "sampled_members": 7
+    },
+    "nvidias-market-cap-end-of-2026": {
+      "tags": [
+        "finance"
+      ],
+      "eligible_members": 7,
+      "sampled_members": 7
+    },
+    "what-will-openais-ipo-valuation-be": {
+      "tags": [
+        "finance"
+      ],
+      "eligible_members": 8,
+      "sampled_members": 8
+    },
+    "highest-temperature-in-nyc-on-december-4-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-madrid-on-december-4-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-paris-on-december-4-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-buenos-aires-on-december-4-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-helsinki-on-december-4-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-london-on-december-4-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-austin-on-december-4-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-munich-on-december-4-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-milan-on-december-4-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-tel-aviv-on-december-4-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-karachi-on-december-4-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-sao-paulo-on-december-4-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-paris-on-december-5-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-miami-on-december-4-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-wellington-on-december-5-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-lucknow-on-december-5-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-ankara-on-december-4-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-munich-on-december-5-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-qingdao-on-december-5-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-amsterdam-on-december-4-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-shanghai-on-december-6-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-buenos-aires-on-december-5-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-milan-on-december-5-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-los-angeles-on-december-5-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-nyc-on-december-5-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-dallas-on-december-4-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-amsterdam-on-december-5-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-seoul-on-december-5-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-lucknow-on-december-6-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-madrid-on-december-5-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-jeddah-on-december-4-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-busan-on-december-5-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-chicago-on-december-5-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "highest-temperature-in-tokyo-on-december-5-2026": {
+      "tags": [
+        "weather"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "which-millennium-prize-problem-will-ai-solve-next": {
+      "tags": [
+        "science"
+      ],
+      "eligible_members": 6,
+      "sampled_members": 6
+    },
+    "p-vs-np-proven-equal-or-unequal-by-end-of-2027": {
+      "tags": [
+        "science"
+      ],
+      "eligible_members": 3,
+      "sampled_members": 3
+    },
+    "how-many-more-millennium-prize-problems-will-ai-solve-in-2026": {
+      "tags": [
+        "science"
+      ],
+      "eligible_members": 6,
+      "sampled_members": 6
+    },
+    "how-many-spacex-starship-launches-reach-space-in-2026": {
+      "tags": [
+        "science"
+      ],
+      "eligible_members": 8,
+      "sampled_members": 8
+    },
+    "largest-ipo-by-market-cap-in-2026-287": {
+      "tags": [
+        "science"
+      ],
+      "eligible_members": 12,
+      "sampled_members": 12
+    },
+    "bitcoin-price-on-december-5-2026": {
+      "tags": [
+        "crypto"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "bitcoin-price-on-december-7-2026": {
+      "tags": [
+        "crypto"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "bitcoin-price-on-december-6-2026": {
+      "tags": [
+        "crypto"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    },
+    "ethereum-price-on-december-5-2026": {
+      "tags": [
+        "crypto"
+      ],
+      "eligible_members": 11,
+      "sampled_members": 11
+    }
+  },
+  "families": {
+    "mutually_exclusive_no": 34872,
+    "cross_event_crypto": 205
+  },
+  "statistics": {
+    "mutually_exclusive_no": {
+      "5": {
+        "priced": 101674,
+        "each_leg_at_least_one_dollar": 100457
+      },
+      "10": {
+        "priced": 101674,
+        "each_leg_at_least_one_dollar": 100709
+      },
+      "25": {
+        "priced": 99884,
+        "each_leg_at_least_one_dollar": 99229
+      },
+      "50": {
+        "priced": 98137,
+        "each_leg_at_least_one_dollar": 97802
+      },
+      "100": {
+        "priced": 94643,
+        "each_leg_at_least_one_dollar": 94601
+      }
+    },
+    "cross_event_crypto": {
+      "5": {
+        "priced": 906,
+        "each_leg_at_least_one_dollar": 440,
+        "positive": 7,
+        "positive_cash_gate": 0,
+        "positive_material_cash_gate": 0
+      },
+      "10": {
+        "priced": 878,
+        "each_leg_at_least_one_dollar": 601,
+        "positive": 7,
+        "positive_cash_gate": 0,
+        "positive_material_cash_gate": 0
+      },
+      "25": {
+        "priced": 787,
+        "each_leg_at_least_one_dollar": 558,
+        "positive": 7,
+        "positive_cash_gate": 0,
+        "positive_material_cash_gate": 0
+      },
+      "50": {
+        "priced": 787,
+        "each_leg_at_least_one_dollar": 600,
+        "positive": 7,
+        "positive_cash_gate": 0,
+        "positive_material_cash_gate": 0
+      },
+      "100": {
+        "priced": 745,
+        "each_leg_at_least_one_dollar": 669,
+        "positive": 7,
+        "positive_cash_gate": 7,
+        "positive_material_cash_gate": 0
+      }
+    }
+  },
+  "best_cash_gated": {
+    "mutually_exclusive_no": {
+      "5": {
+        "floor_pnl": -0.04808000000000057,
+        "position": [
+          [
+            "will-avengers-doomsday-be-the-top-grossing-movie-of-2026",
+            "no"
+          ],
+          [
+            "will-spider-man-brand-new-day-be-the-top-grossing-movie-of-2026",
+            "no"
+          ]
+        ],
+        "frame": 6
+      },
+      "10": {
+        "floor_pnl": -0.09000000000000341,
+        "position": [
+          [
+            "will-benjamin-netanyahu-be-the-next-prime-minister-of-israel",
+            "no"
+          ],
+          [
+            "will-gadi-eizenkot-be-the-next-prime-minister-of-israel",
+            "no"
+          ],
+          [
+            "will-naftali-bennett-be-the-next-prime-minister-of-israel",
+            "no"
+          ]
+        ],
+        "frame": 0
+      },
+      "25": {
+        "floor_pnl": -0.05621999999999616,
+        "position": [
+          [
+            "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026",
+            "no"
+          ],
+          [
+            "will-delcy-rodrguez-be-the-leader-of-venezuela-end-of-2026",
+            "no"
+          ],
+          [
+            "will-there-be-no-head-of-state-of-venezuela-end-of-2026",
+            "no"
+          ]
+        ],
+        "frame": 0
+      },
+      "50": {
+        "floor_pnl": -0.11243999999999232,
+        "position": [
+          [
+            "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026",
+            "no"
+          ],
+          [
+            "will-delcy-rodrguez-be-the-leader-of-venezuela-end-of-2026",
+            "no"
+          ],
+          [
+            "will-there-be-no-head-of-state-of-venezuela-end-of-2026",
+            "no"
+          ]
+        ],
+        "frame": 0
+      },
+      "100": {
+        "floor_pnl": -0.2248700000000099,
+        "position": [
+          [
+            "will-nicols-maduro-be-the-leader-of-venezuela-end-of-2026",
+            "no"
+          ],
+          [
+            "will-delcy-rodrguez-be-the-leader-of-venezuela-end-of-2026",
+            "no"
+          ],
+          [
+            "will-there-be-no-head-of-state-of-venezuela-end-of-2026",
+            "no"
+          ]
+        ],
+        "frame": 0
+      }
+    },
+    "cross_event_crypto": {
+      "5": {
+        "floor_pnl": -0.20767999999999986,
+        "position": [
+          [
+            "will-solana-dip-to-50-in-december-2026",
+            "no"
+          ],
+          [
+            "will-solana-dip-to-50-by-december-31-2026-from-june-8",
+            "yes"
+          ]
+        ],
+        "frame": 5
+      },
+      "10": {
+        "floor_pnl": -0.4153400000000005,
+        "position": [
+          [
+            "will-solana-dip-to-50-in-december-2026",
+            "no"
+          ],
+          [
+            "will-solana-dip-to-50-by-december-31-2026-from-june-8",
+            "yes"
+          ]
+        ],
+        "frame": 5
+      },
+      "25": {
+        "floor_pnl": -1.0129400000000004,
+        "position": [
+          [
+            "will-ethereum-dip-to-700-in-december-2026",
+            "no"
+          ],
+          [
+            "will-ethereum-dip-to-700-by-december-31-2026-from-june-8",
+            "yes"
+          ]
+        ],
+        "frame": 5
+      },
+      "50": {
+        "floor_pnl": -1.1265,
+        "position": [
+          [
+            "ethereum-above-1800-on-december-6-2026",
+            "no"
+          ],
+          [
+            "will-ethereum-reach-1800-november-30-december-6-2026",
+            "yes"
+          ]
+        ],
+        "frame": 1
+      },
+      "100": {
+        "floor_pnl": 0.06368000000000507,
+        "position": [
+          [
+            "will-ethereum-reach-3000-in-december-2026",
+            "no"
+          ],
+          [
+            "will-ethereum-reach-3000-by-december-31-2026-from-june-8",
+            "yes"
+          ]
+        ],
+        "frame": 0
+      }
+    }
+  },
+  "positives": [
+    {
+      "family": "cross_event_crypto",
+      "shares": 5,
+      "sequence": [
+        {
+          "frame": 0,
+          "cost": 4.99681,
+          "floor_pnl": 0.00319,
+          "one_tick_pnl": -0.00681,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.09088,
+          "one_filled_leg_max_hold_loss": 4.90593,
+          "cheapest_first_stop_worst_hold_loss": 0.09088,
+          "after_first_leg_hedge_next_frame_pnl": 0.00319,
+          "after_first_leg_unwind_next_frame_pnl": -0.00672
+        },
+        {
+          "frame": 1,
+          "cost": 4.99681,
+          "floor_pnl": 0.00319,
+          "one_tick_pnl": -0.00681,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.09088,
+          "one_filled_leg_max_hold_loss": 4.90593,
+          "cheapest_first_stop_worst_hold_loss": 0.09088,
+          "after_first_leg_hedge_next_frame_pnl": 0.00319,
+          "after_first_leg_unwind_next_frame_pnl": -0.00672
+        },
+        {
+          "frame": 2,
+          "cost": 4.99681,
+          "floor_pnl": 0.00319,
+          "one_tick_pnl": -0.00681,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.09088,
+          "one_filled_leg_max_hold_loss": 4.90593,
+          "cheapest_first_stop_worst_hold_loss": 0.09088,
+          "after_first_leg_hedge_next_frame_pnl": 0.00319,
+          "after_first_leg_unwind_next_frame_pnl": -0.00672
+        },
+        {
+          "frame": 3,
+          "cost": 4.99681,
+          "floor_pnl": 0.00319,
+          "one_tick_pnl": -0.00681,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.09088,
+          "one_filled_leg_max_hold_loss": 4.90593,
+          "cheapest_first_stop_worst_hold_loss": 0.09088,
+          "after_first_leg_hedge_next_frame_pnl": 0.00319,
+          "after_first_leg_unwind_next_frame_pnl": -0.00672
+        },
+        {
+          "frame": 4,
+          "cost": 4.99681,
+          "floor_pnl": 0.00319,
+          "one_tick_pnl": -0.00681,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.09088,
+          "one_filled_leg_max_hold_loss": 4.90593,
+          "cheapest_first_stop_worst_hold_loss": 0.09088,
+          "after_first_leg_hedge_next_frame_pnl": 0.00319,
+          "after_first_leg_unwind_next_frame_pnl": -0.00672
+        },
+        {
+          "frame": 5,
+          "cost": 4.99681,
+          "floor_pnl": 0.00319,
+          "one_tick_pnl": -0.00681,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.09088,
+          "one_filled_leg_max_hold_loss": 4.90593,
+          "cheapest_first_stop_worst_hold_loss": 0.09088,
+          "after_first_leg_hedge_next_frame_pnl": 0.00319,
+          "after_first_leg_unwind_next_frame_pnl": -0.00672
+        },
+        {
+          "frame": 6,
+          "cost": 4.99681,
+          "floor_pnl": 0.00319,
+          "one_tick_pnl": -0.00681,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.09088,
+          "one_filled_leg_max_hold_loss": 4.90593,
+          "cheapest_first_stop_worst_hold_loss": 0.09088
+        }
+      ],
+      "position": [
+        [
+          "will-ethereum-reach-3000-in-december-2026",
+          "no"
+        ],
+        [
+          "will-ethereum-reach-3000-by-december-31-2026-from-june-8",
+          "yes"
+        ]
+      ]
+    },
+    {
+      "family": "cross_event_crypto",
+      "shares": 10,
+      "sequence": [
+        {
+          "frame": 0,
+          "cost": 9.99363,
+          "floor_pnl": 0.00637,
+          "one_tick_pnl": -0.01363,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.18177,
+          "one_filled_leg_max_hold_loss": 9.81186,
+          "cheapest_first_stop_worst_hold_loss": 0.18177,
+          "after_first_leg_hedge_next_frame_pnl": 0.00637,
+          "after_first_leg_unwind_next_frame_pnl": -0.01344
+        },
+        {
+          "frame": 1,
+          "cost": 9.99363,
+          "floor_pnl": 0.00637,
+          "one_tick_pnl": -0.01363,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.18177,
+          "one_filled_leg_max_hold_loss": 9.81186,
+          "cheapest_first_stop_worst_hold_loss": 0.18177,
+          "after_first_leg_hedge_next_frame_pnl": 0.00637,
+          "after_first_leg_unwind_next_frame_pnl": -0.01344
+        },
+        {
+          "frame": 2,
+          "cost": 9.99363,
+          "floor_pnl": 0.00637,
+          "one_tick_pnl": -0.01363,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.18177,
+          "one_filled_leg_max_hold_loss": 9.81186,
+          "cheapest_first_stop_worst_hold_loss": 0.18177,
+          "after_first_leg_hedge_next_frame_pnl": 0.00637,
+          "after_first_leg_unwind_next_frame_pnl": -0.01344
+        },
+        {
+          "frame": 3,
+          "cost": 9.99363,
+          "floor_pnl": 0.00637,
+          "one_tick_pnl": -0.01363,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.18177,
+          "one_filled_leg_max_hold_loss": 9.81186,
+          "cheapest_first_stop_worst_hold_loss": 0.18177,
+          "after_first_leg_hedge_next_frame_pnl": 0.00637,
+          "after_first_leg_unwind_next_frame_pnl": -0.01344
+        },
+        {
+          "frame": 4,
+          "cost": 9.99363,
+          "floor_pnl": 0.00637,
+          "one_tick_pnl": -0.01363,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.18177,
+          "one_filled_leg_max_hold_loss": 9.81186,
+          "cheapest_first_stop_worst_hold_loss": 0.18177,
+          "after_first_leg_hedge_next_frame_pnl": 0.00637,
+          "after_first_leg_unwind_next_frame_pnl": -0.01344
+        },
+        {
+          "frame": 5,
+          "cost": 9.99363,
+          "floor_pnl": 0.00637,
+          "one_tick_pnl": -0.01363,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.18177,
+          "one_filled_leg_max_hold_loss": 9.81186,
+          "cheapest_first_stop_worst_hold_loss": 0.18177,
+          "after_first_leg_hedge_next_frame_pnl": 0.00637,
+          "after_first_leg_unwind_next_frame_pnl": -0.01344
+        },
+        {
+          "frame": 6,
+          "cost": 9.99363,
+          "floor_pnl": 0.00637,
+          "one_tick_pnl": -0.01363,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.18177,
+          "one_filled_leg_max_hold_loss": 9.81186,
+          "cheapest_first_stop_worst_hold_loss": 0.18177
+        }
+      ],
+      "position": [
+        [
+          "will-ethereum-reach-3000-in-december-2026",
+          "no"
+        ],
+        [
+          "will-ethereum-reach-3000-by-december-31-2026-from-june-8",
+          "yes"
+        ]
+      ]
+    },
+    {
+      "family": "cross_event_crypto",
+      "shares": 25,
+      "sequence": [
+        {
+          "frame": 0,
+          "cost": 24.98408,
+          "floor_pnl": 0.01592,
+          "one_tick_pnl": -0.03408,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.45442,
+          "one_filled_leg_max_hold_loss": 24.52966,
+          "cheapest_first_stop_worst_hold_loss": 0.45442,
+          "after_first_leg_hedge_next_frame_pnl": 0.01592,
+          "after_first_leg_unwind_next_frame_pnl": -0.0336
+        },
+        {
+          "frame": 1,
+          "cost": 24.98408,
+          "floor_pnl": 0.01592,
+          "one_tick_pnl": -0.03408,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.45442,
+          "one_filled_leg_max_hold_loss": 24.52966,
+          "cheapest_first_stop_worst_hold_loss": 0.45442,
+          "after_first_leg_hedge_next_frame_pnl": 0.01592,
+          "after_first_leg_unwind_next_frame_pnl": -0.0336
+        },
+        {
+          "frame": 2,
+          "cost": 24.98408,
+          "floor_pnl": 0.01592,
+          "one_tick_pnl": -0.03408,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.45442,
+          "one_filled_leg_max_hold_loss": 24.52966,
+          "cheapest_first_stop_worst_hold_loss": 0.45442,
+          "after_first_leg_hedge_next_frame_pnl": 0.01592,
+          "after_first_leg_unwind_next_frame_pnl": -0.0336
+        },
+        {
+          "frame": 3,
+          "cost": 24.98408,
+          "floor_pnl": 0.01592,
+          "one_tick_pnl": -0.03408,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.45442,
+          "one_filled_leg_max_hold_loss": 24.52966,
+          "cheapest_first_stop_worst_hold_loss": 0.45442,
+          "after_first_leg_hedge_next_frame_pnl": 0.01592,
+          "after_first_leg_unwind_next_frame_pnl": -0.0336
+        },
+        {
+          "frame": 4,
+          "cost": 24.98408,
+          "floor_pnl": 0.01592,
+          "one_tick_pnl": -0.03408,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.45442,
+          "one_filled_leg_max_hold_loss": 24.52966,
+          "cheapest_first_stop_worst_hold_loss": 0.45442,
+          "after_first_leg_hedge_next_frame_pnl": 0.01592,
+          "after_first_leg_unwind_next_frame_pnl": -0.0336
+        },
+        {
+          "frame": 5,
+          "cost": 24.98408,
+          "floor_pnl": 0.01592,
+          "one_tick_pnl": -0.03408,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.45442,
+          "one_filled_leg_max_hold_loss": 24.52966,
+          "cheapest_first_stop_worst_hold_loss": 0.45442,
+          "after_first_leg_hedge_next_frame_pnl": 0.01592,
+          "after_first_leg_unwind_next_frame_pnl": -0.0336
+        },
+        {
+          "frame": 6,
+          "cost": 24.98408,
+          "floor_pnl": 0.01592,
+          "one_tick_pnl": -0.03408,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.45442,
+          "one_filled_leg_max_hold_loss": 24.52966,
+          "cheapest_first_stop_worst_hold_loss": 0.45442
+        }
+      ],
+      "position": [
+        [
+          "will-ethereum-reach-3000-in-december-2026",
+          "no"
+        ],
+        [
+          "will-ethereum-reach-3000-by-december-31-2026-from-june-8",
+          "yes"
+        ]
+      ]
+    },
+    {
+      "family": "cross_event_crypto",
+      "shares": 50,
+      "sequence": [
+        {
+          "frame": 0,
+          "cost": 49.96816,
+          "floor_pnl": 0.03184,
+          "one_tick_pnl": -0.06816,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.90884,
+          "one_filled_leg_max_hold_loss": 49.05932,
+          "cheapest_first_stop_worst_hold_loss": 0.90884,
+          "after_first_leg_hedge_next_frame_pnl": 0.03184,
+          "after_first_leg_unwind_next_frame_pnl": -0.0672
+        },
+        {
+          "frame": 1,
+          "cost": 49.96816,
+          "floor_pnl": 0.03184,
+          "one_tick_pnl": -0.06816,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.90884,
+          "one_filled_leg_max_hold_loss": 49.05932,
+          "cheapest_first_stop_worst_hold_loss": 0.90884,
+          "after_first_leg_hedge_next_frame_pnl": 0.03184,
+          "after_first_leg_unwind_next_frame_pnl": -0.0672
+        },
+        {
+          "frame": 2,
+          "cost": 49.96816,
+          "floor_pnl": 0.03184,
+          "one_tick_pnl": -0.06816,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.90884,
+          "one_filled_leg_max_hold_loss": 49.05932,
+          "cheapest_first_stop_worst_hold_loss": 0.90884,
+          "after_first_leg_hedge_next_frame_pnl": 0.03184,
+          "after_first_leg_unwind_next_frame_pnl": -0.0672
+        },
+        {
+          "frame": 3,
+          "cost": 49.96816,
+          "floor_pnl": 0.03184,
+          "one_tick_pnl": -0.06816,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.90884,
+          "one_filled_leg_max_hold_loss": 49.05932,
+          "cheapest_first_stop_worst_hold_loss": 0.90884,
+          "after_first_leg_hedge_next_frame_pnl": 0.03184,
+          "after_first_leg_unwind_next_frame_pnl": -0.0672
+        },
+        {
+          "frame": 4,
+          "cost": 49.96816,
+          "floor_pnl": 0.03184,
+          "one_tick_pnl": -0.06816,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.90884,
+          "one_filled_leg_max_hold_loss": 49.05932,
+          "cheapest_first_stop_worst_hold_loss": 0.90884,
+          "after_first_leg_hedge_next_frame_pnl": 0.03184,
+          "after_first_leg_unwind_next_frame_pnl": -0.0672
+        },
+        {
+          "frame": 5,
+          "cost": 49.96816,
+          "floor_pnl": 0.03184,
+          "one_tick_pnl": -0.06816,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.90884,
+          "one_filled_leg_max_hold_loss": 49.05932,
+          "cheapest_first_stop_worst_hold_loss": 0.90884,
+          "after_first_leg_hedge_next_frame_pnl": 0.03184,
+          "after_first_leg_unwind_next_frame_pnl": -0.0672
+        },
+        {
+          "frame": 6,
+          "cost": 49.96816,
+          "floor_pnl": 0.03184,
+          "one_tick_pnl": -0.06816,
+          "cash_gate": false,
+          "smallest_hold_risk": 0.90884,
+          "one_filled_leg_max_hold_loss": 49.05932,
+          "cheapest_first_stop_worst_hold_loss": 0.90884
+        }
+      ],
+      "position": [
+        [
+          "will-ethereum-reach-3000-in-december-2026",
+          "no"
+        ],
+        [
+          "will-ethereum-reach-3000-by-december-31-2026-from-june-8",
+          "yes"
+        ]
+      ]
+    },
+    {
+      "family": "cross_event_crypto",
+      "shares": 100,
+      "sequence": [
+        {
+          "frame": 0,
+          "cost": 99.93632,
+          "floor_pnl": 0.06368,
+          "one_tick_pnl": -0.13632,
+          "cash_gate": true,
+          "smallest_hold_risk": 1.81768,
+          "one_filled_leg_max_hold_loss": 98.11864,
+          "cheapest_first_stop_worst_hold_loss": 1.81768,
+          "after_first_leg_hedge_next_frame_pnl": 0.06368,
+          "after_first_leg_unwind_next_frame_pnl": -0.13439
+        },
+        {
+          "frame": 1,
+          "cost": 99.93632,
+          "floor_pnl": 0.06368,
+          "one_tick_pnl": -0.13632,
+          "cash_gate": true,
+          "smallest_hold_risk": 1.81768,
+          "one_filled_leg_max_hold_loss": 98.11864,
+          "cheapest_first_stop_worst_hold_loss": 1.81768,
+          "after_first_leg_hedge_next_frame_pnl": 0.06368,
+          "after_first_leg_unwind_next_frame_pnl": -0.13439
+        },
+        {
+          "frame": 2,
+          "cost": 99.93632,
+          "floor_pnl": 0.06368,
+          "one_tick_pnl": -0.13632,
+          "cash_gate": true,
+          "smallest_hold_risk": 1.81768,
+          "one_filled_leg_max_hold_loss": 98.11864,
+          "cheapest_first_stop_worst_hold_loss": 1.81768,
+          "after_first_leg_hedge_next_frame_pnl": 0.06368,
+          "after_first_leg_unwind_next_frame_pnl": -0.13439
+        },
+        {
+          "frame": 3,
+          "cost": 99.93632,
+          "floor_pnl": 0.06368,
+          "one_tick_pnl": -0.13632,
+          "cash_gate": true,
+          "smallest_hold_risk": 1.81768,
+          "one_filled_leg_max_hold_loss": 98.11864,
+          "cheapest_first_stop_worst_hold_loss": 1.81768,
+          "after_first_leg_hedge_next_frame_pnl": 0.06368,
+          "after_first_leg_unwind_next_frame_pnl": -0.13439
+        },
+        {
+          "frame": 4,
+          "cost": 99.93632,
+          "floor_pnl": 0.06368,
+          "one_tick_pnl": -0.13632,
+          "cash_gate": true,
+          "smallest_hold_risk": 1.81768,
+          "one_filled_leg_max_hold_loss": 98.11864,
+          "cheapest_first_stop_worst_hold_loss": 1.81768,
+          "after_first_leg_hedge_next_frame_pnl": 0.06368,
+          "after_first_leg_unwind_next_frame_pnl": -0.13439
+        },
+        {
+          "frame": 5,
+          "cost": 99.93632,
+          "floor_pnl": 0.06368,
+          "one_tick_pnl": -0.13632,
+          "cash_gate": true,
+          "smallest_hold_risk": 1.81768,
+          "one_filled_leg_max_hold_loss": 98.11864,
+          "cheapest_first_stop_worst_hold_loss": 1.81768,
+          "after_first_leg_hedge_next_frame_pnl": 0.06368,
+          "after_first_leg_unwind_next_frame_pnl": -0.13439
+        },
+        {
+          "frame": 6,
+          "cost": 99.93632,
+          "floor_pnl": 0.06368,
+          "one_tick_pnl": -0.13632,
+          "cash_gate": true,
+          "smallest_hold_risk": 1.81768,
+          "one_filled_leg_max_hold_loss": 98.11864,
+          "cheapest_first_stop_worst_hold_loss": 1.81768
+        }
+      ],
+      "position": [
+        [
+          "will-ethereum-reach-3000-in-december-2026",
+          "no"
+        ],
+        [
+          "will-ethereum-reach-3000-by-december-31-2026-from-june-8",
+          "yes"
+        ]
+      ]
+    }
+  ]
+}

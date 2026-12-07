@@ -1,0 +1,177 @@
+{
+  "started": "2026-12-05T19:54:09.857491+00:00",
+  "ended": "2026-12-05T19:59:35.099231+00:00",
+  "events": {
+    "temp-nychigh-2026-12-05": [
+      "tc-temp-nychigh-2026-12-05-lt62f",
+      "tc-temp-nychigh-2026-12-05-gte62lt63f",
+      "tc-temp-nychigh-2026-12-05-gte64lt65f",
+      "tc-temp-nychigh-2026-12-05-gte66lt67f",
+      "tc-temp-nychigh-2026-12-05-gte68lt69f",
+      "tc-temp-nychigh-2026-12-05-gte70f"
+    ],
+    "temp-mdwhigh-2026-12-05": [
+      "tc-temp-mdwhigh-2026-12-05-lt52f",
+      "tc-temp-mdwhigh-2026-12-05-gte52lt53f",
+      "tc-temp-mdwhigh-2026-12-05-gte54lt55f",
+      "tc-temp-mdwhigh-2026-12-05-gte56lt57f",
+      "tc-temp-mdwhigh-2026-12-05-gte58lt59f",
+      "tc-temp-mdwhigh-2026-12-05-gte60f"
+    ],
+    "temp-miahigh-2026-12-05": [
+      "tc-temp-miahigh-2026-12-05-lt81f",
+      "tc-temp-miahigh-2026-12-05-gte81lt82f",
+      "tc-temp-miahigh-2026-12-05-gte83lt84f",
+      "tc-temp-miahigh-2026-12-05-gte85lt86f",
+      "tc-temp-miahigh-2026-12-05-gte87lt88f",
+      "tc-temp-miahigh-2026-12-05-gte89f"
+    ],
+    "temp-laxhigh-2026-12-05": [
+      "tc-temp-laxhigh-2026-12-05-lt63f",
+      "tc-temp-laxhigh-2026-12-05-gte63lt64f",
+      "tc-temp-laxhigh-2026-12-05-gte65lt66f",
+      "tc-temp-laxhigh-2026-12-05-gte67lt68f",
+      "tc-temp-laxhigh-2026-12-05-gte69lt70f",
+      "tc-temp-laxhigh-2026-12-05-gte71f"
+    ],
+    "temp-sfohigh-2026-12-05": [
+      "tc-temp-sfohigh-2026-12-05-lt54f",
+      "tc-temp-sfohigh-2026-12-05-gte54lt55f",
+      "tc-temp-sfohigh-2026-12-05-gte56lt57f",
+      "tc-temp-sfohigh-2026-12-05-gte58lt59f",
+      "tc-temp-sfohigh-2026-12-05-gte60lt61f",
+      "tc-temp-sfohigh-2026-12-05-gte62f"
+    ],
+    "temp-nychigh-2026-12-06": [
+      "tc-temp-nychigh-2026-12-06-lt53f",
+      "tc-temp-nychigh-2026-12-06-gte53lt54f",
+      "tc-temp-nychigh-2026-12-06-gte55lt56f",
+      "tc-temp-nychigh-2026-12-06-gte57lt58f",
+      "tc-temp-nychigh-2026-12-06-gte59lt60f",
+      "tc-temp-nychigh-2026-12-06-gte61f"
+    ],
+    "temp-mdwhigh-2026-12-06": [
+      "tc-temp-mdwhigh-2026-12-06-lt52f",
+      "tc-temp-mdwhigh-2026-12-06-gte52lt53f",
+      "tc-temp-mdwhigh-2026-12-06-gte54lt55f",
+      "tc-temp-mdwhigh-2026-12-06-gte56lt57f",
+      "tc-temp-mdwhigh-2026-12-06-gte58lt59f",
+      "tc-temp-mdwhigh-2026-12-06-gte60f"
+    ],
+    "temp-miahigh-2026-12-06": [
+      "tc-temp-miahigh-2026-12-06-lt81f",
+      "tc-temp-miahigh-2026-12-06-gte81lt82f",
+      "tc-temp-miahigh-2026-12-06-gte83lt84f",
+      "tc-temp-miahigh-2026-12-06-gte85lt86f",
+      "tc-temp-miahigh-2026-12-06-gte87lt88f",
+      "tc-temp-miahigh-2026-12-06-gte89f"
+    ],
+    "temp-laxhigh-2026-12-06": [
+      "tc-temp-laxhigh-2026-12-06-lt65f",
+      "tc-temp-laxhigh-2026-12-06-gte65lt66f",
+      "tc-temp-laxhigh-2026-12-06-gte67lt68f",
+      "tc-temp-laxhigh-2026-12-06-gte69lt70f",
+      "tc-temp-laxhigh-2026-12-06-gte71lt72f",
+      "tc-temp-laxhigh-2026-12-06-gte73f"
+    ],
+    "temp-sfohigh-2026-12-06": [
+      "tc-temp-sfohigh-2026-12-06-lt49f",
+      "tc-temp-sfohigh-2026-12-06-gte49lt50f",
+      "tc-temp-sfohigh-2026-12-06-gte51lt52f",
+      "tc-temp-sfohigh-2026-12-06-gte53lt54f",
+      "tc-temp-sfohigh-2026-12-06-gte55lt56f",
+      "tc-temp-sfohigh-2026-12-06-gte57f"
+    ]
+  },
+  "stats": {
+    "temp-nychigh-2026-12-05": {
+      "polls": 3,
+      "complete_book_polls": 3,
+      "rate_limited_books": 0,
+      "all_yes_priceable_without_age_limit": 0,
+      "three_no_priceable_without_age_limit": 0,
+      "all_no_priceable_without_age_limit": 0
+    },
+    "temp-mdwhigh-2026-12-05": {
+      "polls": 2,
+      "complete_book_polls": 1,
+      "rate_limited_books": 6,
+      "all_yes_priceable_without_age_limit": 0,
+      "three_no_priceable_without_age_limit": 0,
+      "all_no_priceable_without_age_limit": 0
+    },
+    "temp-miahigh-2026-12-05": {
+      "polls": 2,
+      "complete_book_polls": 1,
+      "rate_limited_books": 0,
+      "all_yes_priceable_without_age_limit": 1,
+      "three_no_priceable_without_age_limit": 0,
+      "all_no_priceable_without_age_limit": 0
+    },
+    "temp-laxhigh-2026-12-05": {
+      "polls": 2,
+      "complete_book_polls": 1,
+      "rate_limited_books": 2,
+      "all_yes_priceable_without_age_limit": 0,
+      "three_no_priceable_without_age_limit": 0,
+      "all_no_priceable_without_age_limit": 0,
+      "all_yes_priceable": 1,
+      "three_no_priceable": 1
+    },
+    "temp-sfohigh-2026-12-05": {
+      "polls": 2,
+      "complete_book_polls": 2,
+      "rate_limited_books": 0,
+      "all_yes_priceable_without_age_limit": 0,
+      "three_no_priceable_without_age_limit": 0,
+      "all_no_priceable_without_age_limit": 0
+    },
+    "temp-nychigh-2026-12-06": {
+      "polls": 2,
+      "complete_book_polls": 1,
+      "rate_limited_books": 1,
+      "all_yes_priceable_without_age_limit": 0,
+      "three_no_priceable_without_age_limit": 0,
+      "all_no_priceable_without_age_limit": 0
+    },
+    "temp-mdwhigh-2026-12-06": {
+      "polls": 2,
+      "complete_book_polls": 0,
+      "rate_limited_books": 0,
+      "all_yes_priceable_without_age_limit": 0,
+      "three_no_priceable_without_age_limit": 0,
+      "all_no_priceable_without_age_limit": 0
+    },
+    "temp-miahigh-2026-12-06": {
+      "polls": 2,
+      "complete_book_polls": 1,
+      "rate_limited_books": 0,
+      "all_yes_priceable_without_age_limit": 0,
+      "three_no_priceable_without_age_limit": 0,
+      "all_no_priceable_without_age_limit": 0
+    },
+    "temp-laxhigh-2026-12-06": {
+      "polls": 2,
+      "complete_book_polls": 1,
+      "rate_limited_books": 0,
+      "all_yes_priceable": 1,
+      "three_no_priceable": 1,
+      "all_no_priceable_without_age_limit": 0,
+      "all_yes_priceable_without_age_limit": 0,
+      "three_no_priceable_without_age_limit": 0
+    },
+    "temp-sfohigh-2026-12-06": {
+      "polls": 2,
+      "complete_book_polls": 1,
+      "rate_limited_books": 0,
+      "all_yes_priceable_without_age_limit": 0,
+      "three_no_priceable_without_age_limit": 0,
+      "all_no_priceable_without_age_limit": 0
+    }
+  },
+  "best_floor_margins": {
+    "all_yes": -1.4095,
+    "three_no": -0.5048
+  },
+  "signals": {}
+}

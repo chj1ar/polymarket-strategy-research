@@ -1,0 +1,470 @@
+{
+  "observed": "2026-11-29",
+  "slate_dates": [
+    "2026-11-29",
+    "2026-11-30",
+    "2026-12-01"
+  ],
+  "games": 25,
+  "directions": 50,
+  "minimum_total_cents": 101,
+  "directions_below_one_dollar": 0,
+  "interpretation": "Separate cross-venue price screen. It pairs different teams in each game. An exact match of settlement terms would be required for a $1 minimum payout. The board flags Polymarket prices as indicative. Prices and sizes were not synchronized and the test stops at the pre-fee price sum. These observations do not count toward the 50-game fixed-time sportsbook-lag screen.",
+  "sources": [
+    "https://oddsandmarkets.com/odds/nba?date=2026-11-29&market=moneyline",
+    "https://oddsandmarkets.com/odds/nba?date=2026-11-30&market=moneyline",
+    "https://oddsandmarkets.com/odds/nba?date=2026-12-01&market=moneyline"
+  ],
+  "pairs": [
+    {
+      "date": "2026-11-29",
+      "game": "Heat @ Cavaliers",
+      "polymarket_team": "Heat",
+      "kalshi_team": "Cavaliers",
+      "polymarket_indicative_cents": 52,
+      "kalshi_cents": 50,
+      "combined_before_fees_cents": 102
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Heat @ Cavaliers",
+      "polymarket_team": "Cavaliers",
+      "kalshi_team": "Heat",
+      "polymarket_indicative_cents": 51,
+      "kalshi_cents": 51,
+      "combined_before_fees_cents": 102
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Lakers @ Grizzlies",
+      "polymarket_team": "Lakers",
+      "kalshi_team": "Grizzlies",
+      "polymarket_indicative_cents": 66,
+      "kalshi_cents": 36,
+      "combined_before_fees_cents": 102
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Lakers @ Grizzlies",
+      "polymarket_team": "Grizzlies",
+      "kalshi_team": "Lakers",
+      "polymarket_indicative_cents": 37,
+      "kalshi_cents": 66,
+      "combined_before_fees_cents": 103
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Celtics @ Spurs",
+      "polymarket_team": "Celtics",
+      "kalshi_team": "Spurs",
+      "polymarket_indicative_cents": 38,
+      "kalshi_cents": 64,
+      "combined_before_fees_cents": 102
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Celtics @ Spurs",
+      "polymarket_team": "Spurs",
+      "kalshi_team": "Celtics",
+      "polymarket_indicative_cents": 65,
+      "kalshi_cents": 38,
+      "combined_before_fees_cents": 103
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Suns @ Jazz",
+      "polymarket_team": "Suns",
+      "kalshi_team": "Jazz",
+      "polymarket_indicative_cents": 66,
+      "kalshi_cents": 36,
+      "combined_before_fees_cents": 102
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Suns @ Jazz",
+      "polymarket_team": "Jazz",
+      "kalshi_team": "Suns",
+      "polymarket_indicative_cents": 37,
+      "kalshi_cents": 65,
+      "combined_before_fees_cents": 102
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Pelicans @ Trail Blazers",
+      "polymarket_team": "Pelicans",
+      "kalshi_team": "Trail Blazers",
+      "polymarket_indicative_cents": 23,
+      "kalshi_cents": 80,
+      "combined_before_fees_cents": 103
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Pelicans @ Trail Blazers",
+      "polymarket_team": "Trail Blazers",
+      "kalshi_team": "Pelicans",
+      "polymarket_indicative_cents": 80,
+      "kalshi_cents": 22,
+      "combined_before_fees_cents": 102
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Magic @ Pistons",
+      "polymarket_team": "Magic",
+      "kalshi_team": "Pistons",
+      "polymarket_indicative_cents": 38,
+      "kalshi_cents": 65,
+      "combined_before_fees_cents": 103
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Magic @ Pistons",
+      "polymarket_team": "Pistons",
+      "kalshi_team": "Magic",
+      "polymarket_indicative_cents": 65,
+      "kalshi_cents": 36,
+      "combined_before_fees_cents": 101
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Nuggets @ Raptors",
+      "polymarket_team": "Nuggets",
+      "kalshi_team": "Raptors",
+      "polymarket_indicative_cents": 61,
+      "kalshi_cents": 41,
+      "combined_before_fees_cents": 102
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Nuggets @ Raptors",
+      "polymarket_team": "Raptors",
+      "kalshi_team": "Nuggets",
+      "polymarket_indicative_cents": 42,
+      "kalshi_cents": 60,
+      "combined_before_fees_cents": 102
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Hawks @ Knicks",
+      "polymarket_team": "Hawks",
+      "kalshi_team": "Knicks",
+      "polymarket_indicative_cents": 35,
+      "kalshi_cents": 67,
+      "combined_before_fees_cents": 102
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Hawks @ Knicks",
+      "polymarket_team": "Knicks",
+      "kalshi_team": "Hawks",
+      "polymarket_indicative_cents": 68,
+      "kalshi_cents": 35,
+      "combined_before_fees_cents": 103
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Clippers @ Warriors",
+      "polymarket_team": "Clippers",
+      "kalshi_team": "Warriors",
+      "polymarket_indicative_cents": 44,
+      "kalshi_cents": 59,
+      "combined_before_fees_cents": 103
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Clippers @ Warriors",
+      "polymarket_team": "Warriors",
+      "kalshi_team": "Clippers",
+      "polymarket_indicative_cents": 59,
+      "kalshi_cents": 43,
+      "combined_before_fees_cents": 102
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Timberwolves @ Kings",
+      "polymarket_team": "Timberwolves",
+      "kalshi_team": "Kings",
+      "polymarket_indicative_cents": 77,
+      "kalshi_cents": 25,
+      "combined_before_fees_cents": 102
+    },
+    {
+      "date": "2026-11-29",
+      "game": "Timberwolves @ Kings",
+      "polymarket_team": "Kings",
+      "kalshi_team": "Timberwolves",
+      "polymarket_indicative_cents": 26,
+      "kalshi_cents": 77,
+      "combined_before_fees_cents": 103
+    },
+    {
+      "date": "2026-11-30",
+      "game": "Wizards @ Hornets",
+      "polymarket_team": "Wizards",
+      "kalshi_team": "Hornets",
+      "polymarket_indicative_cents": 41,
+      "kalshi_cents": 62,
+      "combined_before_fees_cents": 103
+    },
+    {
+      "date": "2026-11-30",
+      "game": "Wizards @ Hornets",
+      "polymarket_team": "Hornets",
+      "kalshi_team": "Wizards",
+      "polymarket_indicative_cents": 62,
+      "kalshi_cents": 39,
+      "combined_before_fees_cents": 101
+    },
+    {
+      "date": "2026-11-30",
+      "game": "Nuggets @ Pistons",
+      "polymarket_team": "Nuggets",
+      "kalshi_team": "Pistons",
+      "polymarket_indicative_cents": 51,
+      "kalshi_cents": 52,
+      "combined_before_fees_cents": 103
+    },
+    {
+      "date": "2026-11-30",
+      "game": "Nuggets @ Pistons",
+      "polymarket_team": "Pistons",
+      "kalshi_team": "Nuggets",
+      "polymarket_indicative_cents": 52,
+      "kalshi_cents": 49,
+      "combined_before_fees_cents": 101
+    },
+    {
+      "date": "2026-11-30",
+      "game": "Thunder @ Nets",
+      "polymarket_team": "Thunder",
+      "kalshi_team": "Nets",
+      "polymarket_indicative_cents": 74,
+      "kalshi_cents": 28,
+      "combined_before_fees_cents": 102
+    },
+    {
+      "date": "2026-11-30",
+      "game": "Thunder @ Nets",
+      "polymarket_team": "Nets",
+      "kalshi_team": "Thunder",
+      "polymarket_indicative_cents": 29,
+      "kalshi_cents": 74,
+      "combined_before_fees_cents": 103
+    },
+    {
+      "date": "2026-11-30",
+      "game": "Lakers @ Rockets",
+      "polymarket_team": "Lakers",
+      "kalshi_team": "Rockets",
+      "polymarket_indicative_cents": 35,
+      "kalshi_cents": 66,
+      "combined_before_fees_cents": 101
+    },
+    {
+      "date": "2026-11-30",
+      "game": "Lakers @ Rockets",
+      "polymarket_team": "Rockets",
+      "kalshi_team": "Lakers",
+      "polymarket_indicative_cents": 68,
+      "kalshi_cents": 35,
+      "combined_before_fees_cents": 103
+    },
+    {
+      "date": "2026-11-30",
+      "game": "Celtics @ Mavericks",
+      "polymarket_team": "Celtics",
+      "kalshi_team": "Mavericks",
+      "polymarket_indicative_cents": 60,
+      "kalshi_cents": 42,
+      "combined_before_fees_cents": 102
+    },
+    {
+      "date": "2026-11-30",
+      "game": "Celtics @ Mavericks",
+      "polymarket_team": "Mavericks",
+      "kalshi_team": "Celtics",
+      "polymarket_indicative_cents": 43,
+      "kalshi_cents": 61,
+      "combined_before_fees_cents": 104
+    },
+    {
+      "date": "2026-11-30",
+      "game": "Spurs @ Bucks",
+      "polymarket_team": "Spurs",
+      "kalshi_team": "Bucks",
+      "polymarket_indicative_cents": 86,
+      "kalshi_cents": 16,
+      "combined_before_fees_cents": 102
+    },
+    {
+      "date": "2026-11-30",
+      "game": "Spurs @ Bucks",
+      "polymarket_team": "Bucks",
+      "kalshi_team": "Spurs",
+      "polymarket_indicative_cents": 17,
+      "kalshi_cents": 86,
+      "combined_before_fees_cents": 103
+    },
+    {
+      "date": "2026-11-30",
+      "game": "Pelicans @ Kings",
+      "polymarket_team": "Pelicans",
+      "kalshi_team": "Kings",
+      "polymarket_indicative_cents": 55,
+      "kalshi_cents": 47,
+      "combined_before_fees_cents": 102
+    },
+    {
+      "date": "2026-11-30",
+      "game": "Pelicans @ Kings",
+      "polymarket_team": "Kings",
+      "kalshi_team": "Pelicans",
+      "polymarket_indicative_cents": 48,
+      "kalshi_cents": 53,
+      "combined_before_fees_cents": 101
+    },
+    {
+      "date": "2026-12-01",
+      "game": "Pacers @ Cavaliers",
+      "polymarket_team": "Pacers",
+      "kalshi_team": "Cavaliers",
+      "polymarket_indicative_cents": 34,
+      "kalshi_cents": 71,
+      "combined_before_fees_cents": 105
+    },
+    {
+      "date": "2026-12-01",
+      "game": "Pacers @ Cavaliers",
+      "polymarket_team": "Cavaliers",
+      "kalshi_team": "Pacers",
+      "polymarket_indicative_cents": 71,
+      "kalshi_cents": 34,
+      "combined_before_fees_cents": 105
+    },
+    {
+      "date": "2026-12-01",
+      "game": "Grizzlies @ 76ers",
+      "polymarket_team": "Grizzlies",
+      "kalshi_team": "76ers",
+      "polymarket_indicative_cents": 38,
+      "kalshi_cents": 65,
+      "combined_before_fees_cents": 103
+    },
+    {
+      "date": "2026-12-01",
+      "game": "Grizzlies @ 76ers",
+      "polymarket_team": "76ers",
+      "kalshi_team": "Grizzlies",
+      "polymarket_indicative_cents": 67,
+      "kalshi_cents": 40,
+      "combined_before_fees_cents": 107
+    },
+    {
+      "date": "2026-12-01",
+      "game": "Hawks @ Heat",
+      "polymarket_team": "Hawks",
+      "kalshi_team": "Heat",
+      "polymarket_indicative_cents": 41,
+      "kalshi_cents": 62,
+      "combined_before_fees_cents": 103
+    },
+    {
+      "date": "2026-12-01",
+      "game": "Hawks @ Heat",
+      "polymarket_team": "Heat",
+      "kalshi_team": "Hawks",
+      "polymarket_indicative_cents": 64,
+      "kalshi_cents": 41,
+      "combined_before_fees_cents": 105
+    },
+    {
+      "date": "2026-12-01",
+      "game": "Knicks @ Bulls",
+      "polymarket_team": "Knicks",
+      "kalshi_team": "Bulls",
+      "polymarket_indicative_cents": 80,
+      "kalshi_cents": 24,
+      "combined_before_fees_cents": 104
+    },
+    {
+      "date": "2026-12-01",
+      "game": "Knicks @ Bulls",
+      "polymarket_team": "Bulls",
+      "kalshi_team": "Knicks",
+      "polymarket_indicative_cents": 25,
+      "kalshi_cents": 79,
+      "combined_before_fees_cents": 104
+    },
+    {
+      "date": "2026-12-01",
+      "game": "Raptors @ Rockets",
+      "polymarket_team": "Raptors",
+      "kalshi_team": "Rockets",
+      "polymarket_indicative_cents": 33,
+      "kalshi_cents": 74,
+      "combined_before_fees_cents": 107
+    },
+    {
+      "date": "2026-12-01",
+      "game": "Raptors @ Rockets",
+      "polymarket_team": "Rockets",
+      "kalshi_team": "Raptors",
+      "polymarket_indicative_cents": 74,
+      "kalshi_cents": 34,
+      "combined_before_fees_cents": 108
+    },
+    {
+      "date": "2026-12-01",
+      "game": "Clippers @ Suns",
+      "polymarket_team": "Clippers",
+      "kalshi_team": "Suns",
+      "polymarket_indicative_cents": 30,
+      "kalshi_cents": 74,
+      "combined_before_fees_cents": 104
+    },
+    {
+      "date": "2026-12-01",
+      "game": "Clippers @ Suns",
+      "polymarket_team": "Suns",
+      "kalshi_team": "Clippers",
+      "polymarket_indicative_cents": 74,
+      "kalshi_cents": 32,
+      "combined_before_fees_cents": 106
+    },
+    {
+      "date": "2026-12-01",
+      "game": "Jazz @ Warriors",
+      "polymarket_team": "Jazz",
+      "kalshi_team": "Warriors",
+      "polymarket_indicative_cents": 39,
+      "kalshi_cents": 70,
+      "combined_before_fees_cents": 109
+    },
+    {
+      "date": "2026-12-01",
+      "game": "Jazz @ Warriors",
+      "polymarket_team": "Warriors",
+      "kalshi_team": "Jazz",
+      "polymarket_indicative_cents": 73,
+      "kalshi_cents": 38,
+      "combined_before_fees_cents": 111
+    },
+    {
+      "date": "2026-12-01",
+      "game": "Timberwolves @ Trail Blazers",
+      "polymarket_team": "Timberwolves",
+      "kalshi_team": "Trail Blazers",
+      "polymarket_indicative_cents": 48,
+      "kalshi_cents": 60,
+      "combined_before_fees_cents": 108
+    },
+    {
+      "date": "2026-12-01",
+      "game": "Timberwolves @ Trail Blazers",
+      "polymarket_team": "Trail Blazers",
+      "kalshi_team": "Timberwolves",
+      "polymarket_indicative_cents": 59,
+      "kalshi_cents": 45,
+      "combined_before_fees_cents": 104
+    }
+  ]
+}

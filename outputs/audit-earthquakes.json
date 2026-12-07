@@ -1,0 +1,2453 @@
+{
+  "downloaded_origin_histories": 799,
+  "scope": "Retained US origin UPDATE products for catalog earthquakes with final M>=6.3. Product time proxies receipt. Deleted or further downgraded events can be missing. Event week uses final origin time.",
+  "eastern_final_catalog": {
+    "training_windows": 72,
+    "holdout": {
+      "n": 50,
+      "revised": 0,
+      "mean_loss": {
+        "global_rate": 1.319576612306785,
+        "post_trigger_rate": 1.2809631551135727,
+        "aftershock": 1.286957995191941
+      },
+      "delta": 0.005994840078368391,
+      "delta_year_block_interval": [
+        -0.05279232420068477,
+        0.06306329095391898
+      ],
+      "rows": [
+        {
+          "week": "2022-03-14T04:00:00+00:00",
+          "id": "us6000h519",
+          "magnitude": 7.3,
+          "known": 1,
+          "settled": 1,
+          "decision": "2022-03-16T14:56:30.997000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.5228810922754945,
+              "brier": 0.2686546903714555
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.6155343926731619,
+              "brier": 0.3328328622901749
+            },
+            "aftershock": {
+              "log_loss": 0.5471528584888627,
+              "brier": 0.2855604389295338
+            }
+          }
+        },
+        {
+          "week": "2022-03-28T04:00:00+00:00",
+          "id": "us7000gymk",
+          "magnitude": 7,
+          "known": 2,
+          "settled": 2,
+          "decision": "2022-03-31T06:04:01.146000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.4503637705479452,
+              "brier": 0.21815905936400531
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.530167172004312,
+              "brier": 0.2737340309322122
+            },
+            "aftershock": {
+              "log_loss": 0.4420611138474299,
+              "brier": 0.21240905250426542
+            }
+          }
+        },
+        {
+          "week": "2022-05-23T04:00:00+00:00",
+          "id": "us7000hcmn",
+          "magnitude": 7.2,
+          "known": 1,
+          "settled": 2,
+          "decision": "2022-05-26T12:22:21.110000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.287318741542972,
+              "brier": 0.9591869398236949
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.1986283511740365,
+              "brier": 0.8653586389199601
+            },
+            "aftershock": {
+              "log_loss": 1.2663342762521965,
+              "brier": 0.9378315260592548
+            }
+          }
+        },
+        {
+          "week": "2022-07-25T04:00:00+00:00",
+          "id": "us6000i5rd",
+          "magnitude": 7,
+          "known": 1,
+          "settled": 1,
+          "decision": "2022-07-27T01:03:26.871000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.5894505142694063,
+              "brier": 0.31488509026931005
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.6938997597574944,
+              "brier": 0.3858355282537654
+            },
+            "aftershock": {
+              "log_loss": 0.5694208206400109,
+              "brier": 0.30102682457047647
+            }
+          }
+        },
+        {
+          "week": "2022-09-05T04:00:00+00:00",
+          "id": "us6000iitd",
+          "magnitude": 7.6,
+          "known": 2,
+          "settled": 2,
+          "decision": "2022-09-11T00:07:00.233000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.13368690429984775,
+              "brier": 0.029399413633597046
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.15737590947963698,
+              "brier": 0.03939590919661731
+            },
+            "aftershock": {
+              "log_loss": 0.22673860892239842,
+              "brier": 0.0742457852044157
+            }
+          }
+        },
+        {
+          "week": "2022-09-12T04:00:00+00:00",
+          "id": "us7000i7ya",
+          "magnitude": 7,
+          "known": 1,
+          "settled": 3,
+          "decision": "2022-09-14T11:24:06.558000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 2.465913516808925,
+              "brier": 1.2762847488440978
+            },
+            "post_trigger_rate": {
+              "log_loss": 2.2353009451339654,
+              "brier": 1.1918949224340785
+            },
+            "aftershock": {
+              "log_loss": 2.5094561057474296,
+              "brier": 1.2910664984005156
+            }
+          }
+        },
+        {
+          "week": "2022-09-19T04:00:00+00:00",
+          "id": "us7000i9bw",
+          "magnitude": 7.6,
+          "known": 1,
+          "settled": 2,
+          "decision": "2022-09-19T18:25:08.217000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.0424006235097476,
+              "brier": 0.6663282499884886
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.0097429297710934,
+              "brier": 0.6078513786075971
+            },
+            "aftershock": {
+              "log_loss": 1.0167053441337326,
+              "brier": 0.6223816189655766
+            }
+          }
+        },
+        {
+          "week": "2022-11-07T05:00:00+00:00",
+          "id": "us7000ingi",
+          "magnitude": 7,
+          "known": 2,
+          "settled": 5,
+          "decision": "2022-11-09T10:11:04.068000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 4.133109181303194,
+              "brier": 1.4091532215293507
+            },
+            "post_trigger_rate": {
+              "log_loss": 3.7412436874867065,
+              "brier": 1.353703103912095
+            },
+            "aftershock": {
+              "log_loss": 4.2087483032636905,
+              "brier": 1.419278971279204
+            }
+          }
+        },
+        {
+          "week": "2022-11-21T05:00:00+00:00",
+          "id": "us7000irfb",
+          "magnitude": 7,
+          "known": 1,
+          "settled": 1,
+          "decision": "2022-11-22T02:23:06.891000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.7029474434931506,
+              "brier": 0.3918480097653629
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.8275080780387718,
+              "brier": 0.47184725441249037
+            },
+            "aftershock": {
+              "log_loss": 0.672963678245798,
+              "brier": 0.3718313944803888
+            }
+          }
+        },
+        {
+          "week": "2023-01-09T05:00:00+00:00",
+          "id": "us7000j36j",
+          "magnitude": 7.6,
+          "known": 1,
+          "settled": 1,
+          "decision": "2023-01-09T18:07:35.037000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.7425446615296803,
+              "brier": 0.41786063446474353
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.8741218300289093,
+              "brier": 0.5003077791682939
+            },
+            "aftershock": {
+              "log_loss": 0.8340441688611019,
+              "brier": 0.4758891988857886
+            }
+          }
+        },
+        {
+          "week": "2023-01-16T05:00:00+00:00",
+          "id": "us7000j553",
+          "magnitude": 7,
+          "known": 1,
+          "settled": 2,
+          "decision": "2023-01-18T06:26:11.454000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.133288075200332,
+              "brier": 0.7892111634206642
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.0708802359540277,
+              "brier": 0.7081292693462811
+            },
+            "aftershock": {
+              "log_loss": 1.1476456071855416,
+              "brier": 0.8065668481015058
+            }
+          }
+        },
+        {
+          "week": "2023-02-06T05:00:00+00:00",
+          "id": "us6000jlqa",
+          "magnitude": 7.5,
+          "known": 1,
+          "settled": 1,
+          "decision": "2023-02-06T10:44:48.811000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.7779258605403349,
+              "brier": 0.4406595935501601
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.9157724943325192,
+              "brier": 0.5250025566410664
+            },
+            "aftershock": {
+              "log_loss": 0.8328149539942526,
+              "brier": 0.47513030721584404
+            }
+          }
+        },
+        {
+          "week": "2023-03-13T04:00:00+00:00",
+          "id": "us7000jkbd",
+          "magnitude": 7,
+          "known": 1,
+          "settled": 2,
+          "decision": "2023-03-16T01:16:00.149000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.2212381686742193,
+              "brier": 0.8902064428025022
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.141983038223968,
+              "brier": 0.7997685843198126
+            },
+            "aftershock": {
+              "log_loss": 1.2328167945068955,
+              "brier": 0.9026714192074123
+            }
+          }
+        },
+        {
+          "week": "2023-04-10T04:00:00+00:00",
+          "id": "us6000k49j",
+          "magnitude": 7,
+          "known": 1,
+          "settled": 1,
+          "decision": "2023-04-14T10:15:45.220000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.3151795015220701,
+              "brier": 0.12730056282071164
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.37102856828909947,
+              "brier": 0.16392114429187918
+            },
+            "aftershock": {
+              "log_loss": 0.3174392553822182,
+              "brier": 0.12874550795577333
+            }
+          }
+        },
+        {
+          "week": "2023-04-24T04:00:00+00:00",
+          "id": "us7000jvl3",
+          "magnitude": 7.1,
+          "known": 1,
+          "settled": 2,
+          "decision": "2023-04-24T20:20:57.265000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.0457940054166963,
+              "brier": 0.6715686298265182
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.011496379259524,
+              "brier": 0.6117289644993275
+            },
+            "aftershock": {
+              "log_loss": 1.0542366894970905,
+              "brier": 0.6842591699073242
+            }
+          }
+        },
+        {
+          "week": "2023-05-08T04:00:00+00:00",
+          "id": "us6000kawn",
+          "magnitude": 7.6,
+          "known": 1,
+          "settled": 1,
+          "decision": "2023-05-10T16:22:00.334000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.5160497834855403,
+              "brier": 0.2638914912675418
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.6074925920242068,
+              "brier": 0.32731290309396843
+            },
+            "aftershock": {
+              "log_loss": 0.6175838246082008,
+              "brier": 0.33423754945195494
+            }
+          }
+        },
+        {
+          "week": "2023-05-15T04:00:00+00:00",
+          "id": "us6000kd0n",
+          "magnitude": 7.7,
+          "known": 1,
+          "settled": 4,
+          "decision": "2023-05-19T03:17:03.172000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 5.3015660128255995,
+              "brier": 1.5503607765040839
+            },
+            "post_trigger_rate": {
+              "log_loss": 4.873933506323176,
+              "brier": 1.5020851541962115
+            },
+            "aftershock": {
+              "log_loss": 4.424201516484147,
+              "brier": 1.4472579006346624
+            }
+          }
+        },
+        {
+          "week": "2023-06-12T04:00:00+00:00",
+          "id": "us7000k8qh",
+          "magnitude": 7.2,
+          "known": 1,
+          "settled": 1,
+          "decision": "2023-06-15T18:26:28.572000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.3910350068493151,
+              "brier": 0.17741412310917093
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.4603254908443345,
+              "brier": 0.2250716189665559
+            },
+            "aftershock": {
+              "log_loss": 0.4086758963409068,
+              "brier": 0.18943187389838195
+            }
+          }
+        },
+        {
+          "week": "2023-08-28T04:00:00+00:00",
+          "id": "us7000krjx",
+          "magnitude": 7.1,
+          "known": 1,
+          "settled": 1,
+          "decision": "2023-08-28T20:15:30.875000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.72752737347793,
+              "brier": 0.4080547625688687
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.856443513836015,
+              "brier": 0.48961488935637965
+            },
+            "aftershock": {
+              "log_loss": 0.7061653170680156,
+              "brier": 0.39398043341457273
+            }
+          }
+        },
+        {
+          "week": "2023-11-06T05:00:00+00:00",
+          "id": "us7000l9h4",
+          "magnitude": 7.1,
+          "known": 2,
+          "settled": 3,
+          "decision": "2023-11-08T05:13:49.631000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.1289496652511977,
+              "brier": 0.7838889983383767
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.0675664694226927,
+              "brier": 0.7034856233251486
+            },
+            "aftershock": {
+              "log_loss": 1.135329057704381,
+              "brier": 0.7917040608043671
+            }
+          }
+        },
+        {
+          "week": "2023-11-27T05:00:00+00:00",
+          "id": "us7000lff4",
+          "magnitude": 7.6,
+          "known": 2,
+          "settled": 4,
+          "decision": "2023-12-02T14:57:04.454000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 4.278398750649379,
+              "brier": 1.6898689174750579
+            },
+            "post_trigger_rate": {
+              "log_loss": 3.98445065271757,
+              "brier": 1.643990807576862
+            },
+            "aftershock": {
+              "log_loss": 3.5114859341044773,
+              "brier": 1.5560573743755175
+            }
+          }
+        },
+        {
+          "week": "2023-12-04T05:00:00+00:00",
+          "id": "us7000lgwp",
+          "magnitude": 7.1,
+          "known": 1,
+          "settled": 1,
+          "decision": "2023-12-07T13:16:30.184000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.4205990700152207,
+              "brier": 0.1976072164776584
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.49512823650603605,
+              "brier": 0.24930116706412117
+            },
+            "aftershock": {
+              "log_loss": 0.4242526404717778,
+              "brier": 0.20011974193819398
+            }
+          }
+        },
+        {
+          "week": "2024-01-01T05:00:00+00:00",
+          "id": "us6000m0xl",
+          "magnitude": 7.5,
+          "known": 1,
+          "settled": 1,
+          "decision": "2024-01-01T07:30:09.476000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.7934805304414002,
+              "brier": 0.45054191367093804
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.9340834151751861,
+              "brier": 0.5356344865617045
+            },
+            "aftershock": {
+              "log_loss": 0.8473514808977265,
+              "brier": 0.48406724796817047
+            }
+          }
+        },
+        {
+          "week": "2024-01-22T05:00:00+00:00",
+          "id": "us7000lsze",
+          "magnitude": 7,
+          "known": 1,
+          "settled": 2,
+          "decision": "2024-01-22T18:29:04.340000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.0408149556720028,
+              "brier": 0.6638481875328821
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.0089511161338385,
+              "brier": 0.6060340080611836
+            },
+            "aftershock": {
+              "log_loss": 1.053531788039404,
+              "brier": 0.683216696351291
+            }
+          }
+        },
+        {
+          "week": "2024-04-01T04:00:00+00:00",
+          "id": "us7000m9g4",
+          "magnitude": 7.4,
+          "known": 1,
+          "settled": 2,
+          "decision": "2024-04-03T00:18:12.173000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.1155156016638224,
+              "brier": 0.7671482034230085
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.0574687586263238,
+              "brier": 0.6890029678822517
+            },
+            "aftershock": {
+              "log_loss": 1.0902390941927171,
+              "brier": 0.7344660044199844
+            }
+          }
+        },
+        {
+          "week": "2024-06-24T04:00:00+00:00",
+          "id": "us6000n8tq",
+          "magnitude": 7.2,
+          "known": 1,
+          "settled": 1,
+          "decision": "2024-06-28T05:56:36.902000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.3358869265601217,
+              "brier": 0.14066845290903598
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.3954053003662781,
+              "brier": 0.18038178117303866
+            },
+            "aftershock": {
+              "log_loss": 0.3569903536826937,
+              "brier": 0.15455646383765836
+            }
+          }
+        },
+        {
+          "week": "2024-07-08T04:00:00+00:00",
+          "id": "us7000myfa",
+          "magnitude": 7.1,
+          "known": 2,
+          "settled": 2,
+          "decision": "2024-07-11T02:33:18.585000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.46720127568493147,
+              "brier": 0.22985064641062494
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.5499882434711025,
+              "brier": 0.28753376290677857
+            },
+            "aftershock": {
+              "log_loss": 0.46729940139666515,
+              "brier": 0.2299188828631565
+            }
+          }
+        },
+        {
+          "week": "2024-07-15T04:00:00+00:00",
+          "id": "us7000n05d",
+          "magnitude": 7.4,
+          "known": 1,
+          "settled": 1,
+          "decision": "2024-07-19T02:10:48.571000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.35393074638508365,
+              "brier": 0.152528119822898
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.41664644264803047,
+              "brier": 0.19489279600505693
+            },
+            "aftershock": {
+              "log_loss": 0.40667340658332657,
+              "brier": 0.18806273805281162
+            }
+          }
+        },
+        {
+          "week": "2024-08-05T04:00:00+00:00",
+          "id": "us6000nith",
+          "magnitude": 7.1,
+          "known": 1,
+          "settled": 2,
+          "decision": "2024-08-08T08:02:55.206000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.2598846812797573,
+              "brier": 0.9311685878630692
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.1748677481373575,
+              "brier": 0.8384684961419063
+            },
+            "aftershock": {
+              "log_loss": 1.2572041241816316,
+              "brier": 0.9283852749819723
+            }
+          }
+        },
+        {
+          "week": "2024-08-12T04:00:00+00:00",
+          "id": "us7000n7n8",
+          "magnitude": 7,
+          "known": 1,
+          "settled": 1,
+          "decision": "2024-08-17T19:30:26.820000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.15578619863013696,
+              "brier": 0.038690761120599985
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.18339114681572513,
+              "brier": 0.05157807616609869
+            },
+            "aftershock": {
+              "log_loss": 0.16806199046994597,
+              "brier": 0.04425651118575195
+            }
+          }
+        },
+        {
+          "week": "2024-12-02T05:00:00+00:00",
+          "id": "nc75095651",
+          "magnitude": 7,
+          "known": 1,
+          "settled": 1,
+          "decision": "2024-12-05T19:04:21.110000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.3928029356925419,
+              "brier": 0.17861383324708105
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.46240669252265343,
+              "brier": 0.22651749104603944
+            },
+            "aftershock": {
+              "log_loss": 0.3891305586819738,
+              "brier": 0.1761230251799912
+            }
+          }
+        },
+        {
+          "week": "2024-12-16T05:00:00+00:00",
+          "id": "us7000nzf3",
+          "magnitude": 7.3,
+          "known": 1,
+          "settled": 1,
+          "decision": "2024-12-17T02:07:25.741000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.7042008776636226,
+              "brier": 0.3926790123879237
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.828983617797763,
+              "brier": 0.47276117400990986
+            },
+            "aftershock": {
+              "log_loss": 0.7153696505653039,
+              "brier": 0.4000623372418825
+            }
+          }
+        },
+        {
+          "week": "2025-01-06T05:00:00+00:00",
+          "id": "us6000pi9w",
+          "magnitude": 7.1,
+          "known": 1,
+          "settled": 1,
+          "decision": "2025-01-07T01:25:16.734000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.7075690376712329,
+              "brier": 0.39490965941695855
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.8329486078410788,
+              "brier": 0.47521285064818214
+            },
+            "aftershock": {
+              "log_loss": 0.6879206900341261,
+              "brier": 0.3818489350222589
+            }
+          }
+        },
+        {
+          "week": "2025-02-03T05:00:00+00:00",
+          "id": "us7000pcdl",
+          "magnitude": 7.6,
+          "known": 1,
+          "settled": 1,
+          "decision": "2025-02-08T23:43:14.697000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.1403799697488584,
+              "brier": 0.032109720068264125
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.16525497039260614,
+              "brier": 0.0429597380971178
+            },
+            "aftershock": {
+              "log_loss": 0.2344251964591286,
+              "brier": 0.07853232337290365
+            }
+          }
+        },
+        {
+          "week": "2025-03-24T04:00:00+00:00",
+          "id": "us7000pn9s",
+          "magnitude": 7.7,
+          "known": 3,
+          "settled": 5,
+          "decision": "2025-03-28T06:40:52.715000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 3.228631055125296,
+              "brier": 1.493618379316379
+            },
+            "post_trigger_rate": {
+              "log_loss": 2.9612491924814095,
+              "brier": 1.4264891273511515
+            },
+            "aftershock": {
+              "log_loss": 2.664201509957521,
+              "brier": 1.3409915591305845
+            }
+          }
+        },
+        {
+          "week": "2025-04-28T04:00:00+00:00",
+          "id": "us7000pwkn",
+          "magnitude": 7.4,
+          "known": 2,
+          "settled": 2,
+          "decision": "2025-05-02T13:18:26.014000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.3005817926179604,
+              "brier": 0.11805586776071973
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.3538441796824896,
+              "brier": 0.15247083212325205
+            },
+            "aftershock": {
+              "log_loss": 0.35510631003747917,
+              "brier": 0.15330692093782997
+            }
+          }
+        },
+        {
+          "week": "2025-07-14T04:00:00+00:00",
+          "id": "us7000qd1y",
+          "magnitude": 7.3,
+          "known": 2,
+          "settled": 6,
+          "decision": "2025-07-16T20:57:41.667000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 6.390640918263394,
+              "brier": 1.46551184222601
+            },
+            "post_trigger_rate": {
+              "log_loss": 5.806810814845644,
+              "brier": 1.4214722277779241
+            },
+            "aftershock": {
+              "log_loss": 6.204583869807303,
+              "brier": 1.4515434323935426
+            }
+          }
+        },
+        {
+          "week": "2025-07-28T04:00:00+00:00",
+          "id": "us6000qvsf",
+          "magnitude": 7,
+          "known": 1,
+          "settled": 5,
+          "decision": "2025-07-28T22:30:35.109000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 5.2269895299356195,
+              "brier": 1.3669114218677196
+            },
+            "post_trigger_rate": {
+              "log_loss": 4.701446159149617,
+              "brier": 1.3238888290441517
+            },
+            "aftershock": {
+              "log_loss": 5.373866294544682,
+              "brier": 1.3786280707192653
+            }
+          }
+        },
+        {
+          "week": "2025-08-18T04:00:00+00:00",
+          "id": "us6000r2xq",
+          "magnitude": 7.5,
+          "known": 1,
+          "settled": 1,
+          "decision": "2025-08-22T02:36:18.246000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.3518935079908676,
+              "brier": 0.15118021077224109
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.41424821039936166,
+              "brier": 0.19324783283179867
+            },
+            "aftershock": {
+              "log_loss": 0.4276493706928662,
+              "brier": 0.20245848858570337
+            }
+          }
+        },
+        {
+          "week": "2025-09-08T04:00:00+00:00",
+          "id": "us7000qvw5",
+          "magnitude": 7.4,
+          "known": 1,
+          "settled": 1,
+          "decision": "2025-09-13T02:57:56.761000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.23509563793759516,
+              "brier": 0.07890964425248007
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.27675403233319235,
+              "brier": 0.1033332828224484
+            },
+            "aftershock": {
+              "log_loss": 0.29082864369662187,
+              "brier": 0.1119713388282661
+            }
+          }
+        },
+        {
+          "week": "2025-09-15T04:00:00+00:00",
+          "id": "us7000qx2g",
+          "magnitude": 7.8,
+          "known": 1,
+          "settled": 1,
+          "decision": "2025-09-18T19:18:14.939000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.3868979122907154,
+              "brier": 0.17461112051912173
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.45545531285515345,
+              "brier": 0.2216903099664282
+            },
+            "aftershock": {
+              "log_loss": 0.5754005484253556,
+              "brier": 0.3051701263585527
+            }
+          }
+        },
+        {
+          "week": "2025-10-06T04:00:00+00:00",
+          "id": "us6000rfwz",
+          "magnitude": 7.4,
+          "known": 2,
+          "settled": 4,
+          "decision": "2025-10-10T02:03:59.585000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 3.1218550594816157,
+              "brier": 1.4678209390383197
+            },
+            "post_trigger_rate": {
+              "log_loss": 2.8583937929337786,
+              "brier": 1.3982741059620123
+            },
+            "aftershock": {
+              "log_loss": 2.8972602929608056,
+              "brier": 1.4090984671753455
+            }
+          }
+        },
+        {
+          "week": "2025-12-01T05:00:00+00:00",
+          "id": "us6000rsy1",
+          "magnitude": 7,
+          "known": 1,
+          "settled": 1,
+          "decision": "2025-12-06T21:01:49.288000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.153279106544901,
+              "brier": 0.03758837981883926
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.18043980390648812,
+              "brier": 0.05013778032458882
+            },
+            "aftershock": {
+              "log_loss": 0.16566922285160912,
+              "brier": 0.04315022965858921
+            }
+          }
+        },
+        {
+          "week": "2025-12-08T05:00:00+00:00",
+          "id": "us6000rtdt",
+          "magnitude": 7.6,
+          "known": 1,
+          "settled": 3,
+          "decision": "2025-12-08T14:35:09.896000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 2.0028064151618574,
+              "brier": 1.0947238911387818
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.8111178772561243,
+              "brier": 1.0032484511561768
+            },
+            "aftershock": {
+              "log_loss": 1.868047761620118,
+              "brier": 1.0316420722342334
+            }
+          }
+        },
+        {
+          "week": "2026-03-23T04:00:00+00:00",
+          "id": "us7000s789",
+          "magnitude": 7.5,
+          "known": 1,
+          "settled": 2,
+          "decision": "2026-03-24T04:57:51.627000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.0629750086350016,
+              "brier": 0.6969576936106187
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.0213581845555442,
+              "brier": 0.6311557549323602
+            },
+            "aftershock": {
+              "log_loss": 1.0388731451370254,
+              "brier": 0.6607817804086049
+            }
+          }
+        },
+        {
+          "week": "2026-03-30T04:00:00+00:00",
+          "id": "us7000s8q0",
+          "magnitude": 7.3,
+          "known": 1,
+          "settled": 2,
+          "decision": "2026-03-30T09:04:13.780000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.0281328018942206,
+              "brier": 0.6431198653165549
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.0034173474757264,
+              "brier": 0.5913466062268271
+            },
+            "aftershock": {
+              "log_loss": 1.0266965256085843,
+              "brier": 0.6406479165096752
+            }
+          }
+        },
+        {
+          "week": "2026-04-20T04:00:00+00:00",
+          "id": "us6000sri7",
+          "magnitude": 7.4,
+          "known": 1,
+          "settled": 1,
+          "decision": "2026-04-20T08:12:58.908000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.7852640114155252,
+              "brier": 0.4453327018400104
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.9244109482927637,
+              "brier": 0.530035566555987
+            },
+            "aftershock": {
+              "log_loss": 0.8120724611337838,
+              "brier": 0.4622368137371851
+            }
+          }
+        },
+        {
+          "week": "2026-06-22T04:00:00+00:00",
+          "id": "us6000t7zc",
+          "magnitude": 7.2,
+          "known": 2,
+          "settled": 4,
+          "decision": "2026-06-24T22:24:31.806000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 2.618878094532594,
+              "brier": 1.3267572929546134
+            },
+            "post_trigger_rate": {
+              "log_loss": 2.3789142090104676,
+              "brier": 1.2456998342865444
+            },
+            "aftershock": {
+              "log_loss": 2.5852577820611238,
+              "brier": 1.3160063832009565
+            }
+          }
+        },
+        {
+          "week": "2026-07-13T04:00:00+00:00",
+          "id": "us7000t1bu",
+          "magnitude": 7.3,
+          "known": 1,
+          "settled": 1,
+          "decision": "2026-07-17T15:08:39.881000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.2917733700532725,
+              "brier": 0.11255729665135035
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.34347492534558366,
+              "brier": 0.14563366199441616
+            },
+            "aftershock": {
+              "log_loss": 0.32917192917009985,
+              "brier": 0.13630321330752174
+            }
+          }
+        },
+        {
+          "week": "2026-08-10T04:00:00+00:00",
+          "id": "us6000tjl2",
+          "magnitude": 7.4,
+          "known": 1,
+          "settled": 3,
+          "decision": "2026-08-10T12:54:28.828000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.9975149328771034,
+              "brier": 1.0923485291759598
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.806402471946088,
+              "brier": 1.0008462500157662
+            },
+            "aftershock": {
+              "log_loss": 1.9527435909568756,
+              "brier": 1.0719287904721495
+            }
+          }
+        }
+      ]
+    }
+  },
+  "eastern_as_reported": {
+    "training_windows": 77,
+    "holdout": {
+      "n": 51,
+      "revised": 5,
+      "mean_loss": {
+        "global_rate": 1.2889109187353782,
+        "post_trigger_rate": 1.263162847523444,
+        "aftershock": 1.2497191094913909
+      },
+      "delta": -0.013443738032053067,
+      "delta_year_block_interval": [
+        -0.05192045384819898,
+        0.033531877843865375
+      ],
+      "rows": [
+        {
+          "week": "2022-03-14T04:00:00+00:00",
+          "id": "us6000h519",
+          "magnitude": 7.3,
+          "known": 1,
+          "settled": 1,
+          "decision": "2022-03-16T15:15:45.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.5213441248097411,
+              "brier": 0.2675831420786189
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.5932496429563663,
+              "brier": 0.31750672222783044
+            },
+            "aftershock": {
+              "log_loss": 0.5445464561567792,
+              "brier": 0.283746943091772
+            }
+          }
+        },
+        {
+          "week": "2022-03-28T04:00:00+00:00",
+          "id": "us7000gymk",
+          "magnitude": 7.0,
+          "known": 2,
+          "settled": 2,
+          "decision": "2022-03-31T06:37:50.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.4476616666666666,
+              "brier": 0.2162864680457794
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.5094046547703409,
+              "brier": 0.25925784748746883
+            },
+            "aftershock": {
+              "log_loss": 0.44026299040453687,
+              "brier": 0.21116532976248478
+            }
+          }
+        },
+        {
+          "week": "2022-05-23T04:00:00+00:00",
+          "id": "us7000hcmn",
+          "magnitude": 7.2,
+          "known": 1,
+          "settled": 2,
+          "decision": "2022-05-26T12:39:02.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.2891636693676642,
+              "brier": 0.961041381200022
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.2177208130009307,
+              "brier": 0.8863857578733869
+            },
+            "aftershock": {
+              "log_loss": 1.268453255064201,
+              "brier": 0.9400102468861029
+            }
+          }
+        },
+        {
+          "week": "2022-07-25T04:00:00+00:00",
+          "id": "us6000i5rd",
+          "magnitude": 7.1,
+          "known": 1,
+          "settled": 1,
+          "decision": "2022-07-27T01:17:08.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.5883568721461185,
+              "brier": 0.3141299722636587
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.6695050116062753,
+              "brier": 0.369506081815533
+            },
+            "aftershock": {
+              "log_loss": 0.5815663385371903,
+              "brier": 0.30943715914363246
+            }
+          }
+        },
+        {
+          "week": "2022-09-05T04:00:00+00:00",
+          "id": "us6000iitd",
+          "magnitude": 7.6,
+          "known": 2,
+          "settled": 2,
+          "decision": "2022-09-11T00:24:29.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.13229009132420086,
+              "brier": 0.028845615401402038
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.150535981341284,
+              "brier": 0.03639596423842366
+            },
+            "aftershock": {
+              "log_loss": 0.2153291903851557,
+              "brier": 0.06802228195885668
+            }
+          }
+        },
+        {
+          "week": "2022-09-12T04:00:00+00:00",
+          "id": "us7000i7ya",
+          "magnitude": 7.0,
+          "known": 1,
+          "settled": 3,
+          "decision": "2022-09-14T12:18:48.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 2.477799812621268,
+              "brier": 1.2803538263845113
+            },
+            "post_trigger_rate": {
+              "log_loss": 2.293245621648996,
+              "brier": 1.2141247716817758
+            },
+            "aftershock": {
+              "log_loss": 2.5197886564843497,
+              "brier": 1.2945245076701941
+            }
+          }
+        },
+        {
+          "week": "2022-09-19T04:00:00+00:00",
+          "id": "us7000i9bw",
+          "magnitude": 7.6,
+          "known": 1,
+          "settled": 2,
+          "decision": "2022-09-19T18:43:43.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.0429342746238979,
+              "brier": 0.6671582818197999
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.0150840340233276,
+              "brier": 0.6191787056221593
+            },
+            "aftershock": {
+              "log_loss": 1.0183882624456304,
+              "brier": 0.6256202748462756
+            }
+          }
+        },
+        {
+          "week": "2022-11-07T05:00:00+00:00",
+          "id": "us7000ingi",
+          "magnitude": 7.0,
+          "known": 2,
+          "settled": 5,
+          "decision": "2022-11-09T10:30:53.040000+00:00",
+          "labels_revised": true,
+          "scores": {
+            "global_rate": {
+              "log_loss": 4.14016771169574,
+              "brier": 1.410105244415579
+            },
+            "post_trigger_rate": {
+              "log_loss": 3.828259214278791,
+              "brier": 1.3664961107925107
+            },
+            "aftershock": {
+              "log_loss": 4.202610103712774,
+              "brier": 1.4184634224469779
+            }
+          }
+        },
+        {
+          "week": "2022-11-21T05:00:00+00:00",
+          "id": "us7000irfb",
+          "magnitude": 7.0,
+          "known": 1,
+          "settled": 1,
+          "decision": "2022-11-22T02:42:12.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.7014223211567733,
+              "brier": 0.39083623974631854
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.7981648239341703,
+              "brier": 0.4535006093993916
+            },
+            "aftershock": {
+              "log_loss": 0.676106573171647,
+              "brier": 0.3739415688648108
+            }
+          }
+        },
+        {
+          "week": "2023-01-09T05:00:00+00:00",
+          "id": "us7000j36j",
+          "magnitude": 7.6,
+          "known": 1,
+          "settled": 1,
+          "decision": "2023-01-09T18:22:17.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.7413700000000001,
+              "brier": 0.41709631447923556
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.8436222196981075,
+              "brier": 0.4817823882856896
+            },
+            "aftershock": {
+              "log_loss": 0.8277121822086748,
+              "brier": 0.4719737223530872
+            }
+          }
+        },
+        {
+          "week": "2023-01-16T05:00:00+00:00",
+          "id": "us7000j553",
+          "magnitude": 7.0,
+          "known": 1,
+          "settled": 2,
+          "decision": "2023-01-18T06:49:33.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.1347105517518814,
+              "brier": 0.7909484573907601
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.0836513518937096,
+              "brier": 0.725649089992535
+            },
+            "aftershock": {
+              "log_loss": 1.1468262217749152,
+              "brier": 0.8055867817504444
+            }
+          }
+        },
+        {
+          "week": "2023-02-06T05:00:00+00:00",
+          "id": "us6000jlqa",
+          "magnitude": 7.5,
+          "known": 1,
+          "settled": 1,
+          "decision": "2023-02-06T11:02:57.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.7764765449010654,
+              "brier": 0.439734337533339
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.8835707762021043,
+              "brier": 0.5059717717008617
+            },
+            "aftershock": {
+              "log_loss": 0.8286317952040321,
+              "brier": 0.47254333827633554
+            }
+          }
+        },
+        {
+          "week": "2023-03-13T04:00:00+00:00",
+          "id": "us7000jkbd",
+          "magnitude": 7.0,
+          "known": 1,
+          "settled": 2,
+          "decision": "2023-03-16T01:33:17.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.2227786941498953,
+              "brier": 0.8918747644927655
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.1586732487649176,
+              "brier": 0.8196407497797684
+            },
+            "aftershock": {
+              "log_loss": 1.2318178318105346,
+              "brier": 0.9016026644225065
+            }
+          }
+        },
+        {
+          "week": "2023-04-10T04:00:00+00:00",
+          "id": "us6000k49j",
+          "magnitude": 7.0,
+          "known": 1,
+          "settled": 1,
+          "decision": "2023-04-14T10:33:04.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.31379598934550984,
+              "brier": 0.12641768179210625
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.35707577736356044,
+              "brier": 0.15461316269013506
+            },
+            "aftershock": {
+              "log_loss": 0.31660393829641004,
+              "brier": 0.12821096911793659
+            }
+          }
+        },
+        {
+          "week": "2023-04-24T04:00:00+00:00",
+          "id": "us7000jvl3",
+          "magnitude": 7.1,
+          "known": 1,
+          "settled": 2,
+          "decision": "2023-04-24T20:39:58.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.046366445235572,
+              "brier": 0.6724441481467752
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.0172349819138164,
+              "brier": 0.6234097251809787
+            },
+            "aftershock": {
+              "log_loss": 1.0532331926830225,
+              "brier": 0.6827742266263481
+            }
+          }
+        },
+        {
+          "week": "2023-05-08T04:00:00+00:00",
+          "id": "us6000kawn",
+          "magnitude": 7.6,
+          "known": 1,
+          "settled": 1,
+          "decision": "2023-05-10T16:39:23.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.514661095890411,
+              "brier": 0.2629230781863017
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.5856448684291636,
+              "brier": 0.3122566144126946
+            },
+            "aftershock": {
+              "log_loss": 0.6082095991908352,
+              "brier": 0.32780557396573173
+            }
+          }
+        },
+        {
+          "week": "2023-05-15T04:00:00+00:00",
+          "id": "us6000kd0n",
+          "magnitude": 7.7,
+          "known": 1,
+          "settled": 4,
+          "decision": "2023-05-19T03:36:01.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 5.313119141139721,
+              "brier": 1.5516169959437107
+            },
+            "post_trigger_rate": {
+              "log_loss": 4.973380465652326,
+              "brier": 1.5136281879306992
+            },
+            "aftershock": {
+              "log_loss": 4.501783725900318,
+              "brier": 1.4570435692049353
+            }
+          }
+        },
+        {
+          "week": "2023-06-12T04:00:00+00:00",
+          "id": "us7000k8qh",
+          "magnitude": 7.2,
+          "known": 1,
+          "settled": 1,
+          "decision": "2023-06-15T18:42:48.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.3897305403348554,
+              "brier": 0.17652963372486363
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.4434834745423115,
+              "brier": 0.21339307542069857
+            },
+            "aftershock": {
+              "log_loss": 0.4068225477134422,
+              "brier": 0.18816466733180506
+            }
+          }
+        },
+        {
+          "week": "2023-08-28T04:00:00+00:00",
+          "id": "us7000krjx",
+          "magnitude": 7.1,
+          "known": 1,
+          "settled": 1,
+          "decision": "2023-08-28T20:28:59.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.7264510502283105,
+              "brier": 0.4073491087548802
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.8266455986830175,
+              "brier": 0.47131266424448265
+            },
+            "aftershock": {
+              "log_loss": 0.7095474984506978,
+              "brier": 0.39621831744014147
+            }
+          }
+        },
+        {
+          "week": "2023-11-06T05:00:00+00:00",
+          "id": "us7000l9h4",
+          "magnitude": 7.0,
+          "known": 2,
+          "settled": 3,
+          "decision": "2023-11-08T05:38:09.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.130396510985606,
+              "brier": 0.7856687015943208
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.0801242298568332,
+              "brier": 0.7208741060444354
+            },
+            "aftershock": {
+              "log_loss": 1.1426305469438094,
+              "brier": 0.8005502626763669
+            }
+          }
+        },
+        {
+          "week": "2023-11-20T05:00:00+00:00",
+          "id": "us6000lqf9",
+          "magnitude": 7.1,
+          "known": 2,
+          "settled": 2,
+          "decision": "2023-11-24T09:39:17.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.32288826484018274,
+              "brier": 0.13224419648978283
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.36742208977830954,
+              "brier": 0.16150661655662824
+            },
+            "aftershock": {
+              "log_loss": 0.3334950210061479,
+              "brier": 0.13911038229573325
+            }
+          }
+        },
+        {
+          "week": "2023-11-27T05:00:00+00:00",
+          "id": "us7000lff4",
+          "magnitude": 7.6,
+          "known": 2,
+          "settled": 4,
+          "decision": "2023-12-02T15:12:57.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 4.29108752294333,
+              "brier": 1.6917152422165536
+            },
+            "post_trigger_rate": {
+              "log_loss": 4.057663364408528,
+              "brier": 1.6559942143331425
+            },
+            "aftershock": {
+              "log_loss": 3.5789327028528524,
+              "brier": 1.5697838065804899
+            }
+          }
+        },
+        {
+          "week": "2023-12-04T05:00:00+00:00",
+          "id": "us7000lgwp",
+          "magnitude": 7.1,
+          "known": 1,
+          "settled": 1,
+          "decision": "2023-12-07T13:34:59.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.41912228310502286,
+              "brier": 0.1965925819037197
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.4769290243710941,
+              "brier": 0.23661940136173604
+            },
+            "aftershock": {
+              "log_loss": 0.4234366379514193,
+              "brier": 0.19955830394933455
+            }
+          }
+        },
+        {
+          "week": "2024-01-01T05:00:00+00:00",
+          "id": "us6000m0xl",
+          "magnitude": 7.5,
+          "known": 1,
+          "settled": 1,
+          "decision": "2024-01-01T07:47:48.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.7920707229832572,
+              "brier": 0.44964986544373986
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.9013157552652796,
+              "brier": 0.5165111086279275
+            },
+            "aftershock": {
+              "log_loss": 0.8434815973457727,
+              "brier": 0.48169612468244194
+            }
+          }
+        },
+        {
+          "week": "2024-01-22T05:00:00+00:00",
+          "id": "us7000lsze",
+          "magnitude": 7.0,
+          "known": 1,
+          "settled": 2,
+          "decision": "2024-01-22T18:45:04.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.0412635922377407,
+              "brier": 0.6645520018034821
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.014059749164891,
+              "brier": 0.6171073909730919
+            },
+            "aftershock": {
+              "log_loss": 1.0518788156338623,
+              "brier": 0.680760559912422
+            }
+          }
+        },
+        {
+          "week": "2024-04-01T04:00:00+00:00",
+          "id": "us7000m9g4",
+          "magnitude": 7.4,
+          "known": 2,
+          "settled": 2,
+          "decision": "2024-04-03T00:34:10.040000+00:00",
+          "labels_revised": true,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.5917902815829527,
+              "brier": 0.3165020524838498
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.6734119683083732,
+              "brier": 0.37213832880099623
+            },
+            "aftershock": {
+              "log_loss": 0.6301072027721363,
+              "brier": 0.3428053946621126
+            }
+          }
+        },
+        {
+          "week": "2024-06-24T04:00:00+00:00",
+          "id": "us6000n8tq",
+          "magnitude": 7.2,
+          "known": 1,
+          "settled": 1,
+          "decision": "2024-06-28T06:13:31.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.3345362861491629,
+              "brier": 0.13978821849590906
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.3806766449825566,
+              "brier": 0.17040818969842716
+            },
+            "aftershock": {
+              "log_loss": 0.3544800135435361,
+              "brier": 0.15289190147801993
+            }
+          }
+        },
+        {
+          "week": "2024-07-08T04:00:00+00:00",
+          "id": "us7000myfa",
+          "magnitude": 7.1,
+          "known": 2,
+          "settled": 2,
+          "decision": "2024-07-11T02:52:52.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.46563845509893453,
+              "brier": 0.22876400105492184
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.5298608617388898,
+              "brier": 0.27352057435842797
+            },
+            "aftershock": {
+              "log_loss": 0.46679318793035657,
+              "brier": 0.22956687370571086
+            }
+          }
+        },
+        {
+          "week": "2024-07-15T04:00:00+00:00",
+          "id": "us7000n05d",
+          "magnitude": 7.4,
+          "known": 1,
+          "settled": 1,
+          "decision": "2024-07-19T02:19:46.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.3532149391171994,
+              "brier": 0.15205427109852518
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.4019315199813637,
+              "brier": 0.18482547139349892
+            },
+            "aftershock": {
+              "log_loss": 0.4034276221277504,
+              "brier": 0.18584610360813272
+            }
+          }
+        },
+        {
+          "week": "2024-08-05T04:00:00+00:00",
+          "id": "us6000nith",
+          "magnitude": 7.1,
+          "known": 1,
+          "settled": 2,
+          "decision": "2024-08-08T08:17:20.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.261348900242852,
+              "brier": 0.9326854276273492
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.1927903104235094,
+              "brier": 0.8588283707570366
+            },
+            "aftershock": {
+              "log_loss": 1.2570807099269026,
+              "brier": 0.9282569290094886
+            }
+          }
+        },
+        {
+          "week": "2024-08-12T04:00:00+00:00",
+          "id": "us7000n7n8",
+          "magnitude": 7.0,
+          "known": 1,
+          "settled": 1,
+          "decision": "2024-08-17T19:49:56.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.1542290182648402,
+              "brier": 0.03800465773244598
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.17550079815806474,
+              "brier": 0.04775974808437336
+            },
+            "aftershock": {
+              "log_loss": 0.1653308835764659,
+              "brier": 0.042994623344351515
+            }
+          }
+        },
+        {
+          "week": "2024-12-02T05:00:00+00:00",
+          "id": "nc75095651",
+          "magnitude": 7.0,
+          "known": 1,
+          "settled": 1,
+          "decision": "2024-12-05T19:15:08.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.39194134703196354,
+              "brier": 0.17802902372832893
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.4459992030626696,
+              "brier": 0.2151347297625255
+            },
+            "aftershock": {
+              "log_loss": 0.3901199933049996,
+              "brier": 0.17679363671386436
+            }
+          }
+        },
+        {
+          "week": "2024-12-16T05:00:00+00:00",
+          "id": "us7000nzf3",
+          "magnitude": 7.3,
+          "known": 1,
+          "settled": 1,
+          "decision": "2024-12-17T02:21:06.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.7031083942161339,
+              "brier": 0.39195474372531813
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.8000834458057203,
+              "brier": 0.45471010432144865
+            },
+            "aftershock": {
+              "log_loss": 0.7159231532937023,
+              "brier": 0.40042722939003006
+            }
+          }
+        },
+        {
+          "week": "2025-01-06T05:00:00+00:00",
+          "id": "us6000pi9w",
+          "magnitude": 7.1,
+          "known": 1,
+          "settled": 1,
+          "decision": "2025-01-07T01:38:29.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.7065138356164384,
+              "brier": 0.39421119998385773
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.8039585770265368,
+              "brier": 0.45714880059292334
+            },
+            "aftershock": {
+              "log_loss": 0.6911277510539937,
+              "brier": 0.38398856869985953
+            }
+          }
+        },
+        {
+          "week": "2025-02-03T05:00:00+00:00",
+          "id": "us7000pcdl",
+          "magnitude": 7.6,
+          "known": 1,
+          "settled": 1,
+          "decision": "2025-02-09T00:02:30.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.13884127092846277,
+              "brier": 0.03147842487699483
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.1579907214567302,
+              "brier": 0.03966988938500562
+            },
+            "aftershock": {
+              "log_loss": 0.22232643660703624,
+              "brier": 0.07181888633427394
+            }
+          }
+        },
+        {
+          "week": "2025-03-24T04:00:00+00:00",
+          "id": "us7000pn9s",
+          "magnitude": 7.7,
+          "known": 2,
+          "settled": 5,
+          "decision": "2025-03-28T06:58:50.040000+00:00",
+          "labels_revised": true,
+          "scores": {
+            "global_rate": {
+              "log_loss": 5.440354935126873,
+              "brier": 1.565290154028715
+            },
+            "post_trigger_rate": {
+              "log_loss": 5.098380962249643,
+              "brier": 1.5278610168068258
+            },
+            "aftershock": {
+              "log_loss": 4.590719335859332,
+              "brier": 1.4680861039889548
+            }
+          }
+        },
+        {
+          "week": "2025-04-28T04:00:00+00:00",
+          "id": "us7000pwkn",
+          "magnitude": 7.4,
+          "known": 2,
+          "settled": 2,
+          "decision": "2025-05-02T13:35:33.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.2992139878234399,
+              "brier": 0.11719793932000512
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.34048257762295864,
+              "brier": 0.14367165491787073
+            },
+            "aftershock": {
+              "log_loss": 0.349153383445564,
+              "brier": 0.14937071084136092
+            }
+          }
+        },
+        {
+          "week": "2025-07-14T04:00:00+00:00",
+          "id": "us7000qd1y",
+          "magnitude": 7.3,
+          "known": 2,
+          "settled": 6,
+          "decision": "2025-07-16T21:12:35.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 6.399350678403313,
+              "brier": 1.466164227954287
+            },
+            "post_trigger_rate": {
+              "log_loss": 5.935910173824696,
+              "brier": 1.4312646179695325
+            },
+            "aftershock": {
+              "log_loss": 6.217718165313323,
+              "brier": 1.4525314960818234
+            }
+          }
+        },
+        {
+          "week": "2025-07-28T04:00:00+00:00",
+          "id": "us6000qw60",
+          "magnitude": 8.0,
+          "known": 4,
+          "settled": 5,
+          "decision": "2025-07-30T00:03:56.040000+00:00",
+          "labels_revised": true,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.1147350905421909,
+              "brier": 0.7706850799439939
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.067485025532653,
+              "brier": 0.7109171577310961
+            },
+            "aftershock": {
+              "log_loss": 1.0050686765701637,
+              "brier": 0.618560338925006
+            }
+          }
+        },
+        {
+          "week": "2025-08-18T04:00:00+00:00",
+          "id": "us6000r2xq",
+          "magnitude": 7.5,
+          "known": 1,
+          "settled": 1,
+          "decision": "2025-08-22T02:53:15.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.3505393302891933,
+              "brier": 0.1502854391772689
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.3988868822720873,
+              "brier": 0.18275064074729028
+            },
+            "aftershock": {
+              "log_loss": 0.4199751377494661,
+              "brier": 0.19717847322130042
+            }
+          }
+        },
+        {
+          "week": "2025-09-08T04:00:00+00:00",
+          "id": "us7000qvw5",
+          "magnitude": 7.4,
+          "known": 1,
+          "settled": 1,
+          "decision": "2025-09-13T03:16:26.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.2336182876712329,
+              "brier": 0.07807892110070164
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.26583970002465235,
+              "brier": 0.09676013269034586
+            },
+            "aftershock": {
+              "log_loss": 0.2840205436387717,
+              "brier": 0.10777116542920097
+            }
+          }
+        },
+        {
+          "week": "2025-09-15T04:00:00+00:00",
+          "id": "us7000qx2g",
+          "magnitude": 7.8,
+          "known": 1,
+          "settled": 1,
+          "decision": "2025-09-18T19:36:02.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.38547673515981734,
+              "brier": 0.1736496968498817
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.4386429703892855,
+              "brier": 0.2100451220790012
+            },
+            "aftershock": {
+              "log_loss": 0.5567831900127043,
+              "brier": 0.29225574114171965
+            }
+          }
+        },
+        {
+          "week": "2025-10-06T04:00:00+00:00",
+          "id": "us6000rfwz",
+          "magnitude": 7.4,
+          "known": 2,
+          "settled": 4,
+          "decision": "2025-10-10T02:16:03.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 3.1263351884187047,
+              "brier": 1.4689294823547554
+            },
+            "post_trigger_rate": {
+              "log_loss": 2.916682808699599,
+              "brier": 1.4144312590530495
+            },
+            "aftershock": {
+              "log_loss": 2.913471196479142,
+              "brier": 1.413552926704578
+            }
+          }
+        },
+        {
+          "week": "2025-12-01T05:00:00+00:00",
+          "id": "us6000rsy1",
+          "magnitude": 7.0,
+          "known": 1,
+          "settled": 1,
+          "decision": "2025-12-06T21:17:03.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.1520621613394217,
+              "brier": 0.03705759815845298
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.17303508110829227,
+              "brier": 0.04658796083779333
+            },
+            "aftershock": {
+              "log_loss": 0.16355939538146605,
+              "brier": 0.042183249363482514
+            }
+          }
+        },
+        {
+          "week": "2025-12-08T05:00:00+00:00",
+          "id": "us6000rtdt",
+          "magnitude": 7.6,
+          "known": 1,
+          "settled": 3,
+          "decision": "2025-12-08T14:51:52.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 2.004989346069213,
+              "brier": 1.095701517933082
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.8511507018418483,
+              "brier": 1.0233297102798824
+            },
+            "aftershock": {
+              "log_loss": 1.8775205655556952,
+              "brier": 1.0362608687451178
+            }
+          }
+        },
+        {
+          "week": "2026-03-23T04:00:00+00:00",
+          "id": "us7000s789",
+          "magnitude": 7.6,
+          "known": 1,
+          "settled": 2,
+          "decision": "2026-03-24T05:07:36.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.0633322657252566,
+              "brier": 0.6974686442609046
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.0286060380104023,
+              "brier": 0.643927710744023
+            },
+            "aftershock": {
+              "log_loss": 1.0297928017238225,
+              "brier": 0.6459398754300165
+            }
+          }
+        },
+        {
+          "week": "2026-03-30T04:00:00+00:00",
+          "id": "us7000s8q0",
+          "magnitude": 7.3,
+          "known": 1,
+          "settled": 2,
+          "decision": "2026-03-30T09:21:31.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.028521352730435,
+              "brier": 0.6437833813803644
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.006867270528578,
+              "brier": 0.6009970704986681
+            },
+            "aftershock": {
+              "log_loss": 1.026551786244144,
+              "brier": 0.6403970673398296
+            }
+          }
+        },
+        {
+          "week": "2026-04-20T04:00:00+00:00",
+          "id": "us6000sri7",
+          "magnitude": 7.4,
+          "known": 1,
+          "settled": 1,
+          "decision": "2026-04-20T08:31:56.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.7837495662100457,
+              "brier": 0.44436986448937293
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.8918469168344385,
+              "brier": 0.510903150454276
+            },
+            "aftershock": {
+              "log_loss": 0.8102485214988417,
+              "brier": 0.4610952244853185
+            }
+          }
+        },
+        {
+          "week": "2026-06-22T04:00:00+00:00",
+          "id": "us6000t7zc",
+          "magnitude": 7.1,
+          "known": 1,
+          "settled": 4,
+          "decision": "2026-06-24T22:41:47.040000+00:00",
+          "labels_revised": true,
+          "scores": {
+            "global_rate": {
+              "log_loss": 4.443940512062781,
+              "brier": 1.4497615166348705
+            },
+            "post_trigger_rate": {
+              "log_loss": 4.123315291633483,
+              "brier": 1.4078285763460474
+            },
+            "aftershock": {
+              "log_loss": 4.443816237379207,
+              "brier": 1.4497457840743349
+            }
+          }
+        },
+        {
+          "week": "2026-07-13T04:00:00+00:00",
+          "id": "us7000t1bu",
+          "magnitude": 7.3,
+          "known": 1,
+          "settled": 1,
+          "decision": "2026-07-17T15:28:16.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 0.2902069482496194,
+              "brier": 0.11158614694612143
+            },
+            "post_trigger_rate": {
+              "log_loss": 0.3302332571511631,
+              "brier": 0.13699129485262895
+            },
+            "aftershock": {
+              "log_loss": 0.32428322293377126,
+              "brier": 0.13314305548773595
+            }
+          }
+        },
+        {
+          "week": "2026-08-10T04:00:00+00:00",
+          "id": "us6000tjl2",
+          "magnitude": 7.4,
+          "known": 1,
+          "settled": 3,
+          "decision": "2026-08-10T13:09:18.040000+00:00",
+          "labels_revised": false,
+          "scores": {
+            "global_rate": {
+              "log_loss": 1.9994382469493852,
+              "brier": 1.0932128244780195
+            },
+            "post_trigger_rate": {
+              "log_loss": 1.8460687414789967,
+              "brier": 1.0208109830866843
+            },
+            "aftershock": {
+              "log_loss": 1.9541797888096322,
+              "brier": 1.0725929230797957
+            }
+          }
+        }
+      ]
+    }
+  },
+  "matched_contract_period": [
+    {
+      "id": "us6000u18k",
+      "decision": "2026-10-09T18:31:12.040000+00:00",
+      "settled": 2,
+      "known": 1,
+      "paired_scores": {
+        "global_rate": {
+          "log_loss": 1.5658295958473702,
+          "brier": 1.2035307064548972
+        },
+        "post_trigger_rate": {
+          "log_loss": 1.4145271110450253,
+          "brier": 1.0791153064058223
+        },
+        "aftershock": {
+          "log_loss": 1.2029087283694588,
+          "brier": 0.8701160262767431
+        }
+      },
+      "reselected": {
+        "0": {
+          "edge": 0.0008425100526535667,
+          "bucket": "more than 5",
+          "side": "no",
+          "filled": false,
+          "pnl": 0
+        },
+        "0.01": {
+          "edge": 0.0008325200526535514,
+          "bucket": "more than 5",
+          "side": "no",
+          "filled": false,
+          "pnl": 0
+        },
+        "0.05": {
+          "edge": 0.0007925600526536014,
+          "bucket": "more than 5",
+          "side": "no",
+          "filled": false,
+          "pnl": 0
+        }
+      }
+    },
+    {
+      "id": "us6000u43g",
+      "decision": "2026-10-22T15:12:51.040000+00:00",
+      "settled": 3,
+      "known": 1,
+      "paired_scores": {
+        "global_rate": {
+          "log_loss": 2.9030312272108305,
+          "brier": 1.4106881453904467
+        },
+        "post_trigger_rate": {
+          "log_loss": 2.5651714022591636,
+          "brier": 1.3094929690920913
+        },
+        "aftershock": {
+          "log_loss": 2.817093588496865,
+          "brier": 1.386543485483421
+        }
+      },
+      "reselected": {
+        "0": {
+          "edge": 0.011577475689761196,
+          "bucket": "1",
+          "side": "yes",
+          "filled": true,
+          "pnl": -3.2
+        },
+        "0.01": {
+          "edge": 0.009273475689761224,
+          "bucket": "1",
+          "side": "yes",
+          "filled": false,
+          "pnl": 0
+        },
+        "0.05": {
+          "edge": 5.747568976122164e-05,
+          "bucket": "1",
+          "side": "yes",
+          "filled": false,
+          "pnl": 0
+        }
+      }
+    }
+  ]
+}

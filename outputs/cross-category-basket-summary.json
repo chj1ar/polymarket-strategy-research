@@ -1,0 +1,51 @@
+{
+  "unique_eligible_events": 224,
+  "ten_share_checks": {
+    "priced": 1750,
+    "insufficient_displayed_depth": 600,
+    "positive": 6,
+    "positive_next": 4,
+    "positive_stressed": 0,
+    "positive_with_one_dollar_each": 0
+  },
+  "integer_sizes_5_to_100_at_initial_positive_snapshots": [
+    {
+      "shares": 12,
+      "status": "priced",
+      "pnl": 0.00355,
+      "capital": 11.99645,
+      "stressed_pnl": -1.08474,
+      "one_missing_worst_hold_pnl": -11.98433,
+      "gross_at_least_one_each": false,
+      "next_quote_lag_seconds": 16.43,
+      "next_pnl": 0.00355,
+      "worst_buy_missing_leg_next_pnl": 0.00355,
+      "worst_unwind_only_filled_leg_next_pnl": null,
+      "event": "eurozone-annual-gdp-growth-2026",
+      "side": "yes",
+      "panel": "retest",
+      "frame": 0,
+      "largest_positive_even_share_count": 12,
+      "any_positive_with_one_dollar_each": false
+    },
+    {
+      "shares": 10,
+      "status": "priced",
+      "pnl": 0.01311,
+      "capital": 9.98689,
+      "stressed_pnl": -0.89382,
+      "one_missing_worst_hold_pnl": -9.96669,
+      "gross_at_least_one_each": false,
+      "next_quote_lag_seconds": 17.14,
+      "next_pnl": -0.12821,
+      "worst_buy_missing_leg_next_pnl": -0.12821,
+      "worst_unwind_only_filled_leg_next_pnl": -1.14759,
+      "event": "which-of-these-people-will-be-impeached-first-by-the-end-of-2027",
+      "side": "yes",
+      "panel": "next-volume",
+      "frame": 2,
+      "largest_positive_even_share_count": 10,
+      "any_positive_with_one_dollar_each": false
+    }
+  ]
+}

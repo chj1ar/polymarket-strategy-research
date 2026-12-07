@@ -1,0 +1,226 @@
+{
+  "results": [
+    {
+      "at": "2026-12-04T19:18:26.928259+00:00",
+      "hundred_shares": {
+        "qty": 100,
+        "cost": 99.93632,
+        "profit_floor": 0.06368,
+        "tick_stress_profit": -0.13632,
+        "cheap_leg_held_max_loss": 1.81768,
+        "same_snapshot_unwind_pnl": -0.13439
+      },
+      "best_integer_breakpoint": {
+        "qty": 106,
+        "cost": 105.9325,
+        "profit_floor": 0.0675,
+        "tick_stress_profit": -0.1445,
+        "cheap_leg_held_max_loss": 1.92674,
+        "same_snapshot_unwind_pnl": -0.14245
+      },
+      "displayed_top_asks": [
+        [
+          [
+            0.981,
+            106.0
+          ],
+          [
+            0.982,
+            84.04
+          ],
+          [
+            0.986,
+            106.0
+          ]
+        ],
+        [
+          [
+            0.018,
+            203.0
+          ],
+          [
+            0.019,
+            442.49
+          ],
+          [
+            0.02,
+            2439.49
+          ]
+        ]
+      ]
+    },
+    {
+      "at": "2026-12-04T19:18:34.131848+00:00",
+      "hundred_shares": {
+        "qty": 100,
+        "cost": 99.93632,
+        "profit_floor": 0.06368,
+        "tick_stress_profit": -0.13632,
+        "cheap_leg_held_max_loss": 1.81768,
+        "same_snapshot_unwind_pnl": -0.13439
+      },
+      "best_integer_breakpoint": {
+        "qty": 106,
+        "cost": 105.9325,
+        "profit_floor": 0.0675,
+        "tick_stress_profit": -0.1445,
+        "cheap_leg_held_max_loss": 1.92674,
+        "same_snapshot_unwind_pnl": -0.14245
+      },
+      "displayed_top_asks": [
+        [
+          [
+            0.981,
+            106.0
+          ],
+          [
+            0.982,
+            84.04
+          ],
+          [
+            0.986,
+            106.0
+          ]
+        ],
+        [
+          [
+            0.018,
+            203.0
+          ],
+          [
+            0.019,
+            442.49
+          ],
+          [
+            0.02,
+            2439.49
+          ]
+        ]
+      ]
+    },
+    {
+      "at": "2026-12-04T19:18:41.616019+00:00",
+      "hundred_shares": {
+        "qty": 100,
+        "cost": 99.93632,
+        "profit_floor": 0.06368,
+        "tick_stress_profit": -0.13632,
+        "cheap_leg_held_max_loss": 1.81768,
+        "same_snapshot_unwind_pnl": -0.13439
+      },
+      "best_integer_breakpoint": {
+        "qty": 106,
+        "cost": 105.9325,
+        "profit_floor": 0.0675,
+        "tick_stress_profit": -0.1445,
+        "cheap_leg_held_max_loss": 1.92674,
+        "same_snapshot_unwind_pnl": -0.14245
+      },
+      "displayed_top_asks": [
+        [
+          [
+            0.981,
+            106.0
+          ],
+          [
+            0.982,
+            84.04
+          ],
+          [
+            0.986,
+            106.0
+          ]
+        ],
+        [
+          [
+            0.018,
+            203.0
+          ],
+          [
+            0.019,
+            442.49
+          ],
+          [
+            0.02,
+            2439.49
+          ]
+        ]
+      ]
+    },
+    {
+      "at": "2026-12-04T19:18:48.781834+00:00",
+      "hundred_shares": {
+        "qty": 100,
+        "cost": 99.93632,
+        "profit_floor": 0.06368,
+        "tick_stress_profit": -0.13632,
+        "cheap_leg_held_max_loss": 1.81768,
+        "same_snapshot_unwind_pnl": -0.13439
+      },
+      "best_integer_breakpoint": {
+        "qty": 106,
+        "cost": 105.9325,
+        "profit_floor": 0.0675,
+        "tick_stress_profit": -0.1445,
+        "cheap_leg_held_max_loss": 1.92674,
+        "same_snapshot_unwind_pnl": -0.14245
+      },
+      "displayed_top_asks": [
+        [
+          [
+            0.981,
+            106.0
+          ],
+          [
+            0.982,
+            84.04
+          ],
+          [
+            0.986,
+            106.0
+          ]
+        ],
+        [
+          [
+            0.018,
+            203.0
+          ],
+          [
+            0.019,
+            442.49
+          ],
+          [
+            0.02,
+            2439.49
+          ]
+        ]
+      ]
+    }
+  ],
+  "legs": [
+    {
+      "event": "what-price-will-ethereum-hit-in-december-2026",
+      "slug": "will-ethereum-reach-3000-in-december-2026",
+      "condition": "0x01e578ca24fa5dc7a71dea8630e58a10bb000000000000000000000000000000",
+      "rate": 0.01,
+      "exponent": 1,
+      "yes": "857754485782595265311318987381595258191903586339561987128652219824086188032",
+      "no": "857754485782595265311318987381595258191903586339561987128652219824086188033",
+      "side": "no"
+    },
+    {
+      "event": "what-price-will-ethereum-hit-before-2027",
+      "slug": "will-ethereum-reach-3000-by-december-31-2026-from-june-8",
+      "condition": "0xaf8816b7edf779f8f1d5e6882adc8824ba1f418544bec7b697a92e4f2372357d",
+      "rate": 0.01,
+      "exponent": 1,
+      "yes": "17572937743553622007574854767800179053257989607150990127742127678112949966531",
+      "no": "109485388632239321949522534949286742613587937674462715784053878432833137696796",
+      "side": "yes"
+    }
+  ],
+  "rules": [
+    "This market will immediately resolve to \"Yes\" if any Binance 1 minute candle for ETH/USDT during the month specified in the title (from 00:00 AM ET on the first day to 11:59 PM ET on the last), has a final High price equal to or greater than the price specified in the title. Otherwise, this market will resolve to \"No.\"\n\nThe resolution source for this market is Binance, specifically the ETH/USDT High prices available at https://www.binance.com/en/trade/ETH_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance ETH/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market.",
+    "This market will resolve to \"Yes\" if any Binance 1 minute candle for Ethereum (ETH/USDT) between the creation of this market through 11:59 PM ET on the last day of the year specified in the title has a final \"High\" price equal to or greater than the price specified in the title. Otherwise, this market will resolve to \"No\u201d. Price action before this market's creation will not be considered.\n\nThe resolution source for this market is Binance, specifically the ETH/USDT \"High\" prices available at https://www.binance.com/en/trade/ETH_USDT, with the chart settings on \"1m\" for one-minute candles selected on the top bar.\n\nPlease note that the outcome of this market depends solely on the price data from the Binance ETH/USDT trading pair. Prices from other exchanges, different trading pairs, or spot markets will not be considered for the resolution of this market."
+  ]
+}

@@ -1,0 +1,2577 @@
+{
+  "summary": {
+    "listed_release_count": 9,
+    "paired_releases": 8,
+    "filled_releases": 8,
+    "average_model_log_loss": 1.3567614191711603,
+    "average_market_log_loss": 0.7632773164115306,
+    "average_model_brier": 0.6482062662612408,
+    "average_market_brier": 0.3990251664567139,
+    "pnl_usdc": -4.49915475,
+    "cost_usdc": 14.499154749999999,
+    "return_on_cost": -0.3103046231022536,
+    "winning_trades": 2,
+    "pnl_before_fees_same_trades": -4.194999999999999,
+    "market_better_log_loss": 7,
+    "trades_with_full_book_anchor": 5,
+    "pnl_usdc_full_book_anchor_trades": -2.5401499999999997
+  },
+  "panel": [
+    {
+      "release": "2026-03-11",
+      "target_month": "2026-02",
+      "slug": "february-inflation-us-monthly-231",
+      "nowcast": 0.248613384458881,
+      "vintage": "2026-03-10",
+      "official": {
+        "url": "https://www.bls.gov/news.release/archives/cpi_03112026.htm",
+        "headline": 0.3
+      },
+      "fed_actual": 0.267003074209704,
+      "settled": "0.3%",
+      "model_mean": 0.2684966126946529,
+      "model_sd": 0.20518182184623418,
+      "quotes_source": "https://dl.pendulumflow.com/pmxt/v1/polymarket_orderbook_2026-03-11T12.parquet",
+      "train_releases": 60,
+      "buckets": {
+        "\u22640.0%": {
+          "model_probability": 0.14346225718609623,
+          "yes": {
+            "bid": null,
+            "ask": 0.001,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.999,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.001,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.999,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        },
+        "0.1%": {
+          "model_probability": 0.1383318473786957,
+          "yes": {
+            "bid": 0.094,
+            "ask": 0.118,
+            "bid_size": 164.9,
+            "ask_size": 100.0,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.882,
+            "ask": 0.906,
+            "bid_size": 100.0,
+            "ask_size": 164.9,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.094,
+            "ask": 0.118,
+            "bid_size": 164.9,
+            "ask_size": 100.0,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.882,
+            "ask": 0.906,
+            "bid_size": 100.0,
+            "ask_size": 164.9,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.2%": {
+          "model_probability": 0.18229092727880536,
+          "yes": {
+            "bid": 0.46,
+            "ask": 0.5,
+            "bid_size": 137.24,
+            "ask_size": 8.35,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.5,
+            "ask": 0.54,
+            "bid_size": 8.35,
+            "ask_size": 137.24,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.47,
+            "ask": 0.52,
+            "bid_size": 30.0,
+            "ask_size": 30.0,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.48,
+            "ask": 0.53,
+            "bid_size": 30.0,
+            "ask_size": 30.0,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.3%": {
+          "model_probability": 0.19031426254788886,
+          "yes": {
+            "bid": 0.38,
+            "ask": 0.43,
+            "bid_size": 50.0,
+            "ask_size": 190.01,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.57,
+            "ask": 0.62,
+            "bid_size": 190.01,
+            "ask_size": 50.0,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": 0.38,
+            "ask": 0.43,
+            "bid_size": 50.0,
+            "ask_size": 190.01,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.57,
+            "ask": 0.62,
+            "bid_size": 190.01,
+            "ask_size": 50.0,
+            "source": "reported top of book"
+          }
+        },
+        "\u22650.4%": {
+          "model_probability": 0.34560070560851386,
+          "yes": {
+            "bid": 0.011,
+            "ask": 0.043,
+            "bid_size": 53.0,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.957,
+            "ask": 0.989,
+            "bid_size": null,
+            "ask_size": 53.0,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": 0.013,
+            "ask": 0.043,
+            "bid_size": 30.0,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.957,
+            "ask": 0.987,
+            "bid_size": null,
+            "ask_size": 30.0,
+            "source": "reported top of book"
+          }
+        }
+      },
+      "recorded_messages": 11614,
+      "opening_state": false,
+      "quoted_tokens_at_signal": 10,
+      "tokens_with_size_at_signal": 7,
+      "model_score": {
+        "log_loss": 1.6590785597854303,
+        "brier": 0.8479779425547708
+      },
+      "market_midpoint_score": {
+        "log_loss": 0.9221991685603212,
+        "brier": 0.5964738252972921
+      },
+      "trade": {
+        "side": "No",
+        "bucket": "0.2%",
+        "token": "56024325615595540525267220337447746560435593627144251995931038152599222232580",
+        "probability": 0.8177090727211946,
+        "ask": 0.54,
+        "signal_size": 137.24,
+        "quantity": 5,
+        "projected_edge": 0.2777090727211946,
+        "fee": 0.0,
+        "wins": true
+      },
+      "simulation_status": "simulated fill",
+      "pnl_usdc": 2.3,
+      "cost_usdc": 2.7
+    },
+    {
+      "release": "2026-04-10",
+      "target_month": "2026-03",
+      "slug": "march-inflation-us-monthly",
+      "nowcast": 0.844071623167513,
+      "vintage": "2026-04-09",
+      "official": {
+        "url": "https://www.bls.gov/news.release/archives/cpi_04102026.htm",
+        "headline": 0.9
+      },
+      "fed_actual": 0.865143834361448,
+      "settled": "\u22650.8%",
+      "model_mean": 0.8658033253360753,
+      "model_sd": 0.20465093209342908,
+      "quotes_source": "https://dl.pendulumflow.com/pmxt/v1/polymarket_orderbook_2026-04-10T12.parquet",
+      "train_releases": 60,
+      "buckets": {
+        "\u22640.3%": {
+          "model_probability": 0.00586098621461878,
+          "yes": null,
+          "no": null,
+          "yes_30s": null,
+          "no_30s": null
+        },
+        "0.4%": {
+          "model_probability": 0.015227560570023946,
+          "yes": null,
+          "no": null,
+          "yes_30s": null,
+          "no_30s": null
+        },
+        "0.5%": {
+          "model_probability": 0.04031087471833117,
+          "yes": null,
+          "no": null,
+          "yes_30s": null,
+          "no_30s": null
+        },
+        "0.6%": {
+          "model_probability": 0.08442881909138061,
+          "yes": null,
+          "no": null,
+          "yes_30s": null,
+          "no_30s": null
+        },
+        "0.7%": {
+          "model_probability": 0.13991698621351578,
+          "yes": null,
+          "no": null,
+          "yes_30s": null,
+          "no_30s": null
+        },
+        "\u22650.8%": {
+          "model_probability": 0.7142547731921297,
+          "yes": null,
+          "no": null,
+          "yes_30s": null,
+          "no_30s": null
+        }
+      },
+      "recorded_messages": 0,
+      "opening_state": false,
+      "quoted_tokens_at_signal": 0,
+      "tokens_with_size_at_signal": 0,
+      "model_score": {
+        "log_loss": 0.33651555509046266,
+        "brier": 0.11024651954859815
+      },
+      "simulation_status": "incomplete panel or official outcome"
+    },
+    {
+      "release": "2026-05-12",
+      "target_month": "2026-04",
+      "slug": "april-inflation-us-monthly",
+      "nowcast": 0.448127134166122,
+      "vintage": "2026-05-11",
+      "official": {
+        "url": "https://www.bls.gov/news.release/archives/cpi_05122026.htm",
+        "headline": 0.6
+      },
+      "fed_actual": 0.64003778463364,
+      "settled": "0.6%",
+      "model_mean": 0.47010003797039435,
+      "model_sd": 0.20464132390977735,
+      "quotes_source": "https://dl.pendulumflow.com/pmxt/v2/polymarket_orderbook_2026-05-12T12.parquet",
+      "train_releases": 60,
+      "buckets": {
+        "\u22640.3%": {
+          "model_probability": 0.27864192531307375,
+          "yes": {
+            "bid": 0.002,
+            "ask": 0.009,
+            "bid_size": null,
+            "ask_size": 106.0,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.991,
+            "ask": 0.998,
+            "bid_size": 106.0,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": 0.002,
+            "ask": 0.009,
+            "bid_size": null,
+            "ask_size": 106.0,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.991,
+            "ask": 0.998,
+            "bid_size": 106.0,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        },
+        "0.4%": {
+          "model_probability": 0.18223655120137205,
+          "yes": {
+            "bid": 0.032,
+            "ask": 0.058,
+            "bid_size": 8.0,
+            "ask_size": 82.0,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.942,
+            "ask": 0.968,
+            "bid_size": 15.0,
+            "ask_size": 8.0,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": 0.032,
+            "ask": 0.059,
+            "bid_size": 8.0,
+            "ask_size": 167.0,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.941,
+            "ask": 0.968,
+            "bid_size": 100.0,
+            "ask_size": 8.0,
+            "source": "reported top of book"
+          }
+        },
+        "0.5%": {
+          "model_probability": 0.1910155613225858,
+          "yes": {
+            "bid": 0.23,
+            "ask": 0.25,
+            "bid_size": 45.0,
+            "ask_size": 200.0,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.75,
+            "ask": 0.77,
+            "bid_size": 200.0,
+            "ask_size": 45.0,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": 0.23,
+            "ask": 0.25,
+            "bid_size": 45.0,
+            "ask_size": 200.0,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.75,
+            "ask": 0.77,
+            "bid_size": 200.0,
+            "ask_size": 45.0,
+            "source": "reported top of book"
+          }
+        },
+        "0.6%": {
+          "model_probability": 0.15843213415086155,
+          "yes": {
+            "bid": 0.43,
+            "ask": 0.44,
+            "bid_size": 53.0,
+            "ask_size": 1135.71,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.56,
+            "ask": 0.57,
+            "bid_size": 1135.71,
+            "ask_size": 53.0,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": 0.43,
+            "ask": 0.44,
+            "bid_size": 53.0,
+            "ask_size": 1135.71,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.56,
+            "ask": 0.57,
+            "bid_size": 1135.71,
+            "ask_size": 53.0,
+            "source": "reported top of book"
+          }
+        },
+        "0.7%": {
+          "model_probability": 0.10398002675231366,
+          "yes": {
+            "bid": 0.27,
+            "ask": 0.28,
+            "bid_size": 250.0,
+            "ask_size": 6.68,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.72,
+            "ask": 0.73,
+            "bid_size": 6.68,
+            "ask_size": 250.0,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": 0.27,
+            "ask": 0.28,
+            "bid_size": 250.0,
+            "ask_size": 6.68,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.72,
+            "ask": 0.73,
+            "bid_size": 6.68,
+            "ask_size": 250.0,
+            "source": "reported top of book"
+          }
+        },
+        "0.8%": {
+          "model_probability": 0.053996844163415214,
+          "yes": {
+            "bid": 0.009,
+            "ask": 0.016,
+            "bid_size": 2100.0,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.984,
+            "ask": 0.991,
+            "bid_size": null,
+            "ask_size": 2100.0,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": 0.01,
+            "ask": 0.016,
+            "bid_size": 2280.0,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.984,
+            "ask": 0.99,
+            "bid_size": null,
+            "ask_size": 2280.0,
+            "source": "reported top of book"
+          }
+        },
+        "0.9%": {
+          "model_probability": 0.02218541925752937,
+          "yes": {
+            "bid": 0.001,
+            "ask": 0.005,
+            "bid_size": null,
+            "ask_size": 236.26,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.995,
+            "ask": 0.999,
+            "bid_size": 236.26,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": 0.001,
+            "ask": 0.005,
+            "bid_size": null,
+            "ask_size": 236.26,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.995,
+            "ask": 0.999,
+            "bid_size": 236.26,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        },
+        "1.0%": {
+          "model_probability": 0.007211188429162907,
+          "yes": {
+            "bid": 0.002,
+            "ask": 0.007,
+            "bid_size": 747.43,
+            "ask_size": 25.86,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.993,
+            "ask": 0.998,
+            "bid_size": 25.86,
+            "ask_size": 747.43,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": 0.002,
+            "ask": 0.007,
+            "bid_size": 747.43,
+            "ask_size": 25.86,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.993,
+            "ask": 0.998,
+            "bid_size": 25.86,
+            "ask_size": 747.43,
+            "source": "reported top of book"
+          }
+        },
+        "\u22651.1%": {
+          "model_probability": 0.002300349409685709,
+          "yes": {
+            "bid": 0.001,
+            "ask": 0.007,
+            "bid_size": null,
+            "ask_size": 56.43,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.993,
+            "ask": 0.999,
+            "bid_size": 56.43,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": 0.001,
+            "ask": 0.007,
+            "bid_size": null,
+            "ask_size": 56.43,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.993,
+            "ask": 0.999,
+            "bid_size": 56.43,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        }
+      },
+      "recorded_messages": 19452,
+      "opening_state": false,
+      "quoted_tokens_at_signal": 18,
+      "tokens_with_size_at_signal": 14,
+      "model_score": {
+        "log_loss": 1.842428953062537,
+        "brier": 0.8698518914498227
+      },
+      "market_midpoint_score": {
+        "log_loss": 0.8566139365902703,
+        "brier": 0.46016757332136676
+      },
+      "trade": {
+        "side": "Yes",
+        "bucket": "\u22640.3%",
+        "token": "67820560804848576459505012990801612593268458463065202747663109910813171841428",
+        "probability": 0.27864192531307375,
+        "ask": 0.009,
+        "signal_size": 106.0,
+        "quantity": 5,
+        "projected_edge": 0.26919597531307377,
+        "fee": 0.00044594999999999997,
+        "wins": false
+      },
+      "simulation_status": "simulated fill",
+      "pnl_usdc": -0.04722975,
+      "cost_usdc": 0.04722975
+    },
+    {
+      "release": "2026-06-10",
+      "target_month": "2026-05",
+      "slug": "may-inflation-us-monthly",
+      "nowcast": 0.459027462852829,
+      "vintage": "2026-06-09",
+      "official": {
+        "url": "https://www.bls.gov/news.release/archives/cpi_06102026.htm",
+        "headline": 0.5
+      },
+      "fed_actual": 0.472914228641397,
+      "settled": "0.5%",
+      "model_mean": 0.48131440362818706,
+      "model_sd": 0.20489142546547423,
+      "quotes_source": "https://dl.pendulumflow.com/pmxt/v2/polymarket_orderbook_2026-06-10T12.parquet",
+      "train_releases": 60,
+      "buckets": {
+        "\u22640.1%": {
+          "model_probability": 0.05293652321377473,
+          "yes": {
+            "bid": null,
+            "ask": 0.027,
+            "bid_size": null,
+            "ask_size": 330.0,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.973,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.027,
+            "bid_size": null,
+            "ask_size": 330.0,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.973,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        },
+        "0.2%": {
+          "model_probability": 0.0765206455213146,
+          "yes": {
+            "bid": 0.001,
+            "ask": 0.016,
+            "bid_size": 1484.15,
+            "ask_size": 30.0,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.984,
+            "ask": 0.999,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": 0.001,
+            "ask": 0.016,
+            "bid_size": 1484.15,
+            "ask_size": 30.0,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.984,
+            "ask": 0.999,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        },
+        "0.3%": {
+          "model_probability": 0.13133746936445606,
+          "yes": {
+            "bid": 0.001,
+            "ask": 0.021,
+            "bid_size": 2424.0,
+            "ask_size": 50.0,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.979,
+            "ask": 0.999,
+            "bid_size": 50.0,
+            "ask_size": 2424.0,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.001,
+            "ask": 0.015,
+            "bid_size": 2424.0,
+            "ask_size": 50.0,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.985,
+            "ask": 0.999,
+            "bid_size": 50.0,
+            "ask_size": 2424.0,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.4%": {
+          "model_probability": 0.17846990125014173,
+          "yes": {
+            "bid": 0.074,
+            "ask": 0.103,
+            "bid_size": 19.26,
+            "ask_size": 124.13,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.897,
+            "ask": 0.926,
+            "bid_size": 124.13,
+            "ask_size": 19.26,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.075,
+            "ask": 0.103,
+            "bid_size": 14.56,
+            "ask_size": 124.13,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.897,
+            "ask": 0.925,
+            "bid_size": 124.13,
+            "ask_size": 14.56,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.5%": {
+          "model_probability": 0.19200937651919492,
+          "yes": {
+            "bid": 0.65,
+            "ask": 0.67,
+            "bid_size": 307.25,
+            "ask_size": 175.0,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.33,
+            "ask": 0.35,
+            "bid_size": 175.0,
+            "ask_size": 307.25,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.65,
+            "ask": 0.67,
+            "bid_size": 307.25,
+            "ask_size": 175.0,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.33,
+            "ask": 0.35,
+            "bid_size": 175.0,
+            "ask_size": 307.25,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.6%": {
+          "model_probability": 0.16355527649955093,
+          "yes": {
+            "bid": 0.15,
+            "ask": 0.19,
+            "bid_size": 90.0,
+            "ask_size": 8.0,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.81,
+            "ask": 0.85,
+            "bid_size": 8.0,
+            "ask_size": 90.0,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.15,
+            "ask": 0.19,
+            "bid_size": 90.0,
+            "ask_size": 8.0,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.81,
+            "ask": 0.85,
+            "bid_size": 8.0,
+            "ask_size": 90.0,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.7%": {
+          "model_probability": 0.11030204607958449,
+          "yes": {
+            "bid": 0.001,
+            "ask": 0.136,
+            "bid_size": 1132.32,
+            "ask_size": 974.6,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.864,
+            "ask": 0.999,
+            "bid_size": 974.6,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": 0.001,
+            "ask": 0.136,
+            "bid_size": 1132.32,
+            "ask_size": 974.6,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.864,
+            "ask": 0.999,
+            "bid_size": 974.6,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        },
+        "0.8%": {
+          "model_probability": 0.05889257635281342,
+          "yes": {
+            "bid": 0.005,
+            "ask": 0.014,
+            "bid_size": 400.0,
+            "ask_size": 30.0,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.986,
+            "ask": 0.995,
+            "bid_size": 30.0,
+            "ask_size": 400.0,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.005,
+            "ask": 0.014,
+            "bid_size": 400.0,
+            "ask_size": 30.0,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.986,
+            "ask": 0.995,
+            "bid_size": 30.0,
+            "ask_size": 400.0,
+            "source": "snapshot and deltas"
+          }
+        },
+        "\u22650.9%": {
+          "model_probability": 0.03597618519916912,
+          "yes": {
+            "bid": 0.001,
+            "ask": 0.019,
+            "bid_size": 364.98,
+            "ask_size": 30.0,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.981,
+            "ask": 0.999,
+            "bid_size": 30.0,
+            "ask_size": 364.98,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.001,
+            "ask": 0.019,
+            "bid_size": 364.98,
+            "ask_size": 30.0,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.981,
+            "ask": 0.999,
+            "bid_size": 30.0,
+            "ask_size": 364.98,
+            "source": "snapshot and deltas"
+          }
+        }
+      },
+      "recorded_messages": 34801,
+      "opening_state": false,
+      "quoted_tokens_at_signal": 18,
+      "tokens_with_size_at_signal": 15,
+      "model_score": {
+        "log_loss": 1.6502110721093224,
+        "brier": 0.7542870601163004
+      },
+      "market_midpoint_score": {
+        "log_loss": 0.45425527227759643,
+        "brier": 0.17214264544711874
+      },
+      "trade": {
+        "side": "No",
+        "bucket": "0.5%",
+        "token": "75513953309049556606952997477361427924585313840561388619648505362962684651567",
+        "probability": 0.8079906234808051,
+        "ask": 0.35,
+        "signal_size": 307.25,
+        "quantity": 5,
+        "projected_edge": 0.4466156234808051,
+        "fee": 0.011375,
+        "wins": false
+      },
+      "simulation_status": "simulated fill",
+      "pnl_usdc": -1.806875,
+      "cost_usdc": 1.806875
+    },
+    {
+      "release": "2026-07-14",
+      "target_month": "2026-06",
+      "slug": "june-inflation-us-monthly-20260610151033433",
+      "nowcast": -0.0612913952296244,
+      "vintage": "2026-07-13",
+      "official": {
+        "url": "https://www.bls.gov/news.release/archives/cpi_07142026.htm",
+        "headline": -0.4
+      },
+      "fed_actual": -0.422481653038065,
+      "settled": "\u22640.1%",
+      "model_mean": -0.05017254889869287,
+      "model_sd": 0.1855641225258065,
+      "quotes_source": "https://dl.pendulumflow.com/pmxt/v2/polymarket_orderbook_2026-07-14T12.parquet",
+      "train_releases": 60,
+      "buckets": {
+        "\u22640.1%": {
+          "model_probability": 0.85964470005979,
+          "yes": {
+            "bid": 0.98,
+            "ask": 0.988,
+            "bid_size": 12.17,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.012,
+            "ask": 0.02,
+            "bid_size": null,
+            "ask_size": 7.14,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": 0.98,
+            "ask": 0.988,
+            "bid_size": 12.17,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.012,
+            "ask": 0.02,
+            "bid_size": null,
+            "ask_size": 7.14,
+            "source": "reported top of book"
+          }
+        },
+        "0.2%": {
+          "model_probability": 0.08748322371544826,
+          "yes": {
+            "bid": 0.002,
+            "ask": 0.01,
+            "bid_size": 107.01,
+            "ask_size": 11.75,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.99,
+            "ask": 0.998,
+            "bid_size": 11.75,
+            "ask_size": 107.01,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.002,
+            "ask": 0.01,
+            "bid_size": 107.01,
+            "ask_size": 11.75,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.99,
+            "ask": 0.998,
+            "bid_size": 11.75,
+            "ask_size": 107.01,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.3%": {
+          "model_probability": 0.0373504938484116,
+          "yes": {
+            "bid": null,
+            "ask": 0.009,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.991,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.009,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.991,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        },
+        "0.4%": {
+          "model_probability": 0.01200654483907071,
+          "yes": {
+            "bid": null,
+            "ask": 0.002,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.998,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.002,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.998,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        },
+        "0.5%": {
+          "model_probability": 0.002905359919639583,
+          "yes": {
+            "bid": null,
+            "ask": 0.003,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.997,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.003,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.997,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        },
+        "0.6%": {
+          "model_probability": 0.0005290976096554711,
+          "yes": {
+            "bid": null,
+            "ask": 0.007,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.993,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.007,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.993,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        },
+        "0.7%": {
+          "model_probability": 7.249473987358535e-05,
+          "yes": {
+            "bid": null,
+            "ask": 0.001,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.999,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.001,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.999,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        },
+        "0.8%": {
+          "model_probability": 7.471081910903621e-06,
+          "yes": {
+            "bid": null,
+            "ask": 0.001,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.999,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.001,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.999,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        },
+        "\u22650.9%": {
+          "model_probability": 6.141861998987252e-07,
+          "yes": {
+            "bid": null,
+            "ask": 0.001,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.999,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.001,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.999,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        }
+      },
+      "recorded_messages": 14386,
+      "opening_state": false,
+      "quoted_tokens_at_signal": 18,
+      "tokens_with_size_at_signal": 3,
+      "model_score": {
+        "log_loss": 0.15123611456556577,
+        "brier": 0.028900867534871123
+      },
+      "market_midpoint_score": {
+        "log_loss": 0.01812738459255649,
+        "brier": 0.0003949187453436372
+      },
+      "trade": {
+        "side": "No",
+        "bucket": "\u22640.1%",
+        "token": "15660104446656777761163523717928851605724891030468885024135910744524998534255",
+        "probability": 0.14035529994021,
+        "ask": 0.02,
+        "signal_size": 7.14,
+        "quantity": 5,
+        "projected_edge": 0.11937529994021001,
+        "fee": 0.00098,
+        "wins": false
+      },
+      "simulation_status": "simulated fill",
+      "pnl_usdc": -0.1049,
+      "cost_usdc": 0.1049
+    },
+    {
+      "release": "2026-08-12",
+      "target_month": "2026-07",
+      "slug": "july-inflation-us-monthly-20260714151042665",
+      "nowcast": 0.0865130552949185,
+      "vintage": "2026-08-11",
+      "official": {
+        "url": "https://www.bls.gov/news.release/archives/cpi_08122026.htm",
+        "headline": 0.1
+      },
+      "fed_actual": 0.0736691443554482,
+      "settled": "\u22650.1%",
+      "model_mean": 0.08435277622058404,
+      "model_sd": 0.18316865233842056,
+      "quotes_source": "https://dl.pendulumflow.com/third-party/ag6/polymarket_orderbook_2026-08-12T12.parquet",
+      "train_releases": 60,
+      "buckets": {
+        "\u2264-0.7%": {
+          "model_probability": 3.0467319173221874e-05,
+          "yes": {
+            "bid": null,
+            "ask": 0.001,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.999,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.001,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.999,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        },
+        "-0.6%": {
+          "model_probability": 0.00023641163047338765,
+          "yes": {
+            "bid": null,
+            "ask": 0.001,
+            "bid_size": null,
+            "ask_size": 3224.43,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.999,
+            "ask": null,
+            "bid_size": 3224.43,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.001,
+            "bid_size": null,
+            "ask_size": 3224.43,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.999,
+            "ask": null,
+            "bid_size": 3224.43,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        },
+        "-0.5%": {
+          "model_probability": 0.001498659684652015,
+          "yes": {
+            "bid": null,
+            "ask": 0.001,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.999,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.001,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.999,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        },
+        "-0.4%": {
+          "model_probability": 0.007096631698679912,
+          "yes": {
+            "bid": null,
+            "ask": 0.001,
+            "bid_size": null,
+            "ask_size": 85.31,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.999,
+            "ask": null,
+            "bid_size": 85.31,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.001,
+            "bid_size": null,
+            "ask_size": 85.31,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.999,
+            "ask": null,
+            "bid_size": 85.31,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        },
+        "-0.3%": {
+          "model_probability": 0.025109525211460815,
+          "yes": {
+            "bid": null,
+            "ask": 0.001,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.999,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.001,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.999,
+            "ask": null,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        },
+        "-0.2%": {
+          "model_probability": 0.06639988599933128,
+          "yes": {
+            "bid": null,
+            "ask": 0.009,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.991,
+            "ask": null,
+            "bid_size": 235.84,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.009,
+            "bid_size": null,
+            "ask_size": null,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.991,
+            "ask": null,
+            "bid_size": 235.84,
+            "ask_size": null,
+            "source": "reported top of book"
+          }
+        },
+        "-0.1%": {
+          "model_probability": 0.13125756276481293,
+          "yes": {
+            "bid": 0.014,
+            "ask": 0.089,
+            "bid_size": 40.44,
+            "ask_size": 37.6,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.911,
+            "ask": 0.986,
+            "bid_size": 37.6,
+            "ask_size": 10.15,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": 0.017,
+            "ask": 0.089,
+            "bid_size": 110.0,
+            "ask_size": 37.6,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.911,
+            "ask": 0.983,
+            "bid_size": 37.6,
+            "ask_size": 110.0,
+            "source": "reported top of book"
+          }
+        },
+        "0.0%": {
+          "model_probability": 0.19398664778467967,
+          "yes": {
+            "bid": 0.26,
+            "ask": 0.27,
+            "bid_size": 50.0,
+            "ask_size": 10.0,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.73,
+            "ask": 0.74,
+            "bid_size": 10.0,
+            "ask_size": 50.0,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": 0.26,
+            "ask": 0.27,
+            "bid_size": 50.0,
+            "ask_size": 10.0,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.73,
+            "ask": 0.74,
+            "bid_size": 10.0,
+            "ask_size": 50.0,
+            "source": "reported top of book"
+          }
+        },
+        "\u22650.1%": {
+          "model_probability": 0.5743842079067367,
+          "yes": {
+            "bid": 0.65,
+            "ask": 0.68,
+            "bid_size": 130.0,
+            "ask_size": 50.0,
+            "source": "reported top of book"
+          },
+          "no": {
+            "bid": 0.32,
+            "ask": 0.35,
+            "bid_size": 50.0,
+            "ask_size": 130.0,
+            "source": "reported top of book"
+          },
+          "yes_30s": {
+            "bid": 0.65,
+            "ask": 0.68,
+            "bid_size": 130.0,
+            "ask_size": 50.0,
+            "source": "reported top of book"
+          },
+          "no_30s": {
+            "bid": 0.32,
+            "ask": 0.35,
+            "bid_size": 50.0,
+            "ask_size": 130.0,
+            "source": "reported top of book"
+          }
+        }
+      },
+      "recorded_messages": 34046,
+      "opening_state": false,
+      "quoted_tokens_at_signal": 18,
+      "tokens_with_size_at_signal": 8,
+      "model_score": {
+        "log_loss": 0.5544567548246456,
+        "brier": 0.24110026787897493
+      },
+      "market_midpoint_score": {
+        "log_loss": 0.39640160195481755,
+        "brier": 0.18170621223483313
+      },
+      "trade": {
+        "side": "No",
+        "bucket": "\u22650.1%",
+        "token": "8202510833423763855363633150130724676513753004136168494613787531513497147005",
+        "probability": 0.4256157920932633,
+        "ask": 0.35,
+        "signal_size": 130.0,
+        "quantity": 5,
+        "projected_edge": 0.0642407920932633,
+        "fee": 0.011375,
+        "wins": false
+      },
+      "simulation_status": "simulated fill",
+      "pnl_usdc": -1.806875,
+      "cost_usdc": 1.806875
+    },
+    {
+      "release": "2026-09-11",
+      "target_month": "2026-08",
+      "slug": "august-inflation-us-monthly-1786474662954",
+      "nowcast": 0.359180537639179,
+      "vintage": "2026-09-10",
+      "official": {
+        "url": "https://www.bls.gov/news.release/archives/cpi_09112026.htm",
+        "headline": 0.4
+      },
+      "fed_actual": 0.396018184385816,
+      "settled": "0.4%",
+      "model_mean": 0.3477625480698675,
+      "model_sd": 0.16862767270245638,
+      "quotes_source": "https://dl.pendulumflow.com/v3.1/2026-09-11/12/2026-09-11T12.economy.parquet",
+      "train_releases": 60,
+      "buckets": {
+        "\u2264-0.3%": {
+          "model_probability": 0.00019640616796590127,
+          "yes": {
+            "bid": null,
+            "ask": 0.002,
+            "bid_size": null,
+            "ask_size": 626.89,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.998,
+            "ask": null,
+            "bid_size": 626.89,
+            "ask_size": null,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.002,
+            "bid_size": null,
+            "ask_size": 626.89,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.998,
+            "ask": null,
+            "bid_size": 626.89,
+            "ask_size": null,
+            "source": "snapshot and deltas"
+          }
+        },
+        "-0.2%": {
+          "model_probability": 0.0013830072878804334,
+          "yes": {
+            "bid": null,
+            "ask": 0.002,
+            "bid_size": null,
+            "ask_size": 25.1,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.998,
+            "ask": null,
+            "bid_size": 25.1,
+            "ask_size": null,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.002,
+            "bid_size": null,
+            "ask_size": 25.1,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.998,
+            "ask": null,
+            "bid_size": 25.1,
+            "ask_size": null,
+            "source": "snapshot and deltas"
+          }
+        },
+        "-0.1%": {
+          "model_probability": 0.007587127080750267,
+          "yes": {
+            "bid": null,
+            "ask": 0.002,
+            "bid_size": null,
+            "ask_size": 44.02,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.998,
+            "ask": null,
+            "bid_size": 44.02,
+            "ask_size": null,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.002,
+            "bid_size": null,
+            "ask_size": 44.02,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.998,
+            "ask": null,
+            "bid_size": 44.02,
+            "ask_size": null,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.0%": {
+          "model_probability": 0.029548261453352487,
+          "yes": {
+            "bid": null,
+            "ask": 0.004,
+            "bid_size": null,
+            "ask_size": 50.0,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.996,
+            "ask": null,
+            "bid_size": 50.0,
+            "ask_size": null,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.007,
+            "bid_size": null,
+            "ask_size": 100.0,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.993,
+            "ask": null,
+            "bid_size": 100.0,
+            "ask_size": null,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.1%": {
+          "model_probability": 0.0817279484021422,
+          "yes": {
+            "bid": null,
+            "ask": 0.065,
+            "bid_size": null,
+            "ask_size": 72.96,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.935,
+            "ask": null,
+            "bid_size": 72.96,
+            "ask_size": null,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.063,
+            "bid_size": null,
+            "ask_size": 72.96,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.937,
+            "ask": null,
+            "bid_size": 72.96,
+            "ask_size": null,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.2%": {
+          "model_probability": 0.16059755006644316,
+          "yes": {
+            "bid": 0.026,
+            "ask": 0.059,
+            "bid_size": 538.95,
+            "ask_size": 220.01,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.941,
+            "ask": 0.974,
+            "bid_size": 220.01,
+            "ask_size": 538.95,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.024,
+            "ask": 0.059,
+            "bid_size": 538.95,
+            "ask_size": 170.01,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.941,
+            "ask": 0.976,
+            "bid_size": 170.01,
+            "ask_size": 538.95,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.3%": {
+          "model_probability": 0.2242529469075022,
+          "yes": {
+            "bid": 0.31,
+            "ask": 0.36,
+            "bid_size": 53.0,
+            "ask_size": 5.01,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.64,
+            "ask": 0.69,
+            "bid_size": 5.01,
+            "ask_size": 53.0,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.31,
+            "ask": 0.37,
+            "bid_size": 53.0,
+            "ask_size": 5.01,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.63,
+            "ask": 0.69,
+            "bid_size": 5.01,
+            "ask_size": 53.0,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.4%": {
+          "model_probability": 0.22254600854305517,
+          "yes": {
+            "bid": 0.5,
+            "ask": 0.54,
+            "bid_size": 86.52,
+            "ask_size": 39.8,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.46,
+            "ask": 0.5,
+            "bid_size": 39.8,
+            "ask_size": 86.52,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.5,
+            "ask": 0.53,
+            "bid_size": 41.52,
+            "ask_size": 51.69,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.47,
+            "ask": 0.5,
+            "bid_size": 51.69,
+            "ask_size": 41.52,
+            "source": "snapshot and deltas"
+          }
+        },
+        "\u22650.5%": {
+          "model_probability": 0.2721607440909082,
+          "yes": {
+            "bid": 0.09,
+            "ask": 0.16,
+            "bid_size": 35.0,
+            "ask_size": 46.22,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.84,
+            "ask": 0.91,
+            "bid_size": 46.22,
+            "ask_size": 35.0,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.07,
+            "ask": 0.15,
+            "bid_size": 60.2,
+            "ask_size": 46.22,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.85,
+            "ask": 0.93,
+            "bid_size": 46.22,
+            "ask_size": 60.2,
+            "source": "snapshot and deltas"
+          }
+        }
+      },
+      "recorded_messages": 10326,
+      "opening_state": true,
+      "quoted_tokens_at_signal": 18,
+      "tokens_with_size_at_signal": 13,
+      "model_score": {
+        "log_loss": 1.502621418783086,
+        "brier": 0.7621992098273142
+      },
+      "market_midpoint_score": {
+        "log_loss": 0.7121953755306398,
+        "brier": 0.3758628515485938
+      },
+      "trade": {
+        "side": "No",
+        "bucket": "0.4%",
+        "token": "59533291979005451027301161253701619382906657645157548326972285410455577606339",
+        "probability": 0.7774539914569448,
+        "ask": 0.5,
+        "signal_size": 86.52,
+        "quantity": 5,
+        "projected_edge": 0.2649539914569448,
+        "fee": 0.0125,
+        "wins": false
+      },
+      "simulation_status": "simulated fill",
+      "pnl_usdc": -2.5625,
+      "cost_usdc": 2.5625
+    },
+    {
+      "release": "2026-10-14",
+      "target_month": "2026-09",
+      "slug": "september-inflation-us-monthly",
+      "nowcast": 0.530663236714369,
+      "vintage": "2026-10-13",
+      "official": {
+        "url": "https://www.bls.gov/news.release/archives/cpi_10142026.htm",
+        "headline": 0.6
+      },
+      "fed_actual": 0.648548024577189,
+      "settled": "0.6%",
+      "model_mean": 0.5184938458032702,
+      "model_sd": 0.16830484124092254,
+      "quotes_source": "https://dl.pendulumflow.com/v3.1/2026-10-14/12/2026-10-14T12.economy.parquet",
+      "train_releases": 60,
+      "buckets": {
+        "\u22640.0%": {
+          "model_probability": 0.002687940268605471,
+          "yes": {
+            "bid": 0.004,
+            "ask": 0.011,
+            "bid_size": 160.22,
+            "ask_size": 79.0,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.989,
+            "ask": 0.996,
+            "bid_size": 79.0,
+            "ask_size": 160.22,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.004,
+            "ask": 0.011,
+            "bid_size": 160.22,
+            "ask_size": 79.0,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.989,
+            "ask": 0.996,
+            "bid_size": 79.0,
+            "ask_size": 160.22,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.1%": {
+          "model_probability": 0.01159439063798845,
+          "yes": {
+            "bid": 0.003,
+            "ask": 0.006,
+            "bid_size": 185.74,
+            "ask_size": 43.04,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.994,
+            "ask": 0.997,
+            "bid_size": 43.04,
+            "ask_size": 185.74,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.003,
+            "ask": 0.006,
+            "bid_size": 185.74,
+            "ask_size": 43.04,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.994,
+            "ask": 0.997,
+            "bid_size": 43.04,
+            "ask_size": 185.74,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.2%": {
+          "model_probability": 0.04104215594167704,
+          "yes": {
+            "bid": 0.001,
+            "ask": 0.023,
+            "bid_size": 147.06,
+            "ask_size": 32.37,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.977,
+            "ask": 0.999,
+            "bid_size": 32.37,
+            "ask_size": 147.06,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.001,
+            "ask": 0.023,
+            "bid_size": 147.06,
+            "ask_size": 32.37,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.977,
+            "ask": 0.999,
+            "bid_size": 32.37,
+            "ask_size": 147.06,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.3%": {
+          "model_probability": 0.10305918908579698,
+          "yes": {
+            "bid": 0.001,
+            "ask": 0.009,
+            "bid_size": 96.43,
+            "ask_size": 62.85,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.991,
+            "ask": 0.999,
+            "bid_size": 62.85,
+            "ask_size": 96.43,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.001,
+            "ask": 0.009,
+            "bid_size": 96.43,
+            "ask_size": 62.85,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.991,
+            "ask": 0.999,
+            "bid_size": 62.85,
+            "ask_size": 96.43,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.4%": {
+          "model_probability": 0.1836338999428772,
+          "yes": {
+            "bid": 0.026,
+            "ask": 0.082,
+            "bid_size": 10.0,
+            "ask_size": 70.0,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.918,
+            "ask": 0.974,
+            "bid_size": 70.0,
+            "ask_size": 10.0,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.026,
+            "ask": 0.081,
+            "bid_size": 10.0,
+            "ask_size": 50.0,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.919,
+            "ask": 0.974,
+            "bid_size": 50.0,
+            "ask_size": 10.0,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.5%": {
+          "model_probability": 0.23222931896659393,
+          "yes": {
+            "bid": 0.27,
+            "ask": 0.3,
+            "bid_size": 17.06,
+            "ask_size": 132.6,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.7,
+            "ask": 0.73,
+            "bid_size": 132.6,
+            "ask_size": 17.06,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.27,
+            "ask": 0.3,
+            "bid_size": 37.06,
+            "ask_size": 88.4,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.7,
+            "ask": 0.73,
+            "bid_size": 88.4,
+            "ask_size": 37.06,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.6%": {
+          "model_probability": 0.2084568077546589,
+          "yes": {
+            "bid": 0.55,
+            "ask": 0.58,
+            "bid_size": 69.0,
+            "ask_size": 70.0,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.42,
+            "ask": 0.45,
+            "bid_size": 70.0,
+            "ask_size": 69.0,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.55,
+            "ask": 0.58,
+            "bid_size": 49.0,
+            "ask_size": 50.0,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.42,
+            "ask": 0.45,
+            "bid_size": 50.0,
+            "ask_size": 49.0,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.7%": {
+          "model_probability": 0.1328106730802856,
+          "yes": {
+            "bid": 0.07,
+            "ask": 0.09,
+            "bid_size": 72.9,
+            "ask_size": 56.89,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.91,
+            "ask": 0.93,
+            "bid_size": 56.89,
+            "ask_size": 72.9,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.07,
+            "ask": 0.09,
+            "bid_size": 72.9,
+            "ask_size": 56.89,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.91,
+            "ask": 0.93,
+            "bid_size": 56.89,
+            "ask_size": 72.9,
+            "source": "snapshot and deltas"
+          }
+        },
+        "\u22650.8%": {
+          "model_probability": 0.0844856243215164,
+          "yes": {
+            "bid": 0.029,
+            "ask": 0.058,
+            "bid_size": 30.0,
+            "ask_size": 20.0,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.942,
+            "ask": 0.971,
+            "bid_size": 20.0,
+            "ask_size": 30.0,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.029,
+            "ask": 0.057,
+            "bid_size": 30.0,
+            "ask_size": 9.7,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.943,
+            "ask": 0.971,
+            "bid_size": 9.7,
+            "ask_size": 30.0,
+            "source": "snapshot and deltas"
+          }
+        }
+      },
+      "recorded_messages": 7841,
+      "opening_state": true,
+      "quoted_tokens_at_signal": 18,
+      "tokens_with_size_at_signal": 18,
+      "model_score": {
+        "log_loss": 1.5680234162552624,
+        "brier": 0.7514162965234155
+      },
+      "market_midpoint_score": {
+        "log_loss": 0.6258911059096706,
+        "brier": 0.2994564780395135
+      },
+      "trade": {
+        "side": "No",
+        "bucket": "0.6%",
+        "token": "101771748519908127471654808815545992278774268641251315976716661729018530390513",
+        "probability": 0.7915431922453411,
+        "ask": 0.45,
+        "signal_size": 69.0,
+        "quantity": 5,
+        "projected_edge": 0.32916819224534105,
+        "fee": 0.012375000000000002,
+        "wins": false
+      },
+      "simulation_status": "simulated fill",
+      "pnl_usdc": -2.311875,
+      "cost_usdc": 2.311875
+    },
+    {
+      "release": "2026-11-10",
+      "target_month": "2026-10",
+      "slug": "october-inflation-us-monthly",
+      "nowcast": 0.242106165709167,
+      "vintage": "2026-11-09",
+      "official": {
+        "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+        "headline": 0.4
+      },
+      "fed_actual": 0.350284569042936,
+      "settled": "0.4%",
+      "model_mean": 0.2340809372281465,
+      "model_sd": 0.16839639431529715,
+      "quotes_source": "https://dl.pendulumflow.com/v3.1/2026-11-10/13/2026-11-10T13.economy.parquet",
+      "train_releases": 60,
+      "buckets": {
+        "\u22640.1%": {
+          "model_probability": 0.3087827360163744,
+          "yes": {
+            "bid": 0.022,
+            "ask": 0.181,
+            "bid_size": 21.0,
+            "ask_size": 202.02,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.819,
+            "ask": 0.978,
+            "bid_size": 202.02,
+            "ask_size": 21.0,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.022,
+            "ask": 0.168,
+            "bid_size": 21.0,
+            "ask_size": 21.0,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.832,
+            "ask": 0.978,
+            "bid_size": 21.0,
+            "ask_size": 21.0,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.2%": {
+          "model_probability": 0.2288744886831947,
+          "yes": {
+            "bid": 0.38,
+            "ask": 0.88,
+            "bid_size": 20.0,
+            "ask_size": 40.0,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.12,
+            "ask": 0.62,
+            "bid_size": 40.0,
+            "ask_size": 20.0,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.38,
+            "ask": 0.87,
+            "bid_size": 20.0,
+            "ask_size": 30.0,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.13,
+            "ask": 0.62,
+            "bid_size": 30.0,
+            "ask_size": 20.0,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.3%": {
+          "model_probability": 0.21673293874902655,
+          "yes": {
+            "bid": 0.11,
+            "ask": 0.5,
+            "bid_size": 30.0,
+            "ask_size": 20.0,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.5,
+            "ask": 0.89,
+            "bid_size": 20.0,
+            "ask_size": 30.0,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.11,
+            "ask": 0.5,
+            "bid_size": 30.0,
+            "ask_size": 20.0,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.5,
+            "ask": 0.89,
+            "bid_size": 20.0,
+            "ask_size": 30.0,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.4%": {
+          "model_probability": 0.14572484422983512,
+          "yes": {
+            "bid": 0.022,
+            "ask": 0.273,
+            "bid_size": 6.0,
+            "ask_size": 38.0,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.727,
+            "ask": 0.978,
+            "bid_size": 38.0,
+            "ask_size": 6.0,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.022,
+            "ask": 0.273,
+            "bid_size": 6.0,
+            "ask_size": 38.0,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.727,
+            "ask": 0.978,
+            "bid_size": 38.0,
+            "ask_size": 6.0,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.5%": {
+          "model_probability": 0.0695603803473549,
+          "yes": {
+            "bid": 0.005,
+            "ask": 0.028,
+            "bid_size": 77.46,
+            "ask_size": 50.0,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.972,
+            "ask": 0.995,
+            "bid_size": 50.0,
+            "ask_size": 77.46,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.005,
+            "ask": 0.028,
+            "bid_size": 77.46,
+            "ask_size": 50.0,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.972,
+            "ask": 0.995,
+            "bid_size": 50.0,
+            "ask_size": 77.46,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.6%": {
+          "model_probability": 0.02356671262012633,
+          "yes": {
+            "bid": 0.003,
+            "ask": 0.049,
+            "bid_size": 80.0,
+            "ask_size": 50.0,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.951,
+            "ask": 0.997,
+            "bid_size": 50.0,
+            "ask_size": 80.0,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": 0.003,
+            "ask": 0.049,
+            "bid_size": 80.0,
+            "ask_size": 50.0,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.951,
+            "ask": 0.997,
+            "bid_size": 50.0,
+            "ask_size": 80.0,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.7%": {
+          "model_probability": 0.0056648749806959,
+          "yes": {
+            "bid": null,
+            "ask": 0.002,
+            "bid_size": null,
+            "ask_size": 51.25,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.998,
+            "ask": null,
+            "bid_size": 51.25,
+            "ask_size": null,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.002,
+            "bid_size": null,
+            "ask_size": 51.25,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.998,
+            "ask": null,
+            "bid_size": 51.25,
+            "ask_size": null,
+            "source": "snapshot and deltas"
+          }
+        },
+        "0.8%": {
+          "model_probability": 0.0009657080243885563,
+          "yes": {
+            "bid": null,
+            "ask": 0.002,
+            "bid_size": null,
+            "ask_size": 100.1,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.998,
+            "ask": null,
+            "bid_size": 100.1,
+            "ask_size": null,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.002,
+            "bid_size": null,
+            "ask_size": 100.1,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.998,
+            "ask": null,
+            "bid_size": 100.1,
+            "ask_size": null,
+            "source": "snapshot and deltas"
+          }
+        },
+        "\u22650.9%": {
+          "model_probability": 0.00012731634900353672,
+          "yes": {
+            "bid": null,
+            "ask": 0.002,
+            "bid_size": null,
+            "ask_size": 100.1,
+            "source": "snapshot and deltas"
+          },
+          "no": {
+            "bid": 0.998,
+            "ask": null,
+            "bid_size": 100.1,
+            "ask_size": null,
+            "source": "snapshot and deltas"
+          },
+          "yes_30s": {
+            "bid": null,
+            "ask": 0.002,
+            "bid_size": null,
+            "ask_size": 100.1,
+            "source": "snapshot and deltas"
+          },
+          "no_30s": {
+            "bid": 0.998,
+            "ask": null,
+            "bid_size": 100.1,
+            "ask_size": null,
+            "source": "snapshot and deltas"
+          }
+        }
+      },
+      "recorded_messages": 11946,
+      "opening_state": true,
+      "quoted_tokens_at_signal": 18,
+      "tokens_with_size_at_signal": 15,
+      "model_score": {
+        "log_loss": 1.9260350639834325,
+        "brier": 0.9299165942044568
+      },
+      "market_midpoint_score": {
+        "log_loss": 2.1205346858763723,
+        "brier": 1.1059968270196492
+      },
+      "trade": {
+        "side": "No",
+        "bucket": "0.2%",
+        "token": "112028572985991618407422053225277083529611996192901183721119211086442343501547",
+        "probability": 0.7711255113168053,
+        "ask": 0.62,
+        "signal_size": 20.0,
+        "quantity": 5,
+        "projected_edge": 0.13934551131680528,
+        "fee": 0.01178,
+        "wins": true
+      },
+      "simulation_status": "simulated fill",
+      "pnl_usdc": 1.8411,
+      "cost_usdc": 3.1589
+    }
+  ],
+  "protocol": {
+    "decision_et": "08:20:00 on BLS release day",
+    "confirmation_et": "08:20:30",
+    "forecast": "latest Cleveland Fed vintage before release; 60 earlier released residuals, normal errors",
+    "execution": "largest edge at least 1 cent after fees, maximum one five-share order per release, require sufficient depth at unchanged or better ask after 30 seconds; original limit booked as simulated cost",
+    "fees": "5% coefficient fee-enabled buckets; March conservative; 0 when market was exempt",
+    "reference": "normalized Yes midpoints, only complete panels; known empty bid/ask uses 0/1, respectively; P&L based on asks",
+    "quote_limit": "historical displayed depth; no claim of actual fill. Without a full starting snapshot, a top-of-book quote is taken from the feed and size is only used if observed at that exact price.",
+    "forecast_source": "https://www.clevelandfed.org/-/media/files/webcharts/inflationnowcasting/nowcast_month.json?sc_lang=en"
+  }
+}

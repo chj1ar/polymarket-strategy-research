@@ -1,0 +1,340 @@
+{
+  "temp-mdwhigh-2026-11-09": {
+    "counts": {
+      "qualifying_states": 30,
+      "fresh_qualifying_states": 30,
+      "passed_one_second": 9,
+      "fresh_passed_one_second": 9
+    },
+    "first_pass": {
+      "at": "2026-11-09T11:42:46.109778193Z",
+      "floor_margin": 0.277,
+      "legs": [
+        {
+          "slug": "tc-temp-mdwhigh-2026-11-09-gte60lt61f",
+          "limit": 0.42,
+          "entry_cost": 4.251
+        },
+        {
+          "slug": "tc-temp-mdwhigh-2026-11-09-gte62lt63f",
+          "limit": 0.7,
+          "entry_cost": 7.045
+        },
+        {
+          "slug": "tc-temp-mdwhigh-2026-11-09-gte58lt59f",
+          "limit": 0.84,
+          "entry_cost": 8.427
+        }
+      ],
+      "oldest_book_seconds": 41.150764409,
+      "after_one_second": {
+        "at": "2026-11-09T11:42:47.109778193Z",
+        "limit_depth_available": [
+          true,
+          true,
+          true
+        ],
+        "repriced_margin": 0.277,
+        "oldest_book_seconds": 0.902211179,
+        "incomplete_fill_scenarios": [
+          {
+            "filled_legs": [
+              "tc-temp-mdwhigh-2026-11-09-gte60lt61f"
+            ],
+            "unwind_pnl": -0.202,
+            "worst_hold_pnl": -4.251
+          },
+          {
+            "filled_legs": [
+              "tc-temp-mdwhigh-2026-11-09-gte62lt63f"
+            ],
+            "unwind_pnl": -0.19,
+            "worst_hold_pnl": -7.045
+          },
+          {
+            "filled_legs": [
+              "tc-temp-mdwhigh-2026-11-09-gte58lt59f"
+            ],
+            "unwind_pnl": -0.157,
+            "worst_hold_pnl": -8.427
+          },
+          {
+            "filled_legs": [
+              "tc-temp-mdwhigh-2026-11-09-gte60lt61f",
+              "tc-temp-mdwhigh-2026-11-09-gte62lt63f"
+            ],
+            "unwind_pnl": -0.392,
+            "worst_hold_pnl": -1.296
+          },
+          {
+            "filled_legs": [
+              "tc-temp-mdwhigh-2026-11-09-gte60lt61f",
+              "tc-temp-mdwhigh-2026-11-09-gte58lt59f"
+            ],
+            "unwind_pnl": -0.359,
+            "worst_hold_pnl": -2.678
+          },
+          {
+            "filled_legs": [
+              "tc-temp-mdwhigh-2026-11-09-gte62lt63f",
+              "tc-temp-mdwhigh-2026-11-09-gte58lt59f"
+            ],
+            "unwind_pnl": -0.347,
+            "worst_hold_pnl": -5.472
+          }
+        ]
+      }
+    },
+    "first_fresh_pass": {
+      "at": "2026-11-09T11:42:46.109778193Z",
+      "floor_margin": 0.277,
+      "legs": [
+        {
+          "slug": "tc-temp-mdwhigh-2026-11-09-gte60lt61f",
+          "limit": 0.42,
+          "entry_cost": 4.251
+        },
+        {
+          "slug": "tc-temp-mdwhigh-2026-11-09-gte62lt63f",
+          "limit": 0.7,
+          "entry_cost": 7.045
+        },
+        {
+          "slug": "tc-temp-mdwhigh-2026-11-09-gte58lt59f",
+          "limit": 0.84,
+          "entry_cost": 8.427
+        }
+      ],
+      "oldest_book_seconds": 41.150764409,
+      "after_one_second": {
+        "at": "2026-11-09T11:42:47.109778193Z",
+        "limit_depth_available": [
+          true,
+          true,
+          true
+        ],
+        "repriced_margin": 0.277,
+        "oldest_book_seconds": 0.902211179,
+        "incomplete_fill_scenarios": [
+          {
+            "filled_legs": [
+              "tc-temp-mdwhigh-2026-11-09-gte60lt61f"
+            ],
+            "unwind_pnl": -0.202,
+            "worst_hold_pnl": -4.251
+          },
+          {
+            "filled_legs": [
+              "tc-temp-mdwhigh-2026-11-09-gte62lt63f"
+            ],
+            "unwind_pnl": -0.19,
+            "worst_hold_pnl": -7.045
+          },
+          {
+            "filled_legs": [
+              "tc-temp-mdwhigh-2026-11-09-gte58lt59f"
+            ],
+            "unwind_pnl": -0.157,
+            "worst_hold_pnl": -8.427
+          },
+          {
+            "filled_legs": [
+              "tc-temp-mdwhigh-2026-11-09-gte60lt61f",
+              "tc-temp-mdwhigh-2026-11-09-gte62lt63f"
+            ],
+            "unwind_pnl": -0.392,
+            "worst_hold_pnl": -1.296
+          },
+          {
+            "filled_legs": [
+              "tc-temp-mdwhigh-2026-11-09-gte60lt61f",
+              "tc-temp-mdwhigh-2026-11-09-gte58lt59f"
+            ],
+            "unwind_pnl": -0.359,
+            "worst_hold_pnl": -2.678
+          },
+          {
+            "filled_legs": [
+              "tc-temp-mdwhigh-2026-11-09-gte62lt63f",
+              "tc-temp-mdwhigh-2026-11-09-gte58lt59f"
+            ],
+            "unwind_pnl": -0.347,
+            "worst_hold_pnl": -5.472
+          }
+        ]
+      }
+    }
+  },
+  "temp-miahigh-2026-11-10": {
+    "counts": {
+      "qualifying_states": 56,
+      "fresh_qualifying_states": 54,
+      "passed_one_second": 56,
+      "fresh_passed_one_second": 54
+    },
+    "first_pass": {
+      "at": "2026-11-10T08:41:22.288734358Z",
+      "floor_margin": 0.28,
+      "legs": [
+        {
+          "slug": "tc-temp-miahigh-2026-11-10-gte85lt86f",
+          "limit": 0.4,
+          "entry_cost": 4.051
+        },
+        {
+          "slug": "tc-temp-miahigh-2026-11-10-gte83lt84f",
+          "limit": 0.71,
+          "entry_cost": 7.142
+        },
+        {
+          "slug": "tc-temp-miahigh-2026-11-10-gte87f",
+          "limit": 0.85,
+          "entry_cost": 8.527
+        }
+      ],
+      "oldest_book_seconds": 247.796990555,
+      "after_one_second": {
+        "at": "2026-11-10T08:41:23.288734358Z",
+        "limit_depth_available": [
+          true,
+          true,
+          true
+        ],
+        "repriced_margin": 0.28,
+        "oldest_book_seconds": 0.319821259,
+        "incomplete_fill_scenarios": [
+          {
+            "filled_legs": [
+              "tc-temp-miahigh-2026-11-10-gte85lt86f"
+            ],
+            "unwind_pnl": -0.996,
+            "worst_hold_pnl": -4.051
+          },
+          {
+            "filled_legs": [
+              "tc-temp-miahigh-2026-11-10-gte83lt84f"
+            ],
+            "unwind_pnl": -0.287,
+            "worst_hold_pnl": -7.142
+          },
+          {
+            "filled_legs": [
+              "tc-temp-miahigh-2026-11-10-gte87f"
+            ],
+            "unwind_pnl": -0.154,
+            "worst_hold_pnl": -8.527
+          },
+          {
+            "filled_legs": [
+              "tc-temp-miahigh-2026-11-10-gte85lt86f",
+              "tc-temp-miahigh-2026-11-10-gte83lt84f"
+            ],
+            "unwind_pnl": -1.283,
+            "worst_hold_pnl": -1.193
+          },
+          {
+            "filled_legs": [
+              "tc-temp-miahigh-2026-11-10-gte85lt86f",
+              "tc-temp-miahigh-2026-11-10-gte87f"
+            ],
+            "unwind_pnl": -1.15,
+            "worst_hold_pnl": -2.578
+          },
+          {
+            "filled_legs": [
+              "tc-temp-miahigh-2026-11-10-gte83lt84f",
+              "tc-temp-miahigh-2026-11-10-gte87f"
+            ],
+            "unwind_pnl": -0.441,
+            "worst_hold_pnl": -5.669
+          }
+        ]
+      }
+    },
+    "first_fresh_pass": {
+      "at": "2026-11-10T08:41:22.634769970Z",
+      "floor_margin": 0.28,
+      "legs": [
+        {
+          "slug": "tc-temp-miahigh-2026-11-10-gte85lt86f",
+          "limit": 0.4,
+          "entry_cost": 4.051
+        },
+        {
+          "slug": "tc-temp-miahigh-2026-11-10-gte83lt84f",
+          "limit": 0.71,
+          "entry_cost": 7.142
+        },
+        {
+          "slug": "tc-temp-miahigh-2026-11-10-gte87f",
+          "limit": 0.85,
+          "entry_cost": 8.527
+        }
+      ],
+      "oldest_book_seconds": 0.46995781,
+      "after_one_second": {
+        "at": "2026-11-10T08:41:23.634769970Z",
+        "limit_depth_available": [
+          true,
+          true,
+          true
+        ],
+        "repriced_margin": 0.28,
+        "oldest_book_seconds": 0.355113553,
+        "incomplete_fill_scenarios": [
+          {
+            "filled_legs": [
+              "tc-temp-miahigh-2026-11-10-gte85lt86f"
+            ],
+            "unwind_pnl": -0.896,
+            "worst_hold_pnl": -4.051
+          },
+          {
+            "filled_legs": [
+              "tc-temp-miahigh-2026-11-10-gte83lt84f"
+            ],
+            "unwind_pnl": -0.287,
+            "worst_hold_pnl": -7.142
+          },
+          {
+            "filled_legs": [
+              "tc-temp-miahigh-2026-11-10-gte87f"
+            ],
+            "unwind_pnl": -0.154,
+            "worst_hold_pnl": -8.527
+          },
+          {
+            "filled_legs": [
+              "tc-temp-miahigh-2026-11-10-gte85lt86f",
+              "tc-temp-miahigh-2026-11-10-gte83lt84f"
+            ],
+            "unwind_pnl": -1.183,
+            "worst_hold_pnl": -1.193
+          },
+          {
+            "filled_legs": [
+              "tc-temp-miahigh-2026-11-10-gte85lt86f",
+              "tc-temp-miahigh-2026-11-10-gte87f"
+            ],
+            "unwind_pnl": -1.05,
+            "worst_hold_pnl": -2.578
+          },
+          {
+            "filled_legs": [
+              "tc-temp-miahigh-2026-11-10-gte83lt84f",
+              "tc-temp-miahigh-2026-11-10-gte87f"
+            ],
+            "unwind_pnl": -0.441,
+            "worst_hold_pnl": -5.669
+          }
+        ]
+      }
+    }
+  },
+  "temp-sfohigh-2026-11-11": {
+    "counts": {
+      "qualifying_states": 2,
+      "fresh_qualifying_states": 2
+    }
+  }
+}

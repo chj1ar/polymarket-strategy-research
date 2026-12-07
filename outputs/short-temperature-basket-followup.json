@@ -1,0 +1,2968 @@
+[
+  {
+    "event": "temp-laxhigh-2026-08-04",
+    "stamp": 1785876900,
+    "legs": [
+      {
+        "slug": "tc-temp-laxhigh-2026-08-04-gte77lt78f",
+        "no_limit": 0.09,
+        "entry_cost": 0.95,
+        "qualifying_prints": [
+          {
+            "offset_s": 7.1213390827178955,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 7.3166069984436035,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 18.1629478931427,
+            "yes_print": 0.91,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 18.358793020248413,
+            "yes_print": 0.91,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 24.004721879959106,
+            "yes_print": 0.91,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 24.18709897994995,
+            "yes_print": 0.91,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 71.04329204559326,
+            "yes_print": 0.91,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 81.29949712753296,
+            "yes_print": 0.92,
+            "quantity": 5.0
+          },
+          {
+            "offset_s": 84.42621207237244,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 84.6867151260376,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 87.68444204330444,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 87.8761579990387,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 91.80387592315674,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 92.03955602645874,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 94.96314311027527,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 95.17369318008423,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 97.16624689102173,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 97.4252769947052,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 99.36218094825745,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 99.58744978904724,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 103.30825304985046,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 103.58941006660461,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 105.28657603263855,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 105.49000000953674,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 107.37774515151978,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 107.5672299861908,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 109.14497113227844,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 109.31948208808899,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 111.42700600624084,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 112.2661759853363,
+            "yes_print": 0.92,
+            "quantity": 1.0
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -65.0,
+            "yes_bid": 0.91,
+            "yes_ask": 0.93
+          },
+          {
+            "offset_s": 59.0,
+            "yes_bid": 0.91,
+            "yes_ask": 0.93
+          },
+          {
+            "offset_s": 186.0,
+            "yes_bid": 0.92,
+            "yes_ask": 0.94
+          }
+        ],
+        "next_no_sell_price": 0.06999999999999995
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-08-04-gte79lt80f",
+        "no_limit": 0.89,
+        "entry_cost": 8.96,
+        "qualifying_prints": [
+          {
+            "offset_s": 7.1466639041900635,
+            "yes_print": 0.11,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 7.315551996231079,
+            "yes_print": 0.11,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 15.573278903961182,
+            "yes_print": 0.11,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 15.62176513671875,
+            "yes_print": 0.11,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 18.167121171951294,
+            "yes_print": 0.11,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 18.38591504096985,
+            "yes_print": 0.11,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 23.968652963638306,
+            "yes_print": 0.11,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 24.186379194259644,
+            "yes_print": 0.11,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 29.724502086639404,
+            "yes_print": 0.11,
+            "quantity": 4.0
+          },
+          {
+            "offset_s": 29.80445384979248,
+            "yes_print": 0.11,
+            "quantity": 1.0
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -65.0,
+            "yes_bid": 0.11,
+            "yes_ask": 0.12
+          },
+          {
+            "offset_s": 59.0,
+            "yes_bid": 0.1,
+            "yes_ask": 0.11
+          },
+          {
+            "offset_s": 186.0,
+            "yes_bid": 0.1,
+            "yes_ask": 0.11
+          }
+        ],
+        "next_no_sell_price": 0.89
+      }
+    ],
+    "leg_count": 2,
+    "full_basket_floor_pnl": 0.09,
+    "cheapest_first_max_loss_if_stopped_before_completion": 0.95,
+    "first_leg_next_quote_unwind_pnl": -0.29,
+    "first_qualifying_print_span_s": 0.025325
+  },
+  {
+    "event": "temp-mdwhigh-2026-08-05",
+    "stamp": 1785961200,
+    "legs": [
+      {
+        "slug": "tc-temp-mdwhigh-2026-08-05-gte83lt84f",
+        "no_limit": 0.04,
+        "entry_cost": 0.42,
+        "qualifying_prints": [
+          {
+            "offset_s": 1.1427090167999268,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 1.3887410163879395,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 3.828463077545166,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 4.010299921035767,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 6.283793926239014,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 6.455183029174805,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 13.561529159545898,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 13.767931938171387,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 16.622740030288696,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 16.808449029922485,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 20.791944980621338,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 20.973825931549072,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 23.52955198287964,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 23.780443906784058,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 25.70049500465393,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 25.876829862594604,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 28.371320009231567,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 28.529129028320312,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 30.55816411972046,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 30.715368032455444,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 32.709660053253174,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 32.864394187927246,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 34.9617760181427,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 35.144941091537476,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 37.025949001312256,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 37.26142597198486,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 74.3082389831543,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 74.4499568939209,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 77.661052942276,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 77.91355919837952,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 80.79994797706604,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 80.94606709480286,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 83.14218401908875,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 83.39066219329834,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 85.64258003234863,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 85.78122591972351,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 87.97239279747009,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 88.13589906692505,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 90.48029804229736,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 90.63667893409729,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 93.1521270275116,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 93.45195007324219,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 96.05588507652283,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 96.33136010169983,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 98.52593302726746,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 98.77774000167847,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 105.21020197868347,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 105.5613660812378,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 107.82490396499634,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 108.02228808403015,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 110.54473280906677,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 110.71380710601807,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 115.74778699874878,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 115.9380419254303,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 118.18033909797668,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 118.34938502311707,
+            "yes_print": 0.96,
+            "quantity": 1.0
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -60.0,
+            "yes_bid": 0.96,
+            "yes_ask": 0.97
+          },
+          {
+            "offset_s": 64.0,
+            "yes_bid": 0.95,
+            "yes_ask": 0.97
+          },
+          {
+            "offset_s": 191.0,
+            "yes_bid": 0.96,
+            "yes_ask": 0.97
+          }
+        ],
+        "next_no_sell_price": 0.030000000000000027
+      },
+      {
+        "slug": "tc-temp-mdwhigh-2026-08-05-gte85lt86f",
+        "no_limit": 0.95,
+        "entry_cost": 9.53,
+        "qualifying_prints": [
+          {
+            "offset_s": 1.128814935684204,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 1.3965089321136475,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 3.8233859539031982,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 4.021835803985596,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 6.27110481262207,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 6.476473093032837,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 13.610524892807007,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 13.800796031951904,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 16.605413913726807,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 16.800299882888794,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 20.787853002548218,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 20.964757919311523,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 23.523547887802124,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 23.777364015579224,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 25.70913004875183,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 25.860538959503174,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 28.37046480178833,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 28.527462005615234,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 30.56139302253723,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 30.727967977523804,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 32.698643922805786,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 32.88570189476013,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 34.96552491188049,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 35.12084484100342,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 37.0342960357666,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 37.25709891319275,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 74.29538416862488,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 74.4653058052063,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 77.68932294845581,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 77.9170651435852,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 80.80411100387573,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 80.9444329738617,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 83.13791513442993,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 83.38069009780884,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 85.64151501655579,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 85.7863359451294,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 87.97185492515564,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 88.124263048172,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 90.47942018508911,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 90.65895795822144,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 93.15120911598206,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 93.46054315567017,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 96.05091786384583,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 96.3206729888916,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 98.51978707313538,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 98.7748019695282,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 105.1589150428772,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 105.57368803024292,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 107.79872512817383,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 108.02941107749939,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 110.5501389503479,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 110.71856498718262,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 115.77959299087524,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 115.93128895759583,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 118.17609214782715,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 118.32769298553467,
+            "yes_print": 0.05,
+            "quantity": 1.0
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -60.0,
+            "yes_bid": 0.05,
+            "yes_ask": 0.07
+          },
+          {
+            "offset_s": 64.0,
+            "yes_bid": 0.05,
+            "yes_ask": 0.06
+          },
+          {
+            "offset_s": 191.0,
+            "yes_bid": 0.04,
+            "yes_ask": 0.06
+          }
+        ],
+        "next_no_sell_price": 0.94
+      }
+    ],
+    "leg_count": 2,
+    "full_basket_floor_pnl": 0.05,
+    "cheapest_first_max_loss_if_stopped_before_completion": 0.42,
+    "first_leg_next_quote_unwind_pnl": -0.14,
+    "first_qualifying_print_span_s": 0.013894
+  },
+  {
+    "event": "temp-miahigh-2026-07-14",
+    "stamp": 1784049900,
+    "legs": [
+      {
+        "slug": "tc-temp-miahigh-2026-07-14-gte94lt95f",
+        "no_limit": 0.3,
+        "entry_cost": 3.13,
+        "qualifying_prints": [
+          {
+            "offset_s": 89.6295919418335,
+            "yes_print": 0.7,
+            "quantity": 9.0
+          },
+          {
+            "offset_s": 90.46980118751526,
+            "yes_print": 0.7,
+            "quantity": 5.0
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -46.0,
+            "yes_bid": 0.7,
+            "yes_ask": 0.71
+          },
+          {
+            "offset_s": 77.0,
+            "yes_bid": 0.7,
+            "yes_ask": 0.71
+          },
+          {
+            "offset_s": 201.0,
+            "yes_bid": 0.7,
+            "yes_ask": 0.71
+          }
+        ],
+        "next_no_sell_price": 0.29000000000000004
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-07-14-gte92lt93f",
+        "no_limit": 0.67,
+        "entry_cost": 6.83,
+        "qualifying_prints": [
+          {
+            "offset_s": 83.65896105766296,
+            "yes_print": 0.35,
+            "quantity": 0.57
+          },
+          {
+            "offset_s": 109.41388702392578,
+            "yes_print": 0.34,
+            "quantity": 50.0
+          },
+          {
+            "offset_s": 109.41448307037354,
+            "yes_print": 0.34,
+            "quantity": 15.0
+          },
+          {
+            "offset_s": 109.42274188995361,
+            "yes_print": 0.34,
+            "quantity": 10.0
+          },
+          {
+            "offset_s": 109.43892097473145,
+            "yes_print": 0.34,
+            "quantity": 69.0
+          },
+          {
+            "offset_s": 109.44331407546997,
+            "yes_print": 0.34,
+            "quantity": 25.0
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -46.0,
+            "yes_bid": 0.33,
+            "yes_ask": 0.34
+          },
+          {
+            "offset_s": 77.0,
+            "yes_bid": 0.31,
+            "yes_ask": 0.36
+          },
+          {
+            "offset_s": 201.0,
+            "yes_bid": 0.32,
+            "yes_ask": 0.33
+          }
+        ],
+        "next_no_sell_price": 0.64
+      }
+    ],
+    "leg_count": 2,
+    "full_basket_floor_pnl": 0.04,
+    "cheapest_first_max_loss_if_stopped_before_completion": 3.13,
+    "first_leg_next_quote_unwind_pnl": -0.35,
+    "first_qualifying_print_span_s": 5.970631
+  },
+  {
+    "event": "temp-miahigh-2026-07-15",
+    "stamp": 1784148300,
+    "legs": [
+      {
+        "slug": "tc-temp-miahigh-2026-07-15-gte92lt93f",
+        "no_limit": 0.08,
+        "entry_cost": 0.84,
+        "qualifying_prints": [
+          {
+            "offset_s": 10.494580030441284,
+            "yes_print": 0.92,
+            "quantity": 32.12
+          },
+          {
+            "offset_s": 10.494580030441284,
+            "yes_print": 0.92,
+            "quantity": 49.0
+          },
+          {
+            "offset_s": 27.096467971801758,
+            "yes_print": 0.93,
+            "quantity": 18.0
+          },
+          {
+            "offset_s": 32.06533098220825,
+            "yes_print": 0.93,
+            "quantity": 100.0
+          },
+          {
+            "offset_s": 33.14801502227783,
+            "yes_print": 0.93,
+            "quantity": 22.71
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -7.0,
+            "yes_bid": 0.92,
+            "yes_ask": 0.93
+          },
+          {
+            "offset_s": 117.0,
+            "yes_bid": 0.93,
+            "yes_ask": 0.94
+          }
+        ],
+        "next_no_sell_price": 0.06000000000000005
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-07-15-gte94lt95f",
+        "no_limit": 0.91,
+        "entry_cost": 9.15,
+        "qualifying_prints": [
+          {
+            "offset_s": 31.939865827560425,
+            "yes_print": 0.12,
+            "quantity": 3.0
+          },
+          {
+            "offset_s": 31.939865827560425,
+            "yes_print": 0.12,
+            "quantity": 28.0
+          },
+          {
+            "offset_s": 31.939865827560425,
+            "yes_print": 0.14,
+            "quantity": 193.06
+          },
+          {
+            "offset_s": 31.939865827560425,
+            "yes_print": 0.12,
+            "quantity": 5.0
+          },
+          {
+            "offset_s": 31.939865827560425,
+            "yes_print": 0.14,
+            "quantity": 100.0
+          },
+          {
+            "offset_s": 31.939865827560425,
+            "yes_print": 0.1,
+            "quantity": 3.0
+          },
+          {
+            "offset_s": 31.939865827560425,
+            "yes_print": 0.11,
+            "quantity": 3.0
+          },
+          {
+            "offset_s": 31.939865827560425,
+            "yes_print": 0.13,
+            "quantity": 3.0
+          },
+          {
+            "offset_s": 31.939865827560425,
+            "yes_print": 0.13,
+            "quantity": 9.0
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -7.0,
+            "yes_bid": 0.09,
+            "yes_ask": 0.1
+          },
+          {
+            "offset_s": 117.0,
+            "yes_bid": 0.07,
+            "yes_ask": 0.08
+          }
+        ],
+        "next_no_sell_price": 0.92
+      }
+    ],
+    "leg_count": 2,
+    "full_basket_floor_pnl": 0.01,
+    "cheapest_first_max_loss_if_stopped_before_completion": 0.84,
+    "first_leg_next_quote_unwind_pnl": -0.27,
+    "first_qualifying_print_span_s": 21.445286
+  },
+  {
+    "event": "temp-nychigh-2026-08-04",
+    "stamp": 1785864600,
+    "legs": [
+      {
+        "slug": "tc-temp-nychigh-2026-08-04-gte83lt84f",
+        "no_limit": 0.19,
+        "entry_cost": 1.99,
+        "qualifying_prints": [
+          {
+            "offset_s": 0.03952503204345703,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 1.2247469425201416,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 1.4328830242156982,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 3.3136188983917236,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 3.686878204345703,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 6.029093027114868,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 6.2901389598846436,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 8.40083909034729,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 8.625906944274902,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 14.772243976593018,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 14.95529294013977,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 19.003371000289917,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 19.269204139709473,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 22.0429630279541,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 22.318857192993164,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 23.670807123184204,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 23.95611310005188,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 27.267247915267944,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 27.408271074295044,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 29.17209792137146,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 29.368174076080322,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 31.02766704559326,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 31.179561853408813,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 32.524608850479126,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 32.787919998168945,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 35.0129930973053,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 35.29332900047302,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 37.114235162734985,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 37.31240701675415,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 39.16205382347107,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 39.36117696762085,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 41.42485213279724,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 41.67703604698181,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 43.27366495132446,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 43.52193284034729,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 55.867730140686035,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 56.143661975860596,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 60.15370512008667,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 60.36642503738403,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 61.77340507507324,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 61.966124057769775,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 68.18034505844116,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 68.34893202781677,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 70.24794387817383,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 70.43185710906982,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 72.87221693992615,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 73.04262709617615,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 74.68576383590698,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 74.8519229888916,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 76.53328490257263,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 76.79011702537537,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 78.63992094993591,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 78.80867004394531,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 80.23762798309326,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 80.42361617088318,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 82.09099888801575,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 82.33567905426025,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 84.40306806564331,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 84.53796696662903,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 85.98560190200806,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 86.14129304885864,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 87.39604902267456,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 87.5577929019928,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 89.27422189712524,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 89.4366660118103,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 90.9942409992218,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 91.24223208427429,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 92.96730589866638,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 93.13075017929077,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 94.76941514015198,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 94.92794299125671,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 96.6941819190979,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 96.92094016075134,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 98.63257598876953,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 98.83268904685974,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 100.30766201019287,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 100.50152587890625,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 102.89452004432678,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 103.07831501960754,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 105.10222792625427,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 105.26960396766663,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 106.53685307502747,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 106.69036316871643,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 108.29507613182068,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 108.5345778465271,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 110.73568487167358,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 110.94422698020935,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 113.26643991470337,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 113.5288782119751,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 115.69523191452026,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 115.87285494804382,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 117.23468399047852,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 117.50579404830933,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 119.52989506721497,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 119.75194787979126,
+            "yes_print": 0.81,
+            "quantity": 1.0
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -45.0,
+            "yes_bid": 0.81,
+            "yes_ask": 0.82
+          },
+          {
+            "offset_s": 80.0,
+            "yes_bid": 0.81,
+            "yes_ask": 0.82
+          },
+          {
+            "offset_s": 205.0,
+            "yes_bid": 0.81,
+            "yes_ask": 0.82
+          }
+        ],
+        "next_no_sell_price": 0.18000000000000005
+      },
+      {
+        "slug": "tc-temp-nychigh-2026-08-04-gte85lt86f",
+        "no_limit": 0.79,
+        "entry_cost": 8.0,
+        "qualifying_prints": [
+          {
+            "offset_s": 0.05372500419616699,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 1.2500159740447998,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 1.4277710914611816,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 3.318240165710449,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 3.703037977218628,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 6.03828501701355,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 6.291027784347534,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 8.388116121292114,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 8.65859603881836,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 14.728417873382568,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 14.93972396850586,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 19.019718170166016,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 19.288859128952026,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 22.030629873275757,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 22.311089038848877,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 23.659132957458496,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 23.966567993164062,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 27.254361867904663,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 27.414582014083862,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 29.16703200340271,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 29.405611038208008,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 31.01882791519165,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 31.215553998947144,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 32.494889974594116,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 32.82252502441406,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 34.978588819503784,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 35.29426884651184,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 37.10081696510315,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 37.338091135025024,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 39.135080099105835,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 39.35172700881958,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 41.443703174591064,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 41.6854088306427,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 43.26604509353638,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 43.52243399620056,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 55.861449003219604,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 56.115994930267334,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 60.13207697868347,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 60.365246057510376,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 61.76405596733093,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 61.96826791763306,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 68.18169903755188,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 68.36233305931091,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 70.25173282623291,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 70.46619510650635,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 72.86743402481079,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 73.03650999069214,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 74.69141387939453,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 74.84202408790588,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 76.53901600837708,
+            "yes_print": 0.22,
+            "quantity": 0.3
+          },
+          {
+            "offset_s": 76.53901600837708,
+            "yes_print": 0.22,
+            "quantity": 0.3
+          },
+          {
+            "offset_s": 76.53901600837708,
+            "yes_print": 0.22,
+            "quantity": 0.4
+          },
+          {
+            "offset_s": 76.79368686676025,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 78.64853596687317,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 78.81317186355591,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 80.23723292350769,
+            "yes_print": 0.22,
+            "quantity": 0.4
+          },
+          {
+            "offset_s": 80.23723292350769,
+            "yes_print": 0.22,
+            "quantity": 0.6
+          },
+          {
+            "offset_s": 80.41094398498535,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 82.09161305427551,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 82.32435178756714,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 84.4038770198822,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 84.5635449886322,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 85.9711639881134,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 86.14662790298462,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 87.3929979801178,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 87.5770218372345,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 89.26600313186646,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 89.43761396408081,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 90.99856090545654,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 91.24058294296265,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 92.96610999107361,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 93.12132716178894,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 94.7618420124054,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 94.92297196388245,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 96.72264790534973,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 96.89738416671753,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 98.62650299072266,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 98.82486295700073,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 100.30367398262024,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 100.54107189178467,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 100.92258286476135,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 102.89893198013306,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 103.07238411903381,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 105.1106059551239,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 105.26347303390503,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 106.53106999397278,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 106.68435311317444,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 108.28503203392029,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 108.53316402435303,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 110.72998118400574,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 110.94541883468628,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 113.27644610404968,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 113.534747838974,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 113.90240693092346,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 115.68962478637695,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 115.87096190452576,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 117.23313999176025,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 117.4973509311676,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 119.53293299674988,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 119.76051807403564,
+            "yes_print": 0.22,
+            "quantity": 1.0
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -45.0,
+            "yes_bid": 0.21,
+            "yes_ask": 0.24
+          },
+          {
+            "offset_s": 80.0,
+            "yes_bid": 0.22,
+            "yes_ask": 0.23
+          },
+          {
+            "offset_s": 205.0,
+            "yes_bid": 0.22,
+            "yes_ask": 0.23
+          }
+        ],
+        "next_no_sell_price": 0.77
+      }
+    ],
+    "leg_count": 2,
+    "full_basket_floor_pnl": 0.01,
+    "cheapest_first_max_loss_if_stopped_before_completion": 1.99,
+    "first_leg_next_quote_unwind_pnl": -0.28,
+    "first_qualifying_print_span_s": 0.0142
+  },
+  {
+    "event": "temp-sfohigh-2026-07-27",
+    "stamp": 1785193200,
+    "legs": [
+      {
+        "slug": "tc-temp-sfohigh-2026-07-27-gte70lt71f",
+        "no_limit": 0.29,
+        "entry_cost": 3.02,
+        "qualifying_prints": [
+          {
+            "offset_s": 98.34557795524597,
+            "yes_print": 0.71,
+            "quantity": 6.0
+          },
+          {
+            "offset_s": 98.34557795524597,
+            "yes_print": 0.71,
+            "quantity": 4.0
+          },
+          {
+            "offset_s": 98.34557795524597,
+            "yes_print": 0.77,
+            "quantity": 9.64
+          },
+          {
+            "offset_s": 98.34557795524597,
+            "yes_print": 0.72,
+            "quantity": 5.0
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -1.0,
+            "yes_bid": 0.71,
+            "yes_ask": 0.72
+          },
+          {
+            "offset_s": 123.0,
+            "yes_bid": 0.67,
+            "yes_ask": 0.68
+          }
+        ],
+        "next_no_sell_price": 0.31999999999999995
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-07-27-gte68lt69f",
+        "no_limit": 0.68,
+        "entry_cost": 6.93,
+        "qualifying_prints": [
+          {
+            "offset_s": 38.21144390106201,
+            "yes_print": 0.33,
+            "quantity": 0.3
+          },
+          {
+            "offset_s": 38.21144390106201,
+            "yes_print": 0.35,
+            "quantity": 3.0
+          },
+          {
+            "offset_s": 38.21144390106201,
+            "yes_print": 0.34,
+            "quantity": 3.0
+          },
+          {
+            "offset_s": 64.24599289894104,
+            "yes_print": 0.36,
+            "quantity": 4.0
+          },
+          {
+            "offset_s": 64.24599289894104,
+            "yes_print": 0.34,
+            "quantity": 0.3
+          },
+          {
+            "offset_s": 64.24599289894104,
+            "yes_print": 0.36,
+            "quantity": 3.0
+          },
+          {
+            "offset_s": 64.24599289894104,
+            "yes_print": 0.33,
+            "quantity": 0.3
+          },
+          {
+            "offset_s": 64.24599289894104,
+            "yes_print": 0.35,
+            "quantity": 0.3
+          },
+          {
+            "offset_s": 78.42489409446716,
+            "yes_print": 0.38,
+            "quantity": 92.0
+          },
+          {
+            "offset_s": 78.5649049282074,
+            "yes_print": 0.38,
+            "quantity": 7.0
+          },
+          {
+            "offset_s": 78.92265796661377,
+            "yes_print": 0.38,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 110.37899613380432,
+            "yes_print": 0.35,
+            "quantity": 0.3
+          },
+          {
+            "offset_s": 110.37899613380432,
+            "yes_print": 0.37,
+            "quantity": 3.0
+          },
+          {
+            "offset_s": 110.37899613380432,
+            "yes_print": 0.37,
+            "quantity": 6.0
+          },
+          {
+            "offset_s": 110.37899613380432,
+            "yes_print": 0.36,
+            "quantity": 0.3
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -1.0,
+            "yes_bid": 0.32,
+            "yes_ask": 0.38
+          },
+          {
+            "offset_s": 123.0,
+            "yes_bid": 0.34,
+            "yes_ask": 0.38
+          }
+        ],
+        "next_no_sell_price": 0.62
+      }
+    ],
+    "leg_count": 2,
+    "full_basket_floor_pnl": 0.05,
+    "cheapest_first_max_loss_if_stopped_before_completion": 3.02,
+    "first_leg_next_quote_unwind_pnl": 0.05,
+    "first_qualifying_print_span_s": 60.134134
+  },
+  {
+    "event": "temp-laxhigh-2026-07-13",
+    "stamp": 1783959000,
+    "legs": [
+      {
+        "slug": "tc-temp-laxhigh-2026-07-13-lt77f",
+        "no_limit": 0.37,
+        "entry_cost": 3.84,
+        "qualifying_prints": [
+          {
+            "offset_s": 65.16333222389221,
+            "yes_print": 0.63,
+            "quantity": 34.0
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -43.0,
+            "yes_bid": 0.63,
+            "yes_ask": 0.8
+          },
+          {
+            "offset_s": 79.0,
+            "yes_bid": 0.63,
+            "yes_ask": 0.8
+          },
+          {
+            "offset_s": 201.0,
+            "yes_bid": 0.62,
+            "yes_ask": 0.74
+          }
+        ],
+        "next_no_sell_price": 0.19999999999999996
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-07-13-gte77lt78f",
+        "no_limit": 0.72,
+        "entry_cost": 7.32,
+        "qualifying_prints": [
+          {
+            "offset_s": 64.96697998046875,
+            "yes_print": 0.28,
+            "quantity": 100.0
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -43.0,
+            "yes_bid": 0.28,
+            "yes_ask": 0.29
+          },
+          {
+            "offset_s": 79.0,
+            "yes_bid": 0.28,
+            "yes_ask": 0.29
+          },
+          {
+            "offset_s": 201.0,
+            "yes_bid": 0.28,
+            "yes_ask": 0.29
+          }
+        ],
+        "next_no_sell_price": 0.71
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-07-13-gte79lt80f",
+        "no_limit": 0.78,
+        "entry_cost": 7.9,
+        "qualifying_prints": [
+          {
+            "offset_s": 65.15820002555847,
+            "yes_print": 0.22,
+            "quantity": 50.07
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -43.0,
+            "yes_bid": 0.22,
+            "yes_ask": 0.31
+          },
+          {
+            "offset_s": 79.0,
+            "yes_bid": 0.22,
+            "yes_ask": 0.31
+          },
+          {
+            "offset_s": 201.0,
+            "yes_bid": 0.02,
+            "yes_ask": 0.15
+          }
+        ],
+        "next_no_sell_price": 0.69
+      }
+    ],
+    "leg_count": 3,
+    "full_basket_floor_pnl": 0.94,
+    "cheapest_first_max_loss_if_stopped_before_completion": 3.84,
+    "first_leg_next_quote_unwind_pnl": -1.94,
+    "first_qualifying_print_span_s": 0.196352
+  },
+  {
+    "event": "temp-laxhigh-2026-07-24",
+    "stamp": 1784922600,
+    "legs": [
+      {
+        "slug": "tc-temp-laxhigh-2026-07-24-lt80f",
+        "no_limit": 0.17,
+        "entry_cost": 1.78,
+        "qualifying_prints": [
+          {
+            "offset_s": 48.26399803161621,
+            "yes_print": 0.84,
+            "quantity": 3.0
+          },
+          {
+            "offset_s": 48.26399803161621,
+            "yes_print": 0.84,
+            "quantity": 8.79
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -13.0,
+            "yes_bid": 0.83,
+            "yes_ask": 0.84
+          },
+          {
+            "offset_s": 113.0,
+            "yes_bid": 0.83,
+            "yes_ask": 0.84
+          },
+          {
+            "offset_s": 238.0,
+            "yes_bid": 0.81,
+            "yes_ask": 0.82
+          }
+        ],
+        "next_no_sell_price": 0.16000000000000003
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-07-24-gte80lt81f",
+        "no_limit": 0.82,
+        "entry_cost": 8.29,
+        "qualifying_prints": [
+          {
+            "offset_s": 72.02966904640198,
+            "yes_print": 0.2,
+            "quantity": 71.55
+          },
+          {
+            "offset_s": 84.19724893569946,
+            "yes_print": 0.23,
+            "quantity": 136.66
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -13.0,
+            "yes_bid": 0.18,
+            "yes_ask": 0.23
+          },
+          {
+            "offset_s": 113.0,
+            "yes_bid": 0.2,
+            "yes_ask": 0.21
+          },
+          {
+            "offset_s": 238.0,
+            "yes_bid": 0.18,
+            "yes_ask": 0.19
+          }
+        ],
+        "next_no_sell_price": 0.79
+      },
+      {
+        "slug": "tc-temp-laxhigh-2026-07-24-gte82lt83f",
+        "no_limit": 0.99,
+        "entry_cost": 9.91,
+        "qualifying_prints": [
+          {
+            "offset_s": 95.15723609924316,
+            "yes_print": 0.03,
+            "quantity": 56.55
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -13.0,
+            "yes_bid": 0.01,
+            "yes_ask": 0.03
+          },
+          {
+            "offset_s": 113.0,
+            "yes_bid": 0.01,
+            "yes_ask": 0.03
+          },
+          {
+            "offset_s": 238.0,
+            "yes_bid": 0.01,
+            "yes_ask": 0.03
+          }
+        ],
+        "next_no_sell_price": 0.97
+      }
+    ],
+    "leg_count": 3,
+    "full_basket_floor_pnl": 0.02,
+    "cheapest_first_max_loss_if_stopped_before_completion": 1.78,
+    "first_leg_next_quote_unwind_pnl": -0.26,
+    "first_qualifying_print_span_s": 46.893238
+  },
+  {
+    "event": "temp-miahigh-2026-07-14",
+    "stamp": 1784047800,
+    "legs": [
+      {
+        "slug": "tc-temp-miahigh-2026-07-14-gte94lt95f",
+        "no_limit": 0.42,
+        "entry_cost": 4.35,
+        "qualifying_prints": [
+          {
+            "offset_s": 11.107355117797852,
+            "yes_print": 0.58,
+            "quantity": 6.98
+          },
+          {
+            "offset_s": 17.81579303741455,
+            "yes_print": 0.59,
+            "quantity": 18.0
+          },
+          {
+            "offset_s": 17.81579303741455,
+            "yes_print": 0.59,
+            "quantity": 3.0
+          },
+          {
+            "offset_s": 17.81579303741455,
+            "yes_print": 0.61,
+            "quantity": 27.72
+          },
+          {
+            "offset_s": 59.18637299537659,
+            "yes_print": 0.58,
+            "quantity": 1.0
+          },
+          {
+            "offset_s": 87.0096070766449,
+            "yes_print": 0.58,
+            "quantity": 9.0
+          },
+          {
+            "offset_s": 87.0096070766449,
+            "yes_print": 0.58,
+            "quantity": 4.1
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -32.0,
+            "yes_bid": 0.58,
+            "yes_ask": 0.59
+          },
+          {
+            "offset_s": 90.0,
+            "yes_bid": 0.58,
+            "yes_ask": 0.59
+          },
+          {
+            "offset_s": 212.0,
+            "yes_bid": 0.55,
+            "yes_ask": 0.56
+          }
+        ],
+        "next_no_sell_price": 0.41000000000000003
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-07-14-gte92lt93f",
+        "no_limit": 0.56,
+        "entry_cost": 5.75,
+        "qualifying_prints": [
+          {
+            "offset_s": 11.089859008789062,
+            "yes_print": 0.47,
+            "quantity": 50.0
+          },
+          {
+            "offset_s": 11.089859008789062,
+            "yes_print": 0.46,
+            "quantity": 0.9
+          },
+          {
+            "offset_s": 11.089859008789062,
+            "yes_print": 0.48,
+            "quantity": 6.98
+          },
+          {
+            "offset_s": 11.089859008789062,
+            "yes_print": 0.47,
+            "quantity": 0.9
+          },
+          {
+            "offset_s": 11.089859008789062,
+            "yes_print": 0.45,
+            "quantity": 0.9
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -32.0,
+            "yes_bid": 0.44,
+            "yes_ask": 0.45
+          },
+          {
+            "offset_s": 90.0,
+            "yes_bid": 0.44,
+            "yes_ask": 0.45
+          },
+          {
+            "offset_s": 212.0,
+            "yes_bid": 0.45,
+            "yes_ask": 0.46
+          }
+        ],
+        "next_no_sell_price": 0.55
+      },
+      {
+        "slug": "tc-temp-miahigh-2026-07-14-gte96lt97f",
+        "no_limit": 0.98,
+        "entry_cost": 9.81,
+        "qualifying_prints": [
+          {
+            "offset_s": 11.147926092147827,
+            "yes_print": 0.02,
+            "quantity": 5.82
+          },
+          {
+            "offset_s": 11.147926092147827,
+            "yes_print": 0.02,
+            "quantity": 1.16
+          },
+          {
+            "offset_s": 66.30207014083862,
+            "yes_print": 0.04,
+            "quantity": 13.0
+          },
+          {
+            "offset_s": 66.30207014083862,
+            "yes_print": 0.04,
+            "quantity": 25.25
+          },
+          {
+            "offset_s": 66.30207014083862,
+            "yes_print": 0.04,
+            "quantity": 9.0
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -32.0,
+            "yes_bid": 0.02,
+            "yes_ask": 0.04
+          },
+          {
+            "offset_s": 90.0,
+            "yes_bid": 0.02,
+            "yes_ask": 0.04
+          },
+          {
+            "offset_s": 212.0,
+            "yes_bid": 0.02,
+            "yes_ask": 0.04
+          }
+        ],
+        "next_no_sell_price": 0.96
+      }
+    ],
+    "leg_count": 3,
+    "full_basket_floor_pnl": 0.09,
+    "cheapest_first_max_loss_if_stopped_before_completion": 4.35,
+    "first_leg_next_quote_unwind_pnl": -0.4,
+    "first_qualifying_print_span_s": 0.058067
+  },
+  {
+    "event": "temp-sfohigh-2026-07-15",
+    "stamp": 1784149800,
+    "legs": [
+      {
+        "slug": "tc-temp-sfohigh-2026-07-15-gte73lt74f",
+        "no_limit": 0.39,
+        "entry_cost": 4.04,
+        "qualifying_prints": [
+          {
+            "offset_s": 49.96670913696289,
+            "yes_print": 0.63,
+            "quantity": 0.3
+          },
+          {
+            "offset_s": 49.96670913696289,
+            "yes_print": 0.62,
+            "quantity": 13.4
+          },
+          {
+            "offset_s": 83.45923018455505,
+            "yes_print": 0.67,
+            "quantity": 0.3
+          },
+          {
+            "offset_s": 108.15279197692871,
+            "yes_print": 0.7,
+            "quantity": 1.4
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -22.0,
+            "yes_bid": 0.61,
+            "yes_ask": 0.62
+          },
+          {
+            "offset_s": 101.0,
+            "yes_bid": 0.67,
+            "yes_ask": 0.68
+          },
+          {
+            "offset_s": 223.0,
+            "yes_bid": 0.69,
+            "yes_ask": 0.7
+          }
+        ],
+        "next_no_sell_price": 0.31999999999999995
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-07-15-gte71lt72f",
+        "no_limit": 0.67,
+        "entry_cost": 6.83,
+        "qualifying_prints": [
+          {
+            "offset_s": 49.95264983177185,
+            "yes_print": 0.33,
+            "quantity": 13.7
+          },
+          {
+            "offset_s": 49.95264983177185,
+            "yes_print": 0.33,
+            "quantity": 0.3
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -22.0,
+            "yes_bid": 0.33,
+            "yes_ask": 0.34
+          },
+          {
+            "offset_s": 101.0,
+            "yes_bid": 0.27,
+            "yes_ask": 0.28
+          },
+          {
+            "offset_s": 223.0,
+            "yes_bid": 0.22,
+            "yes_ask": 0.23
+          }
+        ],
+        "next_no_sell_price": 0.72
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-07-15-gte75lt76f",
+        "no_limit": 0.9,
+        "entry_cost": 9.05,
+        "qualifying_prints": [
+          {
+            "offset_s": 9.251633882522583,
+            "yes_print": 0.11,
+            "quantity": 3.0
+          },
+          {
+            "offset_s": 9.251633882522583,
+            "yes_print": 0.11,
+            "quantity": 74.63
+          },
+          {
+            "offset_s": 11.00267505645752,
+            "yes_print": 0.1,
+            "quantity": 14.2
+          },
+          {
+            "offset_s": 49.96962213516235,
+            "yes_print": 0.1,
+            "quantity": 13.7
+          },
+          {
+            "offset_s": 78.88021421432495,
+            "yes_print": 0.1,
+            "quantity": 5.0
+          },
+          {
+            "offset_s": 79.3708279132843,
+            "yes_print": 0.1,
+            "quantity": 5.0
+          },
+          {
+            "offset_s": 83.47014713287354,
+            "yes_print": 0.1,
+            "quantity": 0.3
+          },
+          {
+            "offset_s": 96.71827292442322,
+            "yes_print": 0.1,
+            "quantity": 5.0
+          },
+          {
+            "offset_s": 96.81160116195679,
+            "yes_print": 0.1,
+            "quantity": 19.0
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -22.0,
+            "yes_bid": 0.1,
+            "yes_ask": 0.13
+          },
+          {
+            "offset_s": 101.0,
+            "yes_bid": 0.1,
+            "yes_ask": 0.11
+          },
+          {
+            "offset_s": 223.0,
+            "yes_bid": 0.1,
+            "yes_ask": 0.11
+          }
+        ],
+        "next_no_sell_price": 0.89
+      }
+    ],
+    "leg_count": 3,
+    "full_basket_floor_pnl": 0.08,
+    "cheapest_first_max_loss_if_stopped_before_completion": 4.04,
+    "first_leg_next_quote_unwind_pnl": -0.97,
+    "first_qualifying_print_span_s": 40.715075
+  },
+  {
+    "event": "temp-sfohigh-2026-07-15",
+    "stamp": 1784150400,
+    "legs": [
+      {
+        "slug": "tc-temp-sfohigh-2026-07-15-gte73lt74f",
+        "no_limit": 0.26,
+        "entry_cost": 2.72,
+        "qualifying_prints": [
+          {
+            "offset_s": 62.48817586898804,
+            "yes_print": 0.74,
+            "quantity": 10.55
+          },
+          {
+            "offset_s": 62.48817586898804,
+            "yes_print": 0.74,
+            "quantity": 6.0
+          },
+          {
+            "offset_s": 71.4633481502533,
+            "yes_print": 0.75,
+            "quantity": 13.13
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -9.0,
+            "yes_bid": 0.74,
+            "yes_ask": 0.75
+          },
+          {
+            "offset_s": 114.0,
+            "yes_bid": 0.74,
+            "yes_ask": 0.75
+          },
+          {
+            "offset_s": 236.0,
+            "yes_bid": 0.78,
+            "yes_ask": 0.79
+          }
+        ],
+        "next_no_sell_price": 0.25
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-07-15-gte71lt72f",
+        "no_limit": 0.81,
+        "entry_cost": 8.19,
+        "qualifying_prints": [
+          {
+            "offset_s": 93.28555917739868,
+            "yes_print": 0.2,
+            "quantity": 0.3
+          },
+          {
+            "offset_s": 93.28555917739868,
+            "yes_print": 0.21,
+            "quantity": 26.0
+          },
+          {
+            "offset_s": 93.28555917739868,
+            "yes_print": 0.21,
+            "quantity": 0.3
+          },
+          {
+            "offset_s": 93.28555917739868,
+            "yes_print": 0.22,
+            "quantity": 14.53
+          },
+          {
+            "offset_s": 93.28555917739868,
+            "yes_print": 0.21,
+            "quantity": 6.0
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -9.0,
+            "yes_bid": 0.19,
+            "yes_ask": 0.2
+          },
+          {
+            "offset_s": 114.0,
+            "yes_bid": 0.19,
+            "yes_ask": 0.21
+          },
+          {
+            "offset_s": 236.0,
+            "yes_bid": 0.15,
+            "yes_ask": 0.2
+          }
+        ],
+        "next_no_sell_price": 0.79
+      },
+      {
+        "slug": "tc-temp-sfohigh-2026-07-15-gte75lt76f",
+        "no_limit": 0.9,
+        "entry_cost": 9.05,
+        "qualifying_prints": [
+          {
+            "offset_s": 76.30912804603577,
+            "yes_print": 0.1,
+            "quantity": 83.91
+          },
+          {
+            "offset_s": 76.30912804603577,
+            "yes_print": 0.1,
+            "quantity": 47.73
+          }
+        ],
+        "quote_offsets": [
+          {
+            "offset_s": -9.0,
+            "yes_bid": 0.1,
+            "yes_ask": 0.11
+          },
+          {
+            "offset_s": 114.0,
+            "yes_bid": 0.1,
+            "yes_ask": 0.11
+          },
+          {
+            "offset_s": 236.0,
+            "yes_bid": 0.1,
+            "yes_ask": 0.11
+          }
+        ],
+        "next_no_sell_price": 0.89
+      }
+    ],
+    "leg_count": 3,
+    "full_basket_floor_pnl": 0.04,
+    "cheapest_first_max_loss_if_stopped_before_completion": 2.72,
+    "first_leg_next_quote_unwind_pnl": -0.33,
+    "first_qualifying_print_span_s": 30.797383
+  }
+]

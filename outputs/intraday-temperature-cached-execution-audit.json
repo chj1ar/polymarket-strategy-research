@@ -1,0 +1,267 @@
+{
+  "method": "Count public US trade volume from the paper fill's later quote time, at the original limit or better, on the original contract. Trade direction, queue position and executable size at entry are unknown. P&L is the original paper P&L on qualifying orders. Source is the locally cached mirror.",
+  "cached_dates": [
+    "2026-07-10",
+    "2026-07-11",
+    "2026-07-13",
+    "2026-07-14",
+    "2026-07-15",
+    "2026-07-16",
+    "2026-07-17",
+    "2026-07-18",
+    "2026-07-22",
+    "2026-07-23",
+    "2026-07-24",
+    "2026-07-25",
+    "2026-07-26",
+    "2026-07-27",
+    "2026-07-28",
+    "2026-07-29",
+    "2026-07-30",
+    "2026-07-31",
+    "2026-08-01",
+    "2026-08-02",
+    "2026-08-03",
+    "2026-08-04",
+    "2026-08-05",
+    "2026-08-06",
+    "2026-08-07",
+    "2026-08-08",
+    "2026-08-09",
+    "2026-08-10",
+    "2026-08-11",
+    "2026-08-14",
+    "2026-08-15",
+    "2026-08-24",
+    "2026-08-26",
+    "2026-09-17"
+  ],
+  "runs": {
+    "test": {
+      "weather_order": {
+        "paper": {
+          "orders": 73,
+          "dates": 26,
+          "wins": 4,
+          "pnl": -38.34,
+          "pnl_with_one_cent_slippage": -45.71
+        },
+        "tape_coverage": {
+          "symbol_has_daily_prints": 71,
+          "missing_date": 2
+        },
+        "all_paper_orders_on_cached_dates": {
+          "orders": 71,
+          "dates": 25,
+          "wins": 4,
+          "pnl": -38.12,
+          "pnl_with_one_cent_slippage": -45.29
+        },
+        "ten_printed_at_limit_or_better_within_120s": {
+          "orders": 18,
+          "dates": 13,
+          "wins": 2,
+          "pnl": -22.55,
+          "pnl_with_one_cent_slippage": -24.37
+        },
+        "ten_printed_at_limit_or_better_within_300s": {
+          "orders": 30,
+          "dates": 18,
+          "wins": 2,
+          "pnl": -37.07,
+          "pnl_with_one_cent_slippage": -40.12
+        },
+        "ten_within_120s_and_latest_report_receipt_verified": null
+      },
+      "climate_order": {
+        "paper": {
+          "orders": 73,
+          "dates": 26,
+          "wins": 3,
+          "pnl": -31.6,
+          "pnl_with_one_cent_slippage": -38.97
+        },
+        "tape_coverage": {
+          "symbol_has_daily_prints": 71,
+          "missing_date": 2
+        },
+        "all_paper_orders_on_cached_dates": {
+          "orders": 71,
+          "dates": 25,
+          "wins": 3,
+          "pnl": -31.38,
+          "pnl_with_one_cent_slippage": -38.55
+        },
+        "ten_printed_at_limit_or_better_within_120s": {
+          "orders": 16,
+          "dates": 13,
+          "wins": 1,
+          "pnl": -20.56,
+          "pnl_with_one_cent_slippage": -22.17
+        },
+        "ten_printed_at_limit_or_better_within_300s": {
+          "orders": 27,
+          "dates": 16,
+          "wins": 1,
+          "pnl": -28.64,
+          "pnl_with_one_cent_slippage": -31.38
+        },
+        "ten_within_120s_and_latest_report_receipt_verified": null
+      }
+    },
+    "fast-observations": {
+      "weather_order": {
+        "paper": {
+          "orders": 54,
+          "dates": 26,
+          "wins": 12,
+          "pnl": 27.11,
+          "pnl_with_one_cent_slippage": 21.65
+        },
+        "tape_coverage": {
+          "symbol_has_daily_prints": 52,
+          "missing_date": 2
+        },
+        "all_paper_orders_on_cached_dates": {
+          "orders": 52,
+          "dates": 25,
+          "wins": 11,
+          "pnl": 18.9,
+          "pnl_with_one_cent_slippage": 13.64
+        },
+        "ten_printed_at_limit_or_better_within_120s": {
+          "orders": 13,
+          "dates": 10,
+          "wins": 3,
+          "pnl": -10.67,
+          "pnl_with_one_cent_slippage": -11.99
+        },
+        "ten_printed_at_limit_or_better_within_300s": {
+          "orders": 27,
+          "dates": 18,
+          "wins": 7,
+          "pnl": 5.84,
+          "pnl_with_one_cent_slippage": 3.09
+        },
+        "ten_within_120s_and_latest_report_receipt_verified": {
+          "orders": 12,
+          "dates": 9,
+          "wins": 3,
+          "pnl": -3.15,
+          "pnl_with_one_cent_slippage": -4.38
+        }
+      },
+      "climate_order": {
+        "paper": {
+          "orders": 54,
+          "dates": 26,
+          "wins": 10,
+          "pnl": 19.74,
+          "pnl_with_one_cent_slippage": 14.26
+        },
+        "tape_coverage": {
+          "symbol_has_daily_prints": 52,
+          "missing_date": 2
+        },
+        "all_paper_orders_on_cached_dates": {
+          "orders": 52,
+          "dates": 25,
+          "wins": 9,
+          "pnl": 11.53,
+          "pnl_with_one_cent_slippage": 6.25
+        },
+        "ten_printed_at_limit_or_better_within_120s": {
+          "orders": 13,
+          "dates": 11,
+          "wins": 2,
+          "pnl": -14.43,
+          "pnl_with_one_cent_slippage": -15.76
+        },
+        "ten_printed_at_limit_or_better_within_300s": {
+          "orders": 27,
+          "dates": 19,
+          "wins": 6,
+          "pnl": 2.08,
+          "pnl_with_one_cent_slippage": -0.68
+        },
+        "ten_within_120s_and_latest_report_receipt_verified": {
+          "orders": 12,
+          "dates": 10,
+          "wins": 2,
+          "pnl": -6.91,
+          "pnl_with_one_cent_slippage": -8.15
+        }
+      }
+    },
+    "noon": {
+      "weather_order": {
+        "paper": {
+          "orders": 50,
+          "dates": 21,
+          "wins": 6,
+          "pnl": 3.41,
+          "pnl_with_one_cent_slippage": -1.7
+        },
+        "tape_coverage": {
+          "symbol_has_daily_prints": 50
+        },
+        "all_paper_orders_on_cached_dates": {
+          "orders": 50,
+          "dates": 21,
+          "wins": 6,
+          "pnl": 3.41,
+          "pnl_with_one_cent_slippage": -1.7
+        },
+        "ten_printed_at_limit_or_better_within_120s": {
+          "orders": 5,
+          "dates": 4,
+          "wins": 1,
+          "pnl": -0.1,
+          "pnl_with_one_cent_slippage": -0.62
+        },
+        "ten_printed_at_limit_or_better_within_300s": {
+          "orders": 12,
+          "dates": 10,
+          "wins": 3,
+          "pnl": 4.37,
+          "pnl_with_one_cent_slippage": 3.15
+        },
+        "ten_within_120s_and_latest_report_receipt_verified": null
+      },
+      "climate_order": {
+        "paper": {
+          "orders": 51,
+          "dates": 24,
+          "wins": 7,
+          "pnl": 12.49,
+          "pnl_with_one_cent_slippage": 7.27
+        },
+        "tape_coverage": {
+          "symbol_has_daily_prints": 51
+        },
+        "all_paper_orders_on_cached_dates": {
+          "orders": 51,
+          "dates": 24,
+          "wins": 7,
+          "pnl": 12.49,
+          "pnl_with_one_cent_slippage": 7.27
+        },
+        "ten_printed_at_limit_or_better_within_120s": {
+          "orders": 6,
+          "dates": 5,
+          "wins": 1,
+          "pnl": -2.61,
+          "pnl_with_one_cent_slippage": -3.23
+        },
+        "ten_printed_at_limit_or_better_within_300s": {
+          "orders": 11,
+          "dates": 8,
+          "wins": 3,
+          "pnl": 5.03,
+          "pnl_with_one_cent_slippage": 3.91
+        },
+        "ten_within_120s_and_latest_report_receipt_verified": null
+      }
+    }
+  }
+}
